@@ -1,0 +1,8 @@
+com\autotest\parser\ExcelParserTest.class
+com\autotest\executor\GenericExecutorTest$1.class
+com\autotest\executor\GenericExecutorTest.class
+com\autotest\executor\GenericExecutorTest$3.class
+com\autotest\locator\LocatorDefinitionTest.class
+com\autotest\reporting\LoggingListenerTest.class
+com\autotest\model\TestCaseResultTest.class
+com\autotest\executor\GenericExecutorTest$2.class

@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<configuration scan="true" scanPeriod="30 seconds">
+
+    <property name="LOG_DIR"     value="logs"/>
+    <property name="LOG_FILE"    value="automation"/>
+    <property name="CONSOLE_PAT" value="%d{HH:mm:ss.SSS} [%-5level] %-36.36logger{36} : %msg%n"/>
+    <property name="FILE_PAT"    value="%d{yyyy-MM-dd HH:mm:ss.SSS} [%-5level] %-40.40logger{39} : %msg%n"/>
+
+    <!-- ─── Console ──────────────────────────────────────────────────────── -->
+    <appender name="CONSOLE" class="ch.qos.logback.core.ConsoleAppender">
+        <encoder>
+            <pattern>${CONSOLE_PAT}</pattern>
+            <charset>UTF-8</charset>
+        </encoder>
+    </appender>
+
+    <!-- ─── Rolling file → logs/automation.log ───────────────────────────── -->
+    <appender name="FILE" class="ch.qos.logback.core.rolling.RollingFileAppender">
+        <file>${LOG_DIR}/${LOG_FILE}.log</file>
+        <rollingPolicy class="ch.qos.logback.core.rolling.TimeBasedRollingPolicy">
+            <!-- Daily rotation, keep 7 days -->
+            <fileNamePattern>${LOG_DIR}/${LOG_FILE}.%d{yyyy-MM-dd}.log</fileNamePattern>
+            <maxHistory>7</maxHistory>
+            <totalSizeCap>500MB</totalSizeCap>
+        </rollingPolicy>
+        <encoder>
+            <pattern>${FILE_PAT}</pattern>
+            <charset>UTF-8</charset>
+        </encoder>
+    </appender>
+
+    <!-- ─── Async file appender (non-blocking) ───────────────────────────── -->
+    <appender name="ASYNC_FILE" class="ch.qos.logback.classic.AsyncAppender">
+        <appender-ref ref="FILE"/>
+        <queueSize>512</queueSize>
+        <discardingThreshold>0</discardingThreshold>
+        <includeCallerData>false</includeCallerData>
+    </appender>
+
+    <!-- ─── Logger configuration ─────────────────────────────────────────── -->
+    <!-- Suppress noisy 3rd-party libraries -->
+    <logger name="org.openqa.selenium"          level="WARN"  additivity="false"><appender-ref ref="ASYNC_FILE"/></logger>
+    <logger name="org.apache.poi"               level="WARN"  additivity="false"><appender-ref ref="ASYNC_FILE"/></logger>
+    <logger name="com.aventstack.extentreports" level="WARN"  additivity="false"><appender-ref ref="ASYNC_FILE"/></logger>
+    <logger name="org.springframework"          level="WARN"  additivity="false">
+        <appender-ref ref="CONSOLE"/>
+        <appender-ref ref="ASYNC_FILE"/>
+    </logger>
+
+    <!-- Framework application code: INFO to console + file -->
+    <logger name="com.autotest" level="INFO" additivity="false">
+        <appender-ref ref="CONSOLE"/>
+        <appender-ref ref="ASYNC_FILE"/>
+    </logger>
+
+    <!-- Root: WARN only to file -->
+    <root level="WARN">
+        <appender-ref ref="ASYNC_FILE"/>
+    </root>
+
+</configuration>

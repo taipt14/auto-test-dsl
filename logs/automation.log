@@ -1,0 +1,51 @@
+2026-05-24 23:03:15.257 [INFO ] com.autotest.AutoTestApplication         : Starting AutoTestApplication using Java 17.0.19 with PID 8640 (D:\04.PROJECT\03.AUTO-TEST\dls-project\target\classes started by PC in D:\04.PROJECT\03.AUTO-TEST\dls-project)
+2026-05-24 23:03:15.259 [INFO ] com.autotest.AutoTestApplication         : No active profile set, falling back to 1 default profile: "default"
+2026-05-24 23:03:15.535 [INFO ] c.a.locator.LocatorRepositoryImpl        : LocatorRepository loaded 9 locators from locators.properties
+2026-05-24 23:03:15.660 [INFO ] c.a.r.listener.ExtentReportListener      : ExtentReports initialized → D:\04.PROJECT\03.AUTO-TEST\dls-project\reports\report.html
+2026-05-24 23:03:15.662 [INFO ] com.autotest.executor.GenericExecutor    : GenericExecutor ready — 6 actions: [SCREENSHOT, INPUT, VERIFY_TEXT, CLICK, WAIT, OPEN_URL], 2 listeners: [LoggingListener, ExtentReportListener]
+2026-05-24 23:03:15.735 [INFO ] com.autotest.AutoTestApplication         : Started AutoTestApplication in 0.828 seconds (process running for 1.081)
+2026-05-24 23:03:15.738 [INFO ] com.autotest.runner.TestSuiteRunner      : DLS Auto Test Framework starting...
+2026-05-24 23:03:15.738 [INFO ] com.autotest.runner.TestSuiteRunner      : Test case file: D:\04.PROJECT\03.AUTO-TEST\dls-project\src\main\resources\testdata\testcase.xlsx
+2026-05-24 23:03:15.738 [INFO ] com.autotest.parser.ExcelParserImpl      : Reading Excel file: 'src/main/resources/testdata/testcase.xlsx'
+2026-05-24 23:03:15.738 [INFO ] com.autotest.parser.ExcelParserImpl      : Parsing Excel test case: 'testcase'
+2026-05-24 23:03:16.011 [INFO ] com.autotest.parser.ExcelParserImpl      : Parsed 7 test steps from Excel
+2026-05-24 23:03:16.011 [INFO ] com.autotest.runner.TestSuiteRunner      : Loaded 'testcase' — 7 steps
+2026-05-24 23:03:16.012 [INFO ] c.a.reporting.listener.LoggingListener   : 
+2026-05-24 23:03:16.012 [INFO ] c.a.reporting.listener.LoggingListener   : ╔══════════════════════════════════════════════════════════════╗
+2026-05-24 23:03:16.012 [INFO ] c.a.reporting.listener.LoggingListener   : ║  TEST START : testcase
+2026-05-24 23:03:16.012 [INFO ] c.a.reporting.listener.LoggingListener   : ║  Steps      : 7
+2026-05-24 23:03:16.012 [INFO ] c.a.reporting.listener.LoggingListener   : ╚══════════════════════════════════════════════════════════════╝
+2026-05-24 23:03:16.015 [INFO ] c.a.reporting.listener.LoggingListener   :   ► Step {:2d} | {:<12s} | target='1' value='OPEN_URL' — 
+2026-05-24 23:03:16.015 [INFO ] com.autotest.actions.OpenUrlAction       : Step 1: Opening URL 'https://opensource-demo.orangehrmlive.com/web/index.php/auth/login'
+2026-05-24 23:03:16.016 [INFO ] com.autotest.driver.DriverManager        : Initializing WebDriver: browser=CHROME, headless=false
+2026-05-24 23:03:18.352 [WARN ] o.o.selenium.devtools.CdpVersionFinder   : Unable to find CDP implementation matching 148
+2026-05-24 23:03:18.352 [WARN ] o.o.selenium.chromium.ChromiumDriver     : Unable to find version of CDP to use for 148.0.7778.179. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.18.1` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+2026-05-24 23:03:18.387 [INFO ] com.autotest.driver.DriverManager        : WebDriver initialized successfully
+2026-05-24 23:03:21.588 [INFO ] c.a.reporting.listener.LoggingListener   :     ✔  PASS  (5571 ms)
+2026-05-24 23:03:21.589 [INFO ] c.a.reporting.listener.LoggingListener   :   ► Step {:2d} | {:<12s} | target='2' value='INPUT' — username
+2026-05-24 23:03:21.589 [INFO ] com.autotest.actions.InputAction         : Step 2: Inputting 'Admin' into 'username'
+2026-05-24 23:03:42.272 [INFO ] c.a.reporting.service.ScreenshotService  : Screenshot saved → D:\04.PROJECT\03.AUTO-TEST\dls-project\reports\screenshots\testcase_step_2_20260524_230342_197.png
+2026-05-24 23:03:42.273 [ERROR] c.a.reporting.listener.LoggingListener   :     ✘  FAIL  (20608 ms) — Expected condition failed: waiting for visibility of element located by By.id: username (tried for 15 second(s) with 500 milliseconds interval)
+Build info: version: '4.18.1', revision: 'b1d3319b48'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.19'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 148.0.7778.179, chrome: {chromedriverVersion: 148.0.7778.178 (d096af1c9e9..., userDataDir: C:\Users\PC\AppData\Local\T...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:60804}, goog:processID: 16812, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:60804/devtoo..., se:cdpVersion: 148.0.7778.179, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: dc64b8919d71e925d17790f805c1aec3
+2026-05-24 23:03:42.274 [INFO ] c.a.reporting.listener.LoggingListener   :     Screenshot → D:\04.PROJECT\03.AUTO-TEST\dls-project\reports\screenshots\testcase_step_2_20260524_230342_197.png
+2026-05-24 23:03:42.339 [WARN ] c.a.reporting.listener.LoggingListener   :     ⊘  SKIP  — step 3 [INPUT] skipped due to prior failure
+2026-05-24 23:03:42.339 [WARN ] c.a.reporting.listener.LoggingListener   :     ⊘  SKIP  — step 4 [CLICK] skipped due to prior failure
+2026-05-24 23:03:42.340 [WARN ] c.a.reporting.listener.LoggingListener   :     ⊘  SKIP  — step 5 [SCREENSHOT] skipped due to prior failure
+2026-05-24 23:03:42.340 [WARN ] c.a.reporting.listener.LoggingListener   :     ⊘  SKIP  — step 6 [VERIFY_TEXT] skipped due to prior failure
+2026-05-24 23:03:42.340 [WARN ] c.a.reporting.listener.LoggingListener   :     ⊘  SKIP  — step 7 [SCREENSHOT] skipped due to prior failure
+2026-05-24 23:03:42.412 [INFO ] com.autotest.driver.DriverManager        : WebDriver quit successfully
+2026-05-24 23:03:42.413 [INFO ] c.a.reporting.listener.LoggingListener   : 
+2026-05-24 23:03:42.413 [INFO ] c.a.reporting.listener.LoggingListener   : ╔══════════════════════════════════════════════════════════════╗
+2026-05-24 23:03:42.413 [INFO ] c.a.reporting.listener.LoggingListener   : ║  TEST FINISH: testcase
+2026-05-24 23:03:42.413 [INFO ] c.a.reporting.listener.LoggingListener   : ║  Status     : ✘  FAILED
+2026-05-24 23:03:42.413 [INFO ] c.a.reporting.listener.LoggingListener   : ║  Steps      : 1 pass / 1 fail / 5 skip / 7 total
+2026-05-24 23:03:42.413 [INFO ] c.a.reporting.listener.LoggingListener   : ║  Pass Rate  : 14.3%
+2026-05-24 23:03:42.413 [INFO ] c.a.reporting.listener.LoggingListener   : ║  Duration   : 26397 ms
+2026-05-24 23:03:42.413 [INFO ] c.a.reporting.listener.LoggingListener   : ╚══════════════════════════════════════════════════════════════╝
+2026-05-24 23:03:42.413 [INFO ] c.a.reporting.listener.LoggingListener   : 
+2026-05-24 23:03:42.491 [INFO ] c.a.r.listener.ExtentReportListener      : HTML Report → file:///D:/04.PROJECT/03.AUTO-TEST/dls-project/reports/report.html
+2026-05-24 23:03:42.491 [ERROR] com.autotest.runner.TestSuiteRunner      : Execution FAILED (1/7 steps passed). Exiting with code 1.

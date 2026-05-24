@@ -1,0 +1,89 @@
+{
+  "groups": [
+    {
+      "name": "reporting",
+      "type": "com.autotest.config.ReportConfig",
+      "sourceType": "com.autotest.config.ReportConfig"
+    }
+  ],
+  "properties": [
+    {
+      "name": "reporting.browser",
+      "type": "java.lang.String",
+      "description": "Browser label shown in report (informational)",
+      "sourceType": "com.autotest.config.ReportConfig",
+      "defaultValue": "CHROME"
+    },
+    {
+      "name": "reporting.dark-theme",
+      "type": "java.lang.Boolean",
+      "description": "Use dark theme for Extent Spark Report",
+      "sourceType": "com.autotest.config.ReportConfig",
+      "defaultValue": true
+    },
+    {
+      "name": "reporting.environment",
+      "type": "java.lang.String",
+      "description": "Target environment label shown in report",
+      "sourceType": "com.autotest.config.ReportConfig",
+      "defaultValue": "DEV"
+    },
+    {
+      "name": "reporting.output-dir",
+      "type": "java.lang.String",
+      "description": "Directory for HTML report and screenshots",
+      "sourceType": "com.autotest.config.ReportConfig",
+      "defaultValue": "reports"
+    },
+    {
+      "name": "reporting.report-file-name",
+      "type": "java.lang.String",
+      "description": "HTML report file name (overwritten on each run)",
+      "sourceType": "com.autotest.config.ReportConfig",
+      "defaultValue": "report.html"
+    },
+    {
+      "name": "reporting.report-name",
+      "type": "java.lang.String",
+      "description": "Display name shown in the report header",
+      "sourceType": "com.autotest.config.ReportConfig",
+      "defaultValue": "DLS Automation Report"
+    },
+    {
+      "name": "reporting.report-title",
+      "type": "java.lang.String",
+      "description": "Browser tab title",
+      "sourceType": "com.autotest.config.ReportConfig",
+      "defaultValue": "Test Execution Report"
+    },
+    {
+      "name": "reporting.retry-count",
+      "type": "java.lang.Integer",
+      "description": "Number of retries on step failure (0 = no retry)",
+      "sourceType": "com.autotest.config.ReportConfig",
+      "defaultValue": 0
+    },
+    {
+      "name": "reporting.screenshot-dir",
+      "type": "java.lang.String",
+      "description": "Sub-directory inside outputDir for screenshots",
+      "sourceType": "com.autotest.config.ReportConfig",
+      "defaultValue": "reports\/screenshots"
+    },
+    {
+      "name": "reporting.stop-on-fail",
+      "type": "java.lang.Boolean",
+      "description": "Stop remaining steps when a step fails",
+      "sourceType": "com.autotest.config.ReportConfig",
+      "defaultValue": true
+    },
+    {
+      "name": "reporting.timeline-enabled",
+      "type": "java.lang.Boolean",
+      "description": "Show timeline chart in report",
+      "sourceType": "com.autotest.config.ReportConfig",
+      "defaultValue": true
+    }
+  ],
+  "hints": []
+}

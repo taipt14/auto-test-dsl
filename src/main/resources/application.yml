@@ -1,0 +1,45 @@
+spring:
+  main:
+    web-application-type: none
+  application:
+    name: dls-auto-test
+
+# ─── WebDriver ───────────────────────────────────────────────────────────────
+webdriver:
+  browser: CHROME          # CHROME | FIREFOX | EDGE
+  headless: false          # true for CI/CD
+  implicit:
+    wait: 10               # seconds
+  explicit:
+    wait: 15               # seconds
+  page:
+    load:
+      timeout: 30          # seconds
+
+# ─── Test Case Source ─────────────────────────────────────────────────────────
+testcase:
+  file:
+    path: src/main/resources/testdata/testcase.xlsx
+
+# ─── Reporting (bound to ReportConfig via @ConfigurationProperties) ──────────
+reporting:
+  output-dir: reports                       # HTML report directory
+  screenshot-dir: reports/screenshots       # Screenshot directory
+  report-file-name: report.html             # Overwritten on each run
+  report-name: DLS Automation Report
+  report-title: Test Execution Report
+  dark-theme: true                          # ExtentReports dark theme
+  timeline-enabled: true
+  retry-count: 0                            # 0 = no retry; 2 = 3 total attempts
+  stop-on-fail: true                        # false = continue all steps even on fail
+  environment: DEV                          # Shown in report system info
+  browser: CHROME                           # Shown in report system info
+
+# ─── Screenshot (legacy ScreenshotUtils for SCREENSHOT action) ───────────────
+screenshot:
+  output:
+    dir: reports/screenshots
+
+# ─── Logging (see logback-spring.xml for full config) ────────────────────────
+logging:
+  config: classpath:logback-spring.xml
