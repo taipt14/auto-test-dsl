@@ -1,5 +1,7 @@
 package com.autotest.actions;
 
+import com.autotest.context.ExecutionContext;
+import com.autotest.driver.DriverManager;
 import com.autotest.exception.ActionExecutionException;
 import com.autotest.locator.LocatorRepository;
 import com.autotest.model.TestStep;
@@ -15,25 +17,23 @@ import org.springframework.stereotype.Component;
 @RequiredArgsConstructor
 public class ClickAction implements ActionHandler {
 
-    private final LocatorRepository locatorRepository;
-    private final WaitUtils waitUtils;
+    private final DriverManager      driverManager;
+    private final LocatorRepository  locatorRepository;
+    private final WaitUtils          waitUtils;
 
     @Override
-    public void execute(TestStep step) {
-        String target = step.getTarget();
+    public String getActionType() { return "CLICK"; }
+
+    @Override
+    public void execute(TestStep step, ExecutionContext context) {
+        String target = context.resolve(step.getTarget());
         if (target == null || target.isBlank()) {
-            throw new ActionExecutionException(
-                    "CLICK requires a target element in the 'Target' column at step " + step.getStepNumber());
+            throw new ActionExecutionException("CLICK requires a Target element. Step: " + step.getStep());
         }
-        log.info("Step {}: Clicking on target '{}'", step.getStepNumber(), target);
 
-        By locator = locatorRepository.getLocator(target);
-        WebElement element = waitUtils.waitForElementClickable(locator);
+        By         locator = locatorRepository.getLocator(target);
+        WebElement element = waitUtils.waitForElementClickable(driverManager.getDriver(), locator);
         element.click();
-    }
-
-    @Override
-    public String getActionType() {
-        return "CLICK";
+        log.debug("Step {}: CLICK → {}", step.getStep(), target);
     }
 }

@@ -1,5 +1,6 @@
 package com.autotest.actions;
 
+import com.autotest.context.ExecutionContext;
 import com.autotest.driver.DriverManager;
 import com.autotest.exception.ActionExecutionException;
 import com.autotest.model.TestStep;
@@ -15,18 +16,27 @@ public class OpenUrlAction implements ActionHandler {
     private final DriverManager driverManager;
 
     @Override
-    public void execute(TestStep step) {
-        String url = step.getValue();
+    public String getActionType() { return "OPEN_URL"; }
+
+    @Override
+    public void execute(TestStep step, ExecutionContext context) {
+        // URL may be in Input column; fall back to Target, then Config baseUrl
+        String url = firstNonBlank(step.getInput(), step.getTarget(), context.getBaseUrl());
+        url = context.resolve(url);
+
         if (url == null || url.isBlank()) {
             throw new ActionExecutionException(
-                    "OPEN_URL requires a URL in the 'Value' column at step " + step.getStepNumber());
+                    "OPEN_URL requires a URL in the Input column (or baseUrl in Config sheet). Step: " + step.getStep());
         }
-        log.info("Step {}: Opening URL '{}'", step.getStepNumber(), url);
+
+        log.debug("Step {}: OPEN_URL → {}", step.getStep(), url);
         driverManager.getDriver().get(url);
     }
 
-    @Override
-    public String getActionType() {
-        return "OPEN_URL";
+    private String firstNonBlank(String... values) {
+        for (String v : values) {
+            if (v != null && !v.isBlank()) return v;
+        }
+        return null;
     }
 }

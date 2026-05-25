@@ -1,0 +1,52 @@
+# ─── Locator Registry ─────────────────────────────────────────────────────────
+# Format:
+#   <alias>:
+#     type: id | xpath | css | name | class | tag | linktext | partiallinktext
+#     value: <locator value>
+#
+# Aliases are referenced in the Excel DSL Target column.
+# Inline expressions (e.g. "id=foo", "xpath=//div") are also accepted directly.
+# ──────────────────────────────────────────────────────────────────────────────
+
+# ── Login Page (OrangeHRM Demo) ───────────────────────────────────────────────
+username:
+  type: id
+  value: user-name
+
+password:
+  type: id
+  value: password
+
+btnLogin:
+  type: id
+  value: login-button
+
+# ── Dashboard ─────────────────────────────────────────────────────────────────
+dashboardHeader:
+  type: xpath
+  value: //h6[contains(@class,'oxd-topbar-header-breadcrumb')]
+
+userMenu:
+  type: css
+  value: .oxd-userdropdown-tab
+
+openMenu:
+  type: id
+  value: react-burger-menu-btn
+
+logoutLink:
+  type: id
+  value: logout_sidebar_link
+
+# ── Common ────────────────────────────────────────────────────────────────────
+pageTitle:
+  type: css
+  value: .oxd-topbar-header-title
+
+alertMessage:
+  type: css
+  value: .oxd-alert-content-text
+
+loadingSpinner:
+  type: css
+  value: .oxd-loading-spinner

@@ -1,19 +1,25 @@
 package com.autotest.parser;
 
-import com.autotest.model.TestCase;
+import com.autotest.context.ExecutionContext;
+import com.autotest.model.TestStep;
 
-import java.io.InputStream;
+import java.util.List;
+import java.util.Map;
 
 public interface ExcelParser {
 
     /**
-     * Parses an Excel InputStream into a {@link TestCase}.
-     * The first row is treated as a header and skipped.
+     * Parses every business sheet in the workbook and groups test steps by module and TC_ID.
+     * Config and TestData sheets are automatically excluded.
+     *
+     * @param filePath absolute or relative path to the .xlsx workbook
+     * @return Map&lt;moduleName (sheet), Map&lt;TC_ID, List&lt;TestStep&gt;&gt;&gt; in insertion order
      */
-    TestCase parse(InputStream inputStream, String testCaseName);
+    Map<String, Map<String, List<TestStep>>> parse(String filePath);
 
     /**
-     * Convenience method that reads a file from the given path and parses it.
+     * Reads the Config and TestData sheets and builds an {@link ExecutionContext}
+     * that resolves ${VAR} tokens and exposes runtime config entries.
      */
-    TestCase parseFromFile(String filePath);
+    ExecutionContext buildExecutionContext(String filePath);
 }

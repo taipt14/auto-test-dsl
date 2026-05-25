@@ -8,6 +8,12 @@ import org.springframework.stereotype.Component;
 
 import java.time.Duration;
 
+/**
+ * Lazily initialises and manages the WebDriver singleton.
+ *
+ * {@link #configure(String, boolean)} may be called before the first {@link #getDriver()}
+ * to override the application.yml defaults with values from the Excel Config sheet.
+ */
 @Slf4j
 @Component
 public class DriverManager implements DisposableBean {
@@ -26,6 +32,20 @@ public class DriverManager implements DisposableBean {
 
     private WebDriver driver;
 
+    /**
+     * Overrides browser and headless settings from the Excel Config sheet.
+     * Must be called before the first {@link #getDriver()} to take effect.
+     */
+    public void configure(String browser, boolean headless) {
+        if (isDriverInitialized()) {
+            log.warn("Driver already initialised — configure() call ignored.");
+            return;
+        }
+        this.browserType = browser;
+        this.headless    = headless;
+        log.info("DriverManager configured: browser={}, headless={}", browser, headless);
+    }
+
     public WebDriver getDriver() {
         if (driver == null) {
             driver = createDriver();
@@ -33,38 +53,29 @@ public class DriverManager implements DisposableBean {
         return driver;
     }
 
-    private WebDriver createDriver() {
-        BrowserType browser = BrowserType.valueOf(browserType.toUpperCase().trim());
-        log.info("Initializing WebDriver: browser={}, headless={}", browser, headless);
-
-        WebDriver newDriver = WebDriverFactory.create(browser, headless);
-        newDriver.manage().timeouts().implicitlyWait(Duration.ofSeconds(implicitWaitSeconds));
-        newDriver.manage().timeouts().pageLoadTimeout(Duration.ofSeconds(pageLoadTimeoutSeconds));
-        newDriver.manage().window().maximize();
-
-        log.info("WebDriver initialized successfully");
-        return newDriver;
-    }
-
-    public boolean isDriverInitialized() {
-        return driver != null;
-    }
+    public boolean isDriverInitialized() { return driver != null; }
 
     public void quitDriver() {
         if (driver != null) {
-            try {
-                driver.quit();
-                log.info("WebDriver quit successfully");
-            } catch (Exception e) {
-                log.warn("Error while quitting WebDriver: {}", e.getMessage());
-            } finally {
-                driver = null;
-            }
+            try { driver.quit(); log.info("WebDriver quit successfully."); }
+            catch (Exception e) { log.warn("Error quitting WebDriver: {}", e.getMessage()); }
+            finally { driver = null; }
         }
     }
 
     @Override
-    public void destroy() {
-        quitDriver();
+    public void destroy() { quitDriver(); }
+
+    // ─────────────────────────────────────────────────────────────────────────
+
+    private WebDriver createDriver() {
+        BrowserType browser = BrowserType.valueOf(browserType.toUpperCase().trim());
+        log.info("Initialising WebDriver: browser={}, headless={}", browser, headless);
+        WebDriver wd = WebDriverFactory.create(browser, headless);
+        wd.manage().timeouts().implicitlyWait(Duration.ofSeconds(implicitWaitSeconds));
+        wd.manage().timeouts().pageLoadTimeout(Duration.ofSeconds(pageLoadTimeoutSeconds));
+        wd.manage().window().maximize();
+        log.info("WebDriver ready.");
+        return wd;
     }
 }

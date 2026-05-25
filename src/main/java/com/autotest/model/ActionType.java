@@ -6,9 +6,12 @@ public enum ActionType {
     OPEN_URL,
     CLICK,
     INPUT,
-    VERIFY_TEXT,
     WAIT,
-    SCREENSHOT;
+    SCREENSHOT,
+    VERIFY_TEXT,
+    VERIFY_URL,
+    VERIFY_TITLE,
+    VERIFY_VISIBLE;
 
     public static ActionType fromString(String value) {
         return Arrays.stream(values())

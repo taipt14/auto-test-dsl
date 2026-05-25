@@ -1,16 +1,20 @@
 package com.autotest.executor;
 
-import com.autotest.model.TestCase;
-import com.autotest.model.TestCaseResult;
+import com.autotest.context.ExecutionContext;
+import com.autotest.model.ExecutionSummary;
+import com.autotest.model.TestStep;
+
+import java.util.List;
+import java.util.Map;
 
 public interface TestExecutor {
 
     /**
-     * Executes all steps in the given {@link TestCase}.
-     * Fires {@link com.autotest.reporting.listener.ExecutionListener} events at each lifecycle point.
-     * The WebDriver is started lazily and quit in the finally block.
+     * Executes all modules and test cases from the parsed workbook.
      *
-     * @return full execution result including per-step details, timings, and status
+     * @param workbook Map&lt;moduleName, Map&lt;tcId, List&lt;TestStep&gt;&gt;&gt;
+     * @param context  runtime variables and config from Config/TestData sheets
+     * @return full execution summary including per-module and per-TC results
      */
-    TestCaseResult execute(TestCase testCase);
+    ExecutionSummary executeAll(Map<String, Map<String, List<TestStep>>> workbook, ExecutionContext context);
 }

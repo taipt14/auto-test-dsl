@@ -1,5 +1,6 @@
 package com.autotest.actions;
 
+import com.autotest.context.ExecutionContext;
 import com.autotest.driver.DriverManager;
 import com.autotest.model.TestStep;
 import com.autotest.utils.ScreenshotUtils;
@@ -12,22 +13,27 @@ import org.springframework.stereotype.Component;
 @RequiredArgsConstructor
 public class ScreenshotAction implements ActionHandler {
 
-    private final DriverManager driverManager;
+    private final DriverManager  driverManager;
     private final ScreenshotUtils screenshotUtils;
 
     @Override
-    public void execute(TestStep step) {
-        String fileName = (step.getValue() != null && !step.getValue().isBlank())
-                ? step.getValue()
-                : "screenshot_step_" + step.getStepNumber();
-
-        log.info("Step {}: Taking screenshot '{}'", step.getStepNumber(), fileName);
-        String savedPath = screenshotUtils.takeScreenshot(driverManager.getDriver(), fileName);
-        log.info("Step {}: Screenshot saved to '{}'", step.getStepNumber(), savedPath);
-    }
+    public String getActionType() { return "SCREENSHOT"; }
 
     @Override
-    public String getActionType() {
-        return "SCREENSHOT";
+    public void execute(TestStep step, ExecutionContext context) {
+        String name = firstNonBlank(step.getInput(), step.getTarget());
+        name = context.resolve(name);
+        if (name == null || name.isBlank()) {
+            name = step.getTcId() + "_step_" + step.getStep();
+        }
+
+        String path = screenshotUtils.takeScreenshot(driverManager.getDriver(), name);
+        step.setScreenshotPath(path);
+        log.debug("Step {}: SCREENSHOT → {}", step.getStep(), path);
+    }
+
+    private String firstNonBlank(String... vals) {
+        for (String v : vals) { if (v != null && !v.isBlank()) return v; }
+        return null;
     }
 }

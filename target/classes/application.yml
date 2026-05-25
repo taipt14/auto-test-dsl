@@ -2,44 +2,39 @@ spring:
   main:
     web-application-type: none
   application:
-    name: dls-auto-test
+    name: enterprise-auto-test
 
-# ─── WebDriver ───────────────────────────────────────────────────────────────
+# ─── WebDriver defaults (can be overridden by Config sheet in Excel) ──────────
 webdriver:
-  browser: CHROME          # CHROME | FIREFOX | EDGE
-  headless: false          # true for CI/CD
+  browser: CHROME              # CHROME | FIREFOX | EDGE
+  headless: false              # true for CI/CD
   implicit:
-    wait: 10               # seconds
+    wait: 10                   # seconds
   explicit:
-    wait: 15               # seconds
+    wait: 15                   # seconds
   page:
     load:
-      timeout: 30          # seconds
+      timeout: 30              # seconds
 
-# ─── Test Case Source ─────────────────────────────────────────────────────────
+# ─── Test Case Workbook ───────────────────────────────────────────────────────
 testcase:
   file:
-    path: src/main/resources/testdata/testcase.xlsx
+    path: src/main/resources/testdata/automation-testcase.xlsx
 
-# ─── Reporting (bound to ReportConfig via @ConfigurationProperties) ──────────
+# ─── Reporting (bound to ReportConfig) ───────────────────────────────────────
 reporting:
-  output-dir: reports                       # HTML report directory
-  screenshot-dir: reports/screenshots       # Screenshot directory
-  report-file-name: report.html             # Overwritten on each run
-  report-name: DLS Automation Report
+  output-dir: reports
+  screenshot-dir: reports/screenshots
+  report-file-name: report.html
+  report-name: Enterprise Automation Report
   report-title: Test Execution Report
-  dark-theme: true                          # ExtentReports dark theme
+  dark-theme: true
   timeline-enabled: true
-  retry-count: 0                            # 0 = no retry; 2 = 3 total attempts
-  stop-on-fail: true                        # false = continue all steps even on fail
-  environment: DEV                          # Shown in report system info
-  browser: CHROME                           # Shown in report system info
+  retry-count: 0               # 0 = no retry; 2 = up to 3 total attempts
+  stop-on-fail: true           # stop remaining steps when a step fails
+  environment: DEV
+  browser: CHROME
 
-# ─── Screenshot (legacy ScreenshotUtils for SCREENSHOT action) ───────────────
-screenshot:
-  output:
-    dir: reports/screenshots
-
-# ─── Logging (see logback-spring.xml for full config) ────────────────────────
+# ─── Logging (see logback-spring.xml) ────────────────────────────────────────
 logging:
   config: classpath:logback-spring.xml

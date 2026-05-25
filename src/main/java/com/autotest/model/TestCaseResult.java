@@ -15,17 +15,16 @@ import java.util.List;
 @AllArgsConstructor
 public class TestCaseResult {
 
-    private String testCaseName;
+    private String        tcId;
+    private String        moduleName;
     private LocalDateTime startTime;
     private LocalDateTime endTime;
-    private long totalDurationMs;
+    private long          totalDurationMs;
 
     @Builder.Default
     private List<StepResult> stepResults = Collections.emptyList();
 
-    public long getTotalSteps() {
-        return stepResults.size();
-    }
+    public long getTotalSteps()   { return stepResults.size(); }
 
     public long getPassedSteps() {
         return stepResults.stream().filter(r -> r.getStatus() == StepStatus.PASS).count();

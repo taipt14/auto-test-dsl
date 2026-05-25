@@ -23,28 +23,41 @@ public class WaitUtils {
     @Value("${webdriver.explicit.wait:15}")
     private int explicitWaitSeconds;
 
+    // ─── Driver-explicit API (preferred — actions pass their driver) ──────────
+
+    public WebElement waitForElementVisible(WebDriver driver, By locator) {
+        return wait(driver).until(ExpectedConditions.visibilityOfElementLocated(locator));
+    }
+
+    public WebElement waitForElementClickable(WebDriver driver, By locator) {
+        return wait(driver).until(ExpectedConditions.elementToBeClickable(locator));
+    }
+
+    public boolean waitForTextPresent(WebDriver driver, By locator, String text) {
+        return wait(driver).until(ExpectedConditions.textToBePresentInElementLocated(locator, text));
+    }
+
+    public boolean waitForUrlContains(WebDriver driver, String urlFragment) {
+        return wait(driver).until(ExpectedConditions.urlContains(urlFragment));
+    }
+
+    public boolean waitForElementInvisible(WebDriver driver, By locator) {
+        return wait(driver).until(ExpectedConditions.invisibilityOfElementLocated(locator));
+    }
+
+    // ─── Legacy convenience methods (resolve driver from DriverManager) ───────
+
     public WebElement waitForElementVisible(By locator) {
-        return buildWait().until(ExpectedConditions.visibilityOfElementLocated(locator));
+        return waitForElementVisible(driverManager.getDriver(), locator);
     }
 
     public WebElement waitForElementClickable(By locator) {
-        return buildWait().until(ExpectedConditions.elementToBeClickable(locator));
+        return waitForElementClickable(driverManager.getDriver(), locator);
     }
 
-    public boolean waitForTextPresent(By locator, String text) {
-        return buildWait().until(ExpectedConditions.textToBePresentInElementLocated(locator, text));
-    }
+    // ─────────────────────────────────────────────────────────────────────────
 
-    public boolean waitForUrlContains(String urlFragment) {
-        return buildWait().until(ExpectedConditions.urlContains(urlFragment));
-    }
-
-    public boolean waitForElementInvisible(By locator) {
-        return buildWait().until(ExpectedConditions.invisibilityOfElementLocated(locator));
-    }
-
-    private WebDriverWait buildWait() {
-        WebDriver driver = driverManager.getDriver();
+    private WebDriverWait wait(WebDriver driver) {
         return new WebDriverWait(driver, Duration.ofSeconds(explicitWaitSeconds));
     }
 }

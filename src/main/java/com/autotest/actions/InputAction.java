@@ -1,5 +1,7 @@
 package com.autotest.actions;
 
+import com.autotest.context.ExecutionContext;
+import com.autotest.driver.DriverManager;
 import com.autotest.exception.ActionExecutionException;
 import com.autotest.locator.LocatorRepository;
 import com.autotest.model.TestStep;
@@ -15,28 +17,26 @@ import org.springframework.stereotype.Component;
 @RequiredArgsConstructor
 public class InputAction implements ActionHandler {
 
-    private final LocatorRepository locatorRepository;
-    private final WaitUtils waitUtils;
+    private final DriverManager      driverManager;
+    private final LocatorRepository  locatorRepository;
+    private final WaitUtils          waitUtils;
 
     @Override
-    public void execute(TestStep step) {
+    public String getActionType() { return "INPUT"; }
+
+    @Override
+    public void execute(TestStep step, ExecutionContext context) {
         String target = step.getTarget();
-        String value  = step.getValue();
+        String value  = context.resolve(step.getInput());   // resolves ${VAR} tokens
 
         if (target == null || target.isBlank()) {
-            throw new ActionExecutionException(
-                    "INPUT requires a target element in the 'Target' column at step " + step.getStepNumber());
+            throw new ActionExecutionException("INPUT requires a Target element. Step: " + step.getStep());
         }
-        log.info("Step {}: Inputting '{}' into '{}'", step.getStepNumber(), value, target);
 
-        By locator = locatorRepository.getLocator(target);
-        WebElement element = waitUtils.waitForElementVisible(locator);
+        By         locator = locatorRepository.getLocator(context.resolve(target));
+        WebElement element = waitUtils.waitForElementVisible(driverManager.getDriver(), locator);
         element.clear();
         element.sendKeys(value != null ? value : "");
-    }
-
-    @Override
-    public String getActionType() {
-        return "INPUT";
+        log.debug("Step {}: INPUT [{}] → {}", step.getStep(), value, target);
     }
 }

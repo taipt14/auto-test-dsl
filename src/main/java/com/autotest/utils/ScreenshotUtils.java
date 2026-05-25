@@ -22,7 +22,7 @@ public class ScreenshotUtils {
 
     private static final DateTimeFormatter TIMESTAMP = DateTimeFormatter.ofPattern("yyyyMMdd_HHmmss_SSS");
 
-    @Value("${screenshot.output.dir:target/screenshots}")
+    @Value("${reporting.screenshot-dir:reports/screenshots}")
     private String outputDir;
 
     public String takeScreenshot(WebDriver driver, String name) {

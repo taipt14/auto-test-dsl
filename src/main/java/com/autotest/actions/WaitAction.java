@@ -1,5 +1,6 @@
 package com.autotest.actions;
 
+import com.autotest.context.ExecutionContext;
 import com.autotest.exception.ActionExecutionException;
 import com.autotest.model.TestStep;
 import lombok.extern.slf4j.Slf4j;
@@ -10,32 +11,31 @@ import org.springframework.stereotype.Component;
 public class WaitAction implements ActionHandler {
 
     @Override
-    public void execute(TestStep step) {
-        String value = step.getValue();
-        if (value == null || value.isBlank()) {
-            throw new ActionExecutionException(
-                    "WAIT requires a duration in milliseconds in the 'Value' column at step " + step.getStepNumber());
+    public String getActionType() { return "WAIT"; }
+
+    @Override
+    public void execute(TestStep step, ExecutionContext context) {
+        String raw = firstNonBlank(step.getInput(), step.getTarget());
+        if (raw == null) {
+            throw new ActionExecutionException("WAIT requires a millisecond value in Input or Target. Step: " + step.getStep());
         }
 
-        long waitMs;
-        try {
-            waitMs = Long.parseLong(value.trim());
-        } catch (NumberFormatException e) {
-            throw new ActionExecutionException(
-                    "WAIT value must be a number (milliseconds), got: '" + value + "' at step " + step.getStepNumber());
+        long ms;
+        try { ms = Long.parseLong(raw.trim()); }
+        catch (NumberFormatException e) {
+            throw new ActionExecutionException("WAIT value must be numeric (ms), got: '" + raw + "'. Step: " + step.getStep());
         }
 
-        log.info("Step {}: Waiting for {} ms", step.getStepNumber(), waitMs);
-        try {
-            Thread.sleep(waitMs);
-        } catch (InterruptedException e) {
+        log.debug("Step {}: WAIT {}ms", step.getStep(), ms);
+        try { Thread.sleep(ms); }
+        catch (InterruptedException e) {
             Thread.currentThread().interrupt();
-            throw new ActionExecutionException("WAIT interrupted at step " + step.getStepNumber(), e);
+            throw new ActionExecutionException("WAIT interrupted at step " + step.getStep(), e);
         }
     }
 
-    @Override
-    public String getActionType() {
-        return "WAIT";
+    private String firstNonBlank(String... vals) {
+        for (String v : vals) { if (v != null && !v.isBlank()) return v; }
+        return null;
     }
 }

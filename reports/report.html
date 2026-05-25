@@ -32,10 +32,10 @@
 </ul>
 <ul class="nav-right">
 <li class="m-r-10">
-<a href="#"><span class="badge badge-primary">DLS Automation Report</span></a>
+<a href="#"><span class="badge badge-primary">Enterprise Automation Report</span></a>
 </li>
 <li class="m-r-10">
-<a href="#"><span class="badge badge-primary">May 24, 2026 11:03:15 PM</span></a>
+<a href="#"><span class="badge badge-primary">May 25, 2026 04:39:22 PM</span></a>
 </li>
 </ul>
 </div>
@@ -79,9 +79,9 @@
           tag=""
           device="">
           <div class="test-detail">
-            <p class="name"><b>testcase</b></p>
+            <p class="name"><b>[Module]</b> Login</p>
             <p class="text-sm">
-              <span>11:03:16 PM</span> / <span>00:00:26:401</span>
+              <span>4:39:23 PM</span> / <span>00:00:50:218</span>
               <span class="badge fail-bg log float-right">Fail</span>
             </p>
           </div>
@@ -89,16 +89,15 @@
 <div class="detail-head">
 <div class="p-v-10">
 <div class="info">
-<h5 class="test-status text-fail"><b>testcase</b></h5>
-<span class='badge badge-success'>05.24.2026 11:03:16 PM</span>
-<span class='badge badge-danger'>05.24.2026 11:03:42 PM</span>
-<span class='badge badge-default'>00:00:26:401</span>
+<h5 class="test-status text-fail"><b>[Module]</b> Login</h5>
+<span class='badge badge-success'>05.25.2026 4:39:23 PM</span>
+<span class='badge badge-danger'>05.25.2026 4:40:13 PM</span>
+<span class='badge badge-default'>00:00:50:218</span>
 &middot; <span class='uri-anchor badge badge-default'>#test-id=1</span>
 <span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
 <span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
 <span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
 </div>
-<div class="m-t-10 m-l-5">Total steps: 7</div>
 </div>
 </div><div class="detail-body mt-4">
 <table class="table table-sm">
@@ -106,163 +105,319 @@
   <tbody>
       <tr class="event-row">
         <td><span class="badge log info-bg">Info</span></td>
-        <td>11:03:16 PM</td>
+        <td>4:40:13 PM</td>
         <td>
-          Test started at: 2026-05-24 23:03:16
+          Module finished — 0/2 test cases passed
         </td>
       </tr>
+  </tbody>
+</table>
+</div>
+  <div class="mt-4">  <div class="accordion" role="tablist">
+      <div class="card">
+        <div class="card-header">
+          <div class="card-toolbar node-info">
+            <ul class="list-inline d-none d-sm-block">
+              <li><span class="badge fail-bg log ">Fail</span></li>
+              <li><span class='badge badge-default'>00:33:881</span></li>
+              <li><span><i class="fa fa-paperclip"></i></span></li>
+            </ul>
+          </div>
+          <div class="card-title">
+            <a class="node " id="2"><span><b>LOGIN_001</b></span></a>
+            <div class="node-attr">
+            </div>
+          </div>
+        </div>
+        <div class="">
+          <div class="card-body">
+            <p>Steps: 8</p>
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
       <tr class="event-row">
         <td><span class="badge log info-bg">Info</span></td>
-        <td>11:03:16 PM</td>
+        <td>4:39:23 PM</td>
         <td>
-          <b>Step 1</b> | <code>OPEN_URL</code> | target=<i></i> value=<i>https://opensource-demo.orangehrmlive.com/web/index.php/auth/login</i>
+          <b>Step 1</b> | <code>OPEN_URL</code> | target=<i></i> input=<i>https://www.saucedemo.com/</i> expected=<i></i> assertion=<i></i> | <small>Open login page</small>
         </td>
       </tr>
       <tr class="event-row">
         <td><span class="badge log pass-bg">Pass</span></td>
-        <td>11:03:21 PM</td>
+        <td>4:39:35 PM</td>
         <td>
-          <span class='badge white-text green'>✔ Step 1 [OPEN_URL]  (5571 ms)</span>
+          <span class='badge white-text green'>✔ Step 1 [OPEN_URL] (12001 ms)</span>
         </td>
       </tr>
       <tr class="event-row">
         <td><span class="badge log info-bg">Info</span></td>
-        <td>11:03:21 PM</td>
+        <td>4:39:35 PM</td>
         <td>
-          <b>Step 2</b> | <code>INPUT</code> | target=<i>username</i> value=<i>Admin</i>
+          <b>Step 2</b> | <code>INPUT</code> | target=<i>username</i> input=<i>standard_user</i> expected=<i></i> assertion=<i></i> | <small>Enter username</small>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>4:39:35 PM</td>
+        <td>
+          <span class='badge white-text green'>✔ Step 2 [INPUT] (299 ms)</span>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>4:39:35 PM</td>
+        <td>
+          <b>Step 3</b> | <code>INPUT</code> | target=<i>password</i> input=<i>secret_sauce</i> expected=<i></i> assertion=<i></i> | <small>Enter password</small>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>4:39:36 PM</td>
+        <td>
+          <span class='badge white-text green'>✔ Step 3 [INPUT] (182 ms)</span>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>4:39:36 PM</td>
+        <td>
+          <b>Step 4</b> | <code>CLICK</code> | target=<i>btnLogin</i> input=<i></i> expected=<i></i> assertion=<i></i> | <small>Click Login button</small>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>4:39:36 PM</td>
+        <td>
+          <span class='badge white-text green'>✔ Step 4 [CLICK] (308 ms)</span>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>4:39:36 PM</td>
+        <td>
+          <b>Step 5</b> | <code>SCREENSHOT</code> | target=<i></i> input=<i>after_login_click</i> expected=<i></i> assertion=<i></i> | <small>Screenshot after login</small>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>4:39:36 PM</td>
+        <td>
+          <span class='badge white-text green'>✔ Step 5 [SCREENSHOT] (203 ms)</span>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>4:39:36 PM</td>
+        <td>
+          <b>Step 6</b> | <code>VERIFY_URL</code> | target=<i></i> input=<i></i> expected=<i>https://www.saucedemo.com/inventory.html</i> assertion=<i>CONTAINS</i> | <small>Verify redirect to dashboard</small>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>4:39:36 PM</td>
+        <td>
+          <span class='badge white-text green'>✔ Step 6 [VERIFY_URL] (10 ms) | actual=<b>https://www.saucedemo.com/inventory.html</b></span>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>4:39:36 PM</td>
+        <td>
+          <b>Step 7</b> | <code>VERIFY_TEXT</code> | target=<i>dashboardHeader</i> input=<i></i> expected=<i>Dashboard</i> assertion=<i>CONTAINS</i> | <small>Verify dashboard heading</small>
         </td>
       </tr>
       <tr class="event-row">
         <td><span class="badge log fail-bg">Fail</span></td>
-        <td>11:03:42 PM</td>
+        <td>4:39:57 PM</td>
         <td>
-          <span class='badge white-text red'>✘ Step 2 [INPUT]  (20608 ms)</span>
+          <span class='badge white-text red'>✘ Step 7 [VERIFY_TEXT] (20849 ms)</span>
         </td>
       </tr>
       <tr class="event-row">
         <td><span class="badge log fail-bg">Fail</span></td>
-        <td>11:03:42 PM</td>
+        <td>4:39:57 PM</td>
         <td>
-          <b>Error:</b> Expected condition failed: waiting for visibility of element located by By.id: username (tried for 15 second(s) with 500 milliseconds interval)
+          <table class='markup-table table '><tr><td></td><td>Value</td></tr><tr><td>Expected</td><td>Dashboard</td></tr><tr><td>Actual</td><td></td></tr><tr><td>Assertion</td><td>CONTAINS</td></tr></table>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log fail-bg">Fail</span></td>
+        <td>4:39:57 PM</td>
+        <td>
+          <b>Error:</b> Expected condition failed: waiting for visibility of element located by By.xpath: //h6[contains(@class,'oxd-topbar-header-breadcrumb')] (tried for 15 second(s) with 500 milliseconds interval)
 Build info: version: '4.18.1', revision: 'b1d3319b48'
-System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.19'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.18'
 Driver info: org.openqa.selenium.chrome.ChromeDriver
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 148.0.7778.179, chrome: {chromedriverVersion: 148.0.7778.178 (d096af1c9e9..., userDataDir: C:\Users\PC\AppData\Local\T...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:60804}, goog:processID: 16812, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:60804/devtoo..., se:cdpVersion: 148.0.7778.179, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: dc64b8919d71e925d17790f805c1aec3
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 148.0.7778.179, chrome: {chromedriverVersion: 148.0.7778.178 (d096af1c9e9..., userDataDir: C:\Users\taipt\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:55521}, goog:processID: 4992, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:55521/devtoo..., se:cdpVersion: 148.0.7778.179, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 34cd6b9fc73c9ef82607e1edf5a060ad
         </td>
       </tr>
       <tr class="event-row">
         <td><span class="badge log fail-bg">Fail</span></td>
-        <td>11:03:42 PM</td>
-        <td>
-          <div class='row'>
- <div class='col-md-12'>
-  <textarea readonly class='code-block'>org.openqa.selenium.TimeoutException: Expected condition failed: waiting for visibility of element located by By.id: username (tried for 15 second(s) with 500 milliseconds interval)
-Build info: version: '4.18.1', revision: 'b1d3319b48'
-System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.19'
-Driver info: org.openqa.selenium.chrome.ChromeDriver
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 148.0.7778.179, chrome: {chromedriverVersion: 148.0.7778.178 (d096af1c9e9..., userDataDir: C:\Users\PC\AppData\Local\T...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:60804}, goog:processID: 16812, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:60804/devtoo..., se:cdpVersion: 148.0.7778.179, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: dc64b8919d71e925d17790f805c1aec3
-	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:84)
-	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:228)
-	at com.autotest.utils.WaitUtils.waitForElementVisible(WaitUtils.java:27)
-	at com.autotest.actions.InputAction.execute(InputAction.java:33)
-	at com.autotest.executor.GenericExecutor.executeStepWithRetry(GenericExecutor.java:129)
-	at com.autotest.executor.GenericExecutor.execute(GenericExecutor.java:89)
-	at com.autotest.runner.TestSuiteRunner.run(TestSuiteRunner.java:39)
-	at org.springframework.boot.SpringApplication.lambda$callRunner$5(SpringApplication.java:790)
-	at org.springframework.util.function.ThrowingConsumer$1.acceptWithException(ThrowingConsumer.java:83)
-	at org.springframework.util.function.ThrowingConsumer.accept(ThrowingConsumer.java:60)
-	at org.springframework.util.function.ThrowingConsumer$1.accept(ThrowingConsumer.java:88)
-	at org.springframework.boot.SpringApplication.callRunner(SpringApplication.java:798)
-	at org.springframework.boot.SpringApplication.callRunner(SpringApplication.java:789)
-	at org.springframework.boot.SpringApplication.lambda$callRunners$3(SpringApplication.java:774)
-	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.accept(ForEachOps.java:183)
-	at java.base/java.util.stream.SortedOps$SizedRefSortingSink.end(SortedOps.java:357)
-	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:510)
-	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499)
-	at java.base/java.util.stream.ForEachOps$ForEachOp.evaluateSequential(ForEachOps.java:150)
-	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.evaluateSequential(ForEachOps.java:173)
-	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234)
-	at java.base/java.util.stream.ReferencePipeline.forEach(ReferencePipeline.java:596)
-	at org.springframework.boot.SpringApplication.callRunners(SpringApplication.java:774)
-	at org.springframework.boot.SpringApplication.run(SpringApplication.java:341)
-	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1354)
-	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1343)
-	at com.autotest.AutoTestApplication.main(AutoTestApplication.java:12)
-</textarea>
- </div>
-</div>
-
-        </td>
-      </tr>
-      <tr class="event-row">
-        <td><span class="badge log fail-bg">Fail</span></td>
-        <td>11:03:42 PM</td>
+        <td>4:39:57 PM</td>
         <td>
           
     <div class="row mb-3"><div class="col-md-3">
-<img data-featherlight='D:\04.PROJECT\03.AUTO-TEST\dls-project\reports\screenshots\testcase_step_2_20260524_230342_197.png' src="D:\04.PROJECT\03.AUTO-TEST\dls-project\reports\screenshots\testcase_step_2_20260524_230342_197.png">
+<img data-featherlight='C:\01.PROJECT\01.AUTO-TEST\auto-test-dsl\reports\screenshots\LOGIN_001_step_7_20260525_163957_260.png' src="C:\01.PROJECT\01.AUTO-TEST\auto-test-dsl\reports\screenshots\LOGIN_001_step_7_20260525_163957_260.png">
     <div class="title">Failure Screenshot</div>
     </div></div>
         </td>
       </tr>
       <tr class="event-row">
         <td><span class="badge log skip-bg">Skip</span></td>
-        <td>11:03:42 PM</td>
+        <td>4:39:57 PM</td>
         <td>
-          <span class='badge white-text orange'>⊘ Step 3 [INPUT] SKIPPED (prior failure)</span>
-        </td>
-      </tr>
-      <tr class="event-row">
-        <td><span class="badge log skip-bg">Skip</span></td>
-        <td>11:03:42 PM</td>
-        <td>
-          <span class='badge white-text orange'>⊘ Step 4 [CLICK] SKIPPED (prior failure)</span>
-        </td>
-      </tr>
-      <tr class="event-row">
-        <td><span class="badge log skip-bg">Skip</span></td>
-        <td>11:03:42 PM</td>
-        <td>
-          <span class='badge white-text orange'>⊘ Step 5 [SCREENSHOT] SKIPPED (prior failure)</span>
-        </td>
-      </tr>
-      <tr class="event-row">
-        <td><span class="badge log skip-bg">Skip</span></td>
-        <td>11:03:42 PM</td>
-        <td>
-          <span class='badge white-text orange'>⊘ Step 6 [VERIFY_TEXT] SKIPPED (prior failure)</span>
-        </td>
-      </tr>
-      <tr class="event-row">
-        <td><span class="badge log skip-bg">Skip</span></td>
-        <td>11:03:42 PM</td>
-        <td>
-          <span class='badge white-text orange'>⊘ Step 7 [SCREENSHOT] SKIPPED (prior failure)</span>
+          <span class='badge white-text orange'>⊘ Step 8 [SCREENSHOT] SKIPPED</span>
         </td>
       </tr>
       <tr class="event-row">
         <td><span class="badge log fail-bg">Fail</span></td>
-        <td>11:03:42 PM</td>
+        <td>4:39:57 PM</td>
         <td>
-          <table style='border-collapse:collapse;width:100%'>
-  <tr><td style='padding:4px 8px'><b>Status</b></td>
-      <td style='padding:4px 8px'><span style='color:red'>FAILED</span></td></tr>
-  <tr><td style='padding:4px 8px'><b>Total Steps</b></td>
-      <td style='padding:4px 8px'>7</td></tr>
-  <tr><td style='padding:4px 8px'><b>Passed</b></td>
-      <td style='padding:4px 8px;color:green'>1</td></tr>
-  <tr><td style='padding:4px 8px'><b>Failed</b></td>
-      <td style='padding:4px 8px;color:red'>1</td></tr>
-  <tr><td style='padding:4px 8px'><b>Skipped</b></td>
-      <td style='padding:4px 8px;color:orange'>5</td></tr>
-  <tr><td style='padding:4px 8px'><b>Pass Rate</b></td>
-      <td style='padding:4px 8px'>14.3%</td></tr>
-  <tr><td style='padding:4px 8px'><b>Duration</b></td>
-      <td style='padding:4px 8px'>26397 ms</td></tr>
+          <table class='markup-table table '><tr><td>Metric</td><td>Value</td></tr><tr><td>Status</td><td>FAILED</td></tr><tr><td>Pass Rate</td><td>75.0%</td></tr><tr><td>Total Steps</td><td>8</td></tr><tr><td>Passed</td><td>6</td></tr><tr><td>Failed</td><td>1</td></tr><tr><td>Skipped</td><td>1</td></tr><tr><td>Duration</td><td>33877 ms</td></tr></table>
+        </td>
+      </tr>
+  </tbody>
 </table>
-
+          </div>
+        </div>
+      </div>
+      <div class="card">
+        <div class="card-header">
+          <div class="card-toolbar node-info">
+            <ul class="list-inline d-none d-sm-block">
+              <li><span class="badge fail-bg log ">Fail</span></li>
+              <li><span class='badge badge-default'>00:15:723</span></li>
+              <li><span><i class="fa fa-paperclip"></i></span></li>
+            </ul>
+          </div>
+          <div class="card-title">
+            <a class="node " id="3"><span><b>LOGIN_002</b></span></a>
+            <div class="node-attr">
+            </div>
+          </div>
+        </div>
+        <div class="">
+          <div class="card-body">
+            <p>Steps: 4</p>
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>4:39:58 PM</td>
+        <td>
+          <b>Step 1</b> | <code>CLICK</code> | target=<i>openMenu</i> input=<i></i> expected=<i></i> assertion=<i></i> | <small>Click user dropdown</small>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>4:39:58 PM</td>
+        <td>
+          <span class='badge white-text green'>✔ Step 1 [CLICK] (158 ms)</span>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>4:39:58 PM</td>
+        <td>
+          <b>Step 2</b> | <code>CLICK</code> | target=<i>logoutLink</i> input=<i></i> expected=<i></i> assertion=<i></i> | <small>Click Logout</small>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log fail-bg">Fail</span></td>
+        <td>4:40:13 PM</td>
+        <td>
+          <span class='badge white-text red'>✘ Step 2 [CLICK] (15563 ms)</span>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log fail-bg">Fail</span></td>
+        <td>4:40:13 PM</td>
+        <td>
+          <b>Error:</b> Expected condition failed: waiting for element to be clickable: By.id: logout_sidebar_link (tried for 15 second(s) with 500 milliseconds interval)
+Build info: version: '4.18.1', revision: 'b1d3319b48'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.18'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 148.0.7778.179, chrome: {chromedriverVersion: 148.0.7778.178 (d096af1c9e9..., userDataDir: C:\Users\taipt\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:55521}, goog:processID: 4992, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:55521/devtoo..., se:cdpVersion: 148.0.7778.179, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 34cd6b9fc73c9ef82607e1edf5a060ad
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log fail-bg">Fail</span></td>
+        <td>4:40:13 PM</td>
+        <td>
+          
+    <div class="row mb-3"><div class="col-md-3">
+<img data-featherlight='C:\01.PROJECT\01.AUTO-TEST\auto-test-dsl\reports\screenshots\LOGIN_002_step_2_20260525_164013_550.png' src="C:\01.PROJECT\01.AUTO-TEST\auto-test-dsl\reports\screenshots\LOGIN_002_step_2_20260525_164013_550.png">
+    <div class="title">Failure Screenshot</div>
+    </div></div>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log skip-bg">Skip</span></td>
+        <td>4:40:13 PM</td>
+        <td>
+          <span class='badge white-text orange'>⊘ Step 3 [VERIFY_URL] SKIPPED</span>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log skip-bg">Skip</span></td>
+        <td>4:40:13 PM</td>
+        <td>
+          <span class='badge white-text orange'>⊘ Step 4 [VERIFY_TITLE] SKIPPED</span>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log fail-bg">Fail</span></td>
+        <td>4:40:13 PM</td>
+        <td>
+          <table class='markup-table table '><tr><td>Metric</td><td>Value</td></tr><tr><td>Status</td><td>FAILED</td></tr><tr><td>Pass Rate</td><td>25.0%</td></tr><tr><td>Total Steps</td><td>4</td></tr><tr><td>Passed</td><td>1</td></tr><tr><td>Failed</td><td>1</td></tr><tr><td>Skipped</td><td>2</td></tr><tr><td>Duration</td><td>15723 ms</td></tr></table>
+        </td>
+      </tr>
+  </tbody>
+</table>
+          </div>
+        </div>
+      </div>
+  </div>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="fail" test-id="4"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">EXECUTION SUMMARY</p>
+            <p class="text-sm">
+              <span>4:40:14 PM</span> / <span>00:00:00:000</span>
+              <span class="badge fail-bg log float-right">Fail</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-fail">EXECUTION SUMMARY</h5>
+<span class='badge badge-success'>05.25.2026 4:40:14 PM</span>
+<span class='badge badge-danger'>05.25.2026 4:40:14 PM</span>
+<span class='badge badge-default'>00:00:00:000</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=4</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log fail-bg">Fail</span></td>
+        <td>4:40:14 PM</td>
+        <td>
+          <table class='markup-table table '><tr><td>Metric</td><td>Value</td></tr><tr><td>Total Modules</td><td>1</td></tr><tr><td>Total Test Cases</td><td>2</td></tr><tr><td>Passed TCs</td><td>0</td></tr><tr><td>Failed TCs</td><td>2</td></tr><tr><td>TC Pass Rate</td><td>0.0%</td></tr><tr><td>Total Steps</td><td>12</td></tr><tr><td>Passed Steps</td><td>7</td></tr><tr><td>Failed Steps</td><td>2</td></tr><tr><td>Skipped Steps</td><td>3</td></tr><tr><td>Step Pass Rate</td><td>58.3%</td></tr><tr><td>Execution Time</td><td>50425 ms</td></tr><tr><td>Start Time</td><td>2026-05-25 16:39:23</td></tr><tr><td>End Time</td><td>2026-05-25 16:40:14</td></tr></table>
         </td>
       </tr>
   </tbody>
@@ -284,13 +439,13 @@ Session ID: dc64b8919d71e925d17790f805c1aec3
 <div class="col-md-3">
 <div class="card"><div class="card-body">
 <p class="m-b-0">Started</p>
-<h3>May 24, 2026 11:03:15 PM</h3>
+<h3>May 25, 2026 04:39:22 PM</h3>
 </div></div>
 </div>
 <div class="col-md-3">
 <div class="card"><div class="card-body">
 <p class="m-b-0">Ended</p>
-<h3>May 24, 2026 11:03:42 PM</h3>
+<h3>May 25, 2026 04:40:14 PM</h3>
 </div></div>
 </div>
 <div class="col-md-3">
@@ -302,12 +457,12 @@ Session ID: dc64b8919d71e925d17790f805c1aec3
 <div class="col-md-3">
 <div class="card"><div class="card-body">
 <p class="m-b-0 text-fail">Tests Failed</p>
-<h3>1</h3>
+<h3>2</h3>
 </div></div>
 </div>
 </div>
 <div class="row">
-<div class="col-md-6">
+<div class="col-md-4">
 <div class="card">
 <div class="card-header">
 <h6 class="card-title">Tests</h6>
@@ -323,14 +478,34 @@ Session ID: dc64b8919d71e925d17790f805c1aec3
 </small>
 </div>
 <div>
-<small data-tooltip='100%'><b>1</b> tests failed,
+<small data-tooltip='100%'><b>2</b> tests failed,
 <b>0</b> skipped, <b data-tooltip='0%'>0</b> others
 </small>
 </div>
 </div>
 </div>
 </div>
-<div class="col-md-6">
+<div class="col-md-4">
+<div class="card">
+<div class="card-header">
+<h6 class="card-title">Steps</h6>
+</div>
+<div class="card-body">
+<div class="">
+<canvas id='child-analysis' width='115' height='90'></canvas>
+</div>
+</div>
+<div class="card-footer">
+<div><small data-tooltip='0%'><b>0</b> steps passed</small></div>
+<div>
+<small data-tooltip='100%'><b>2</b> steps failed,
+<b>0</b> skipped, <b data-tooltip='%'>0</b> others
+</small>
+</div>
+</div>
+</div>
+</div>
+<div class="col-md-4">
 <div class="card">
 <div class="card-header">
 <h6 class="card-title">Log events</h6>
@@ -341,10 +516,10 @@ Session ID: dc64b8919d71e925d17790f805c1aec3
 </div>
 </div>
 <div class="card-footer">
-<div><small data-tooltip='7%'><b>1</b> events passed</small></div>
+<div><small data-tooltip='23%'><b>7</b> events passed</small></div>
 <div>
-<small data-tooltip='35%'><b>5</b> events failed,
-<b data-tooltip='%'>8</b> others
+<small data-tooltip='33%'><b>10</b> events failed,
+<b data-tooltip='%'>13</b> others
 </small>
 </div>
 </div>
@@ -360,7 +535,7 @@ Session ID: dc64b8919d71e925d17790f805c1aec3
 </div></div>
 <script>
 var timeline = {
-"<b>testcase</b>":26.401
+"<b>[Module]</b> Login":50.218,"EXECUTION SUMMARY":0
 };
 </script>
 <div class="row">
@@ -372,11 +547,11 @@ var timeline = {
 <tbody>
 <tr>
 <td>OS</td>
-<td>Windows 11 amd64</td>
+<td>Windows 11</td>
 </tr>
 <tr>
 <td>Java</td>
-<td>17.0.19</td>
+<td>17.0.18</td>
 </tr>
 <tr>
 <td>Browser</td>
@@ -385,10 +560,6 @@ var timeline = {
 <tr>
 <td>Environment</td>
 <td>DEV</td>
-</tr>
-<tr>
-<td>Report Path</td>
-<td>D:\04.PROJECT\03.AUTO-TEST\dls-project\reports\report.html</td>
 </tr>
 </tbody>
 </table></div>
@@ -400,12 +571,12 @@ var timeline = {
 var statusGroup = {
 parentCount: 5,
 passParent: 0,
-failParent: 1,
+failParent: 2,
 warningParent: 0,
 skipParent: 0,
 childCount: 5,
 passChild: 0,
-failChild: 0,
+failChild: 2,
 warningChild: 0,
 skipChild: 0,
 infoChild: 0,
@@ -416,11 +587,11 @@ warningGrandChild: 0,
 skipGrandChild: 0,
 infoGrandChild: 0,
 eventsCount: 5,
-passEvents: 1,
-failEvents: 5,
+passEvents: 7,
+failEvents: 10,
 warningEvents: 0,
-skipEvents: 5,
-infoEvents: 3
+skipEvents: 3,
+infoEvents: 10
 };
 </script>        </div>
       </div>

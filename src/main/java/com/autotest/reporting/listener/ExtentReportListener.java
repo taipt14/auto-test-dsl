@@ -2,219 +2,243 @@ package com.autotest.reporting.listener;
 
 import com.aventstack.extentreports.ExtentReports;
 import com.aventstack.extentreports.ExtentTest;
+import com.aventstack.extentreports.MediaEntityBuilder;
 import com.aventstack.extentreports.Status;
-import com.aventstack.extentreports.markuputils.CodeLanguage;
 import com.aventstack.extentreports.markuputils.ExtentColor;
 import com.aventstack.extentreports.markuputils.MarkupHelper;
 import com.aventstack.extentreports.reporter.ExtentSparkReporter;
 import com.aventstack.extentreports.reporter.configuration.Theme;
 import com.autotest.config.ReportConfig;
-import com.autotest.model.StepResult;
-import com.autotest.model.TestCase;
-import com.autotest.model.TestCaseResult;
-import com.autotest.model.TestStep;
+import com.autotest.model.*;
 import jakarta.annotation.PostConstruct;
 import lombok.RequiredArgsConstructor;
 import lombok.extern.slf4j.Slf4j;
-import org.springframework.beans.factory.DisposableBean;
 import org.springframework.core.annotation.Order;
 import org.springframework.stereotype.Component;
 
 import java.io.IOException;
 import java.nio.file.Files;
-import java.nio.file.Path;
 import java.nio.file.Paths;
 import java.time.format.DateTimeFormatter;
+import java.util.LinkedHashMap;
+import java.util.List;
+import java.util.Map;
 
 /**
- * ExecutionListener that generates an interactive HTML report using ExtentReports 5.
+ * Generates an interactive HTML report (ExtentReports 5) grouped by Module → TestCase.
  *
- * Report path: {reporting.output-dir}/report.html
- * Screenshots embedded on failure.
- * System info (OS, Java, Browser, Env) shown in the report sidebar.
+ * Report tree:
+ *   ► Module (sheet name)
+ *     ► TC_ID
+ *       ► Step logs with Expected / Actual / Assertion
  *
- * Order(2) — fires after LoggingListener so logs appear before report flush.
+ * Report is flushed on {@link #onExecutionComplete}. Dark theme + timeline enabled.
  */
 @Slf4j
 @Component
 @Order(2)
 @RequiredArgsConstructor
-public class ExtentReportListener implements ExecutionListener, DisposableBean {
+public class ExtentReportListener implements ExecutionListener {
 
-    private static final DateTimeFormatter DT_FMT = DateTimeFormatter.ofPattern("yyyy-MM-dd HH:mm:ss");
+    private static final DateTimeFormatter DT = DateTimeFormatter.ofPattern("yyyy-MM-dd HH:mm:ss");
 
-    private final ReportConfig reportConfig;
+    private final ReportConfig config;
 
-    private ExtentReports extent;
-    private ExtentTest currentTest;
-    private String reportPath;
+    private ExtentReports             extent;
+    private String                    reportPath;
+    private final Map<String, ExtentTest> moduleTests = new LinkedHashMap<>();
+    private final Map<String, ExtentTest> tcTests     = new LinkedHashMap<>();
 
     @PostConstruct
     public void init() throws IOException {
-        Path outputDir = Paths.get(reportConfig.getOutputDir());
-        Files.createDirectories(outputDir);
-        Files.createDirectories(Paths.get(reportConfig.getScreenshotDir()));
+        Files.createDirectories(Paths.get(config.getOutputDir()));
+        Files.createDirectories(Paths.get(config.getScreenshotDir()));
 
-        reportPath = outputDir.resolve(reportConfig.getReportFileName()).toAbsolutePath().toString();
+        reportPath = Paths.get(config.getOutputDir(), config.getReportFileName())
+                .toAbsolutePath().toString();
 
         ExtentSparkReporter spark = new ExtentSparkReporter(reportPath);
-        spark.config().setTheme(reportConfig.isDarkTheme() ? Theme.DARK : Theme.STANDARD);
-        spark.config().setDocumentTitle(reportConfig.getReportTitle());
-        spark.config().setReportName(reportConfig.getReportName());
-        spark.config().setTimelineEnabled(reportConfig.isTimelineEnabled());
+        spark.config().setTheme(config.isDarkTheme() ? Theme.DARK : Theme.STANDARD);
+        spark.config().setDocumentTitle(config.getReportTitle());
+        spark.config().setReportName(config.getReportName());
+        spark.config().setTimelineEnabled(config.isTimelineEnabled());
         spark.config().setEncoding("UTF-8");
 
         extent = new ExtentReports();
         extent.attachReporter(spark);
-
-        extent.setSystemInfo("OS",          System.getProperty("os.name") + " " + System.getProperty("os.arch"));
+        extent.setSystemInfo("OS",          System.getProperty("os.name"));
         extent.setSystemInfo("Java",        System.getProperty("java.version"));
-        extent.setSystemInfo("Browser",     reportConfig.getBrowser());
-        extent.setSystemInfo("Environment", reportConfig.getEnvironment());
-        extent.setSystemInfo("Report Path", reportPath);
+        extent.setSystemInfo("Browser",     config.getBrowser());
+        extent.setSystemInfo("Environment", config.getEnvironment());
 
-        log.info("ExtentReports initialized → {}", reportPath);
+        log.info("ExtentReportListener initialised → {}", reportPath);
     }
 
-    // ─── Lifecycle events ────────────────────────────────────────────────────
+    // ── Module ────────────────────────────────────────────────────────────────
 
     @Override
-    public void onTestStart(TestCase testCase) {
-        currentTest = extent.createTest(
-                "<b>" + testCase.getName() + "</b>",
-                "Total steps: " + testCase.getTotalSteps()
-        );
-        currentTest.info("Test started at: " + java.time.LocalDateTime.now().format(DT_FMT));
+    public void onModuleStart(String moduleName) {
+        ExtentTest t = extent.createTest("<b>[Module]</b> " + moduleName);
+        moduleTests.put(moduleName, t);
     }
+
+    @Override
+    public void onModuleFinish(String moduleName, List<TestCaseResult> results) {
+        long passed = results.stream().filter(TestCaseResult::isSuccess).count();
+        ExtentTest t = moduleTests.get(moduleName);
+        if (t == null) return;
+        t.info(String.format("Module finished — %d/%d test cases passed", passed, results.size()));
+    }
+
+    // ── TestCase ──────────────────────────────────────────────────────────────
+
+    @Override
+    public void onTestCaseStart(TestCase tc) {
+        ExtentTest module = moduleTests.get(tc.getModuleName());
+        if (module == null) return;
+        ExtentTest tcTest = module.createNode(
+                "<b>" + tc.getTcId() + "</b>",
+                "Steps: " + tc.getTotalSteps());
+        tcTests.put(tcKey(tc.getModuleName(), tc.getTcId()), tcTest);
+    }
+
+    @Override
+    public void onTestCaseFinish(TestCaseResult r) {
+        ExtentTest t = tcTest(r.getModuleName(), r.getTcId());
+        if (t == null) return;
+
+        String[][] summary = {
+            {"Metric", "Value"},
+            {"Status",     r.isSuccess() ? "PASSED" : "FAILED"},
+            {"Pass Rate",  String.format("%.1f%%", r.getPassRate())},
+            {"Total Steps", String.valueOf(r.getTotalSteps())},
+            {"Passed",     String.valueOf(r.getPassedSteps())},
+            {"Failed",     String.valueOf(r.getFailedSteps())},
+            {"Skipped",    String.valueOf(r.getSkippedSteps())},
+            {"Duration",   r.getTotalDurationMs() + " ms"}
+        };
+
+        Status status = r.isSuccess() ? Status.PASS : Status.FAIL;
+        t.log(status, MarkupHelper.createTable(summary));
+        extent.flush();
+    }
+
+    // ── Step ──────────────────────────────────────────────────────────────────
 
     @Override
     public void onStepStart(TestStep step) {
-        if (currentTest == null) return;
-        currentTest.info(String.format(
-                "<b>Step %d</b> | <code>%s</code> | target=<i>%s</i> value=<i>%s</i>",
-                step.getStepNumber(),
-                step.getAction(),
+        ExtentTest t = tcTest(step.getSheetName(), step.getTcId());
+        if (t == null) return;
+        t.info(String.format(
+                "<b>Step %d</b> | <code>%s</code>" +
+                " | target=<i>%s</i> input=<i>%s</i> expected=<i>%s</i> assertion=<i>%s</i>" +
+                " | <small>%s</small>",
+                step.getStep(),
+                nvl(step.getAction()),
                 nvl(step.getTarget()),
-                nvl(step.getValue())
-        ));
+                nvl(step.getInput()),
+                nvl(step.getExpected()),
+                nvl(step.getAssertion()),
+                nvl(step.getDescription())));
     }
 
     @Override
-    public void onStepPass(StepResult result) {
-        if (currentTest == null) return;
-        currentTest.log(
-                Status.PASS,
-                MarkupHelper.createLabel(
-                        String.format("✔ Step %d [%s]  (%d ms)",
-                                result.getStepNumber(), result.getAction(), result.getDurationMs()),
-                        ExtentColor.GREEN
-                )
-        );
+    public void onStepPass(StepResult r) {
+        ExtentTest t = tcTest(r.getModuleName(), r.getTcId());
+        if (t == null) return;
+
+        String detail = r.getActual() != null
+                ? String.format(" | actual=<b>%s</b>", r.getActual())
+                : "";
+        t.log(Status.PASS, MarkupHelper.createLabel(
+                String.format("✔ Step %d [%s] (%d ms)%s",
+                        r.getStepNumber(), r.getAction(), r.getDurationMs(), detail),
+                ExtentColor.GREEN));
     }
 
     @Override
-    public void onStepFail(StepResult result) {
-        if (currentTest == null) return;
+    public void onStepFail(StepResult r) {
+        ExtentTest t = tcTest(r.getModuleName(), r.getTcId());
+        if (t == null) return;
 
-        // 1. Failure label
-        currentTest.log(
-                Status.FAIL,
-                MarkupHelper.createLabel(
-                        String.format("✘ Step %d [%s]  (%d ms)",
-                                result.getStepNumber(), result.getAction(), result.getDurationMs()),
-                        ExtentColor.RED
-                )
-        );
+        t.log(Status.FAIL, MarkupHelper.createLabel(
+                String.format("✘ Step %d [%s] (%d ms)", r.getStepNumber(), r.getAction(), r.getDurationMs()),
+                ExtentColor.RED));
 
-        // 2. Error message
-        currentTest.fail("<b>Error:</b> " + result.getMessage());
-
-        // 3. Stacktrace (collapsible code block)
-        if (result.getErrorStacktrace() != null) {
-            currentTest.fail(MarkupHelper.createCodeBlock(result.getErrorStacktrace(), CodeLanguage.XML));
+        // Expected vs Actual table
+        if (r.getExpected() != null || r.getActual() != null) {
+            String[][] diff = {
+                {"", "Value"},
+                {"Expected", nvl(r.getExpected())},
+                {"Actual",   nvl(r.getActual())},
+                {"Assertion", nvl(r.getAssertionType())}
+            };
+            t.fail(MarkupHelper.createTable(diff));
         }
 
-        // 4. Screenshot
-        if (result.getScreenshotPath() != null) {
+        if (r.getErrorMessage() != null) {
+            t.fail("<b>Error:</b> " + r.getErrorMessage());
+        }
+
+        if (r.getScreenshotPath() != null) {
             try {
-                currentTest.fail(
-                        com.aventstack.extentreports.MediaEntityBuilder
-                                .createScreenCaptureFromPath(result.getScreenshotPath(), "Failure Screenshot")
-                                .build()
-                );
+                t.fail(MediaEntityBuilder
+                        .createScreenCaptureFromPath(r.getScreenshotPath(), "Failure Screenshot")
+                        .build());
             } catch (Exception e) {
-                log.warn("Could not embed screenshot in report: {}", e.getMessage());
-                currentTest.info("Screenshot path: " + result.getScreenshotPath());
+                log.warn("Could not embed screenshot: {}", e.getMessage());
+                t.info("Screenshot: " + r.getScreenshotPath());
             }
         }
     }
 
     @Override
-    public void onStepSkip(StepResult result) {
-        if (currentTest == null) return;
-        currentTest.log(
-                Status.SKIP,
-                MarkupHelper.createLabel(
-                        String.format("⊘ Step %d [%s] SKIPPED (prior failure)",
-                                result.getStepNumber(), result.getAction()),
-                        ExtentColor.ORANGE
-                )
-        );
+    public void onStepSkip(StepResult r) {
+        ExtentTest t = tcTest(r.getModuleName(), r.getTcId());
+        if (t == null) return;
+        t.log(Status.SKIP, MarkupHelper.createLabel(
+                String.format("⊘ Step %d [%s] SKIPPED", r.getStepNumber(), r.getAction()),
+                ExtentColor.ORANGE));
     }
 
-    @Override
-    public void onTestFinish(TestCaseResult result) {
-        if (currentTest == null) return;
+    // ── Summary ───────────────────────────────────────────────────────────────
 
-        // Summary table
-        String summary = buildSummaryHtml(result);
-        if (result.isSuccess()) {
-            currentTest.pass(summary);
-        } else {
-            currentTest.fail(summary);
-        }
+    @Override
+    public void onExecutionComplete(ExecutionSummary s) {
+        ExtentTest summaryTest = extent.createTest("EXECUTION SUMMARY");
+        String[][] data = {
+            {"Metric", "Value"},
+            {"Total Modules",     String.valueOf(s.getTotalModules())},
+            {"Total Test Cases",  String.valueOf(s.getTotalTestCases())},
+            {"Passed TCs",        String.valueOf(s.getPassedTestCases())},
+            {"Failed TCs",        String.valueOf(s.getFailedTestCases())},
+            {"TC Pass Rate",      String.format("%.1f%%", s.getTestCasePassRate())},
+            {"Total Steps",       String.valueOf(s.getTotalSteps())},
+            {"Passed Steps",      String.valueOf(s.getPassedSteps())},
+            {"Failed Steps",      String.valueOf(s.getFailedSteps())},
+            {"Skipped Steps",     String.valueOf(s.getSkippedSteps())},
+            {"Step Pass Rate",    String.format("%.1f%%", s.getStepPassRate())},
+            {"Execution Time",    s.getExecutionTimeMs() + " ms"},
+            {"Start Time",        s.getStartTime()  != null ? s.getStartTime().format(DT)  : "-"},
+            {"End Time",          s.getEndTime()    != null ? s.getEndTime().format(DT)    : "-"}
+        };
+
+        Status overall = s.getFailedTestCases() == 0 ? Status.PASS : Status.FAIL;
+        summaryTest.log(overall, MarkupHelper.createTable(data));
 
         extent.flush();
         log.info("HTML Report → file:///{}", reportPath.replace("\\", "/"));
     }
 
-    // ─── Spring DisposableBean ────────────────────────────────────────────────
+    // ── Helpers ───────────────────────────────────────────────────────────────
 
-    @Override
-    public void destroy() {
-        if (extent != null) {
-            extent.flush();
-        }
+    private ExtentTest tcTest(String module, String tcId) {
+        return tcTests.get(tcKey(module, tcId));
     }
 
-    // ─── Helpers ─────────────────────────────────────────────────────────────
-
-    private String buildSummaryHtml(TestCaseResult r) {
-        return String.format("""
-                <table style='border-collapse:collapse;width:100%%'>
-                  <tr><td style='padding:4px 8px'><b>Status</b></td>
-                      <td style='padding:4px 8px'>%s</td></tr>
-                  <tr><td style='padding:4px 8px'><b>Total Steps</b></td>
-                      <td style='padding:4px 8px'>%d</td></tr>
-                  <tr><td style='padding:4px 8px'><b>Passed</b></td>
-                      <td style='padding:4px 8px;color:green'>%d</td></tr>
-                  <tr><td style='padding:4px 8px'><b>Failed</b></td>
-                      <td style='padding:4px 8px;color:red'>%d</td></tr>
-                  <tr><td style='padding:4px 8px'><b>Skipped</b></td>
-                      <td style='padding:4px 8px;color:orange'>%d</td></tr>
-                  <tr><td style='padding:4px 8px'><b>Pass Rate</b></td>
-                      <td style='padding:4px 8px'>%.1f%%</td></tr>
-                  <tr><td style='padding:4px 8px'><b>Duration</b></td>
-                      <td style='padding:4px 8px'>%d ms</td></tr>
-                </table>
-                """,
-                r.isSuccess() ? "<span style='color:green'>PASSED</span>" : "<span style='color:red'>FAILED</span>",
-                r.getTotalSteps(), r.getPassedSteps(), r.getFailedSteps(),
-                r.getSkippedSteps(), r.getPassRate(), r.getTotalDurationMs()
-        );
+    private String tcKey(String module, String tcId) {
+        return module + "::" + tcId;
     }
 
-    private String nvl(String s) {
-        return s != null ? s : "";
-    }
+    private String nvl(String s) { return s != null ? s : ""; }
 }

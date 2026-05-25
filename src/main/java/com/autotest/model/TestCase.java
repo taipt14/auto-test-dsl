@@ -14,8 +14,8 @@ import java.util.List;
 @AllArgsConstructor
 public class TestCase {
 
-    private String name;
-    private String description;
+    private String tcId;
+    private String moduleName;
 
     @Builder.Default
     private List<TestStep> steps = Collections.emptyList();
