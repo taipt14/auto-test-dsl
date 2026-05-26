@@ -8,6 +8,9 @@ import org.openqa.selenium.edge.EdgeOptions;
 import org.openqa.selenium.firefox.FirefoxDriver;
 import org.openqa.selenium.firefox.FirefoxOptions;
 
+import java.util.HashMap;
+import java.util.Map;
+
 public final class WebDriverFactory {
 
     private WebDriverFactory() {}
@@ -32,6 +35,16 @@ public final class WebDriverFactory {
         options.addArguments("--disable-extensions");
         options.addArguments("--disable-popup-blocking");
         options.addArguments("--remote-allow-origins=*");
+
+        Map<String, Object> prefs = new HashMap<>();
+        // Disable password manager save/autofill prompts
+        prefs.put("credentials_enable_service", false);
+        prefs.put("profile.password_manager_enabled", false);
+        prefs.put("profile.password_manager_leak_detection", false);
+        // Disable browser notifications
+        prefs.put("profile.default_content_setting_values.notifications", 2);
+        options.setExperimentalOption("prefs", prefs);
+
         return new ChromeDriver(options);
     }
 

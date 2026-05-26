@@ -1,0 +1,1063 @@
+2026-05-24 23:03:15.257 [INFO ] com.autotest.AutoTestApplication         : Starting AutoTestApplication using Java 17.0.19 with PID 8640 (D:\04.PROJECT\03.AUTO-TEST\dls-project\target\classes started by PC in D:\04.PROJECT\03.AUTO-TEST\dls-project)
+2026-05-24 23:03:15.259 [INFO ] com.autotest.AutoTestApplication         : No active profile set, falling back to 1 default profile: "default"
+2026-05-24 23:03:15.535 [INFO ] c.a.locator.LocatorRepositoryImpl        : LocatorRepository loaded 9 locators from locators.properties
+2026-05-24 23:03:15.660 [INFO ] c.a.r.listener.ExtentReportListener      : ExtentReports initialized → D:\04.PROJECT\03.AUTO-TEST\dls-project\reports\report.html
+2026-05-24 23:03:15.662 [INFO ] com.autotest.executor.GenericExecutor    : GenericExecutor ready — 6 actions: [SCREENSHOT, INPUT, VERIFY_TEXT, CLICK, WAIT, OPEN_URL], 2 listeners: [LoggingListener, ExtentReportListener]
+2026-05-24 23:03:15.735 [INFO ] com.autotest.AutoTestApplication         : Started AutoTestApplication in 0.828 seconds (process running for 1.081)
+2026-05-24 23:03:15.738 [INFO ] com.autotest.runner.TestSuiteRunner      : DLS Auto Test Framework starting...
+2026-05-24 23:03:15.738 [INFO ] com.autotest.runner.TestSuiteRunner      : Test case file: D:\04.PROJECT\03.AUTO-TEST\dls-project\src\main\resources\testdata\testcase.xlsx
+2026-05-24 23:03:15.738 [INFO ] com.autotest.parser.ExcelParserImpl      : Reading Excel file: 'src/main/resources/testdata/testcase.xlsx'
+2026-05-24 23:03:15.738 [INFO ] com.autotest.parser.ExcelParserImpl      : Parsing Excel test case: 'testcase'
+2026-05-24 23:03:16.011 [INFO ] com.autotest.parser.ExcelParserImpl      : Parsed 7 test steps from Excel
+2026-05-24 23:03:16.011 [INFO ] com.autotest.runner.TestSuiteRunner      : Loaded 'testcase' — 7 steps
+2026-05-24 23:03:16.012 [INFO ] c.a.reporting.listener.LoggingListener   : 
+2026-05-24 23:03:16.012 [INFO ] c.a.reporting.listener.LoggingListener   : ╔══════════════════════════════════════════════════════════════╗
+2026-05-24 23:03:16.012 [INFO ] c.a.reporting.listener.LoggingListener   : ║  TEST START : testcase
+2026-05-24 23:03:16.012 [INFO ] c.a.reporting.listener.LoggingListener   : ║  Steps      : 7
+2026-05-24 23:03:16.012 [INFO ] c.a.reporting.listener.LoggingListener   : ╚══════════════════════════════════════════════════════════════╝
+2026-05-24 23:03:16.015 [INFO ] c.a.reporting.listener.LoggingListener   :   ► Step {:2d} | {:<12s} | target='1' value='OPEN_URL' — 
+2026-05-24 23:03:16.015 [INFO ] com.autotest.actions.OpenUrlAction       : Step 1: Opening URL 'https://opensource-demo.orangehrmlive.com/web/index.php/auth/login'
+2026-05-24 23:03:16.016 [INFO ] com.autotest.driver.DriverManager        : Initializing WebDriver: browser=CHROME, headless=false
+2026-05-24 23:03:18.352 [WARN ] o.o.selenium.devtools.CdpVersionFinder   : Unable to find CDP implementation matching 148
+2026-05-24 23:03:18.352 [WARN ] o.o.selenium.chromium.ChromiumDriver     : Unable to find version of CDP to use for 148.0.7778.179. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.18.1` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+2026-05-24 23:03:18.387 [INFO ] com.autotest.driver.DriverManager        : WebDriver initialized successfully
+2026-05-24 23:03:21.588 [INFO ] c.a.reporting.listener.LoggingListener   :     ✔  PASS  (5571 ms)
+2026-05-24 23:03:21.589 [INFO ] c.a.reporting.listener.LoggingListener   :   ► Step {:2d} | {:<12s} | target='2' value='INPUT' — username
+2026-05-24 23:03:21.589 [INFO ] com.autotest.actions.InputAction         : Step 2: Inputting 'Admin' into 'username'
+2026-05-24 23:03:42.272 [INFO ] c.a.reporting.service.ScreenshotService  : Screenshot saved → D:\04.PROJECT\03.AUTO-TEST\dls-project\reports\screenshots\testcase_step_2_20260524_230342_197.png
+2026-05-24 23:03:42.273 [ERROR] c.a.reporting.listener.LoggingListener   :     ✘  FAIL  (20608 ms) — Expected condition failed: waiting for visibility of element located by By.id: username (tried for 15 second(s) with 500 milliseconds interval)
+Build info: version: '4.18.1', revision: 'b1d3319b48'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.19'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 148.0.7778.179, chrome: {chromedriverVersion: 148.0.7778.178 (d096af1c9e9..., userDataDir: C:\Users\PC\AppData\Local\T...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:60804}, goog:processID: 16812, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:60804/devtoo..., se:cdpVersion: 148.0.7778.179, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: dc64b8919d71e925d17790f805c1aec3
+2026-05-24 23:03:42.274 [INFO ] c.a.reporting.listener.LoggingListener   :     Screenshot → D:\04.PROJECT\03.AUTO-TEST\dls-project\reports\screenshots\testcase_step_2_20260524_230342_197.png
+2026-05-24 23:03:42.339 [WARN ] c.a.reporting.listener.LoggingListener   :     ⊘  SKIP  — step 3 [INPUT] skipped due to prior failure
+2026-05-24 23:03:42.339 [WARN ] c.a.reporting.listener.LoggingListener   :     ⊘  SKIP  — step 4 [CLICK] skipped due to prior failure
+2026-05-24 23:03:42.340 [WARN ] c.a.reporting.listener.LoggingListener   :     ⊘  SKIP  — step 5 [SCREENSHOT] skipped due to prior failure
+2026-05-24 23:03:42.340 [WARN ] c.a.reporting.listener.LoggingListener   :     ⊘  SKIP  — step 6 [VERIFY_TEXT] skipped due to prior failure
+2026-05-24 23:03:42.340 [WARN ] c.a.reporting.listener.LoggingListener   :     ⊘  SKIP  — step 7 [SCREENSHOT] skipped due to prior failure
+2026-05-24 23:03:42.412 [INFO ] com.autotest.driver.DriverManager        : WebDriver quit successfully
+2026-05-24 23:03:42.413 [INFO ] c.a.reporting.listener.LoggingListener   : 
+2026-05-24 23:03:42.413 [INFO ] c.a.reporting.listener.LoggingListener   : ╔══════════════════════════════════════════════════════════════╗
+2026-05-24 23:03:42.413 [INFO ] c.a.reporting.listener.LoggingListener   : ║  TEST FINISH: testcase
+2026-05-24 23:03:42.413 [INFO ] c.a.reporting.listener.LoggingListener   : ║  Status     : ✘  FAILED
+2026-05-24 23:03:42.413 [INFO ] c.a.reporting.listener.LoggingListener   : ║  Steps      : 1 pass / 1 fail / 5 skip / 7 total
+2026-05-24 23:03:42.413 [INFO ] c.a.reporting.listener.LoggingListener   : ║  Pass Rate  : 14.3%
+2026-05-24 23:03:42.413 [INFO ] c.a.reporting.listener.LoggingListener   : ║  Duration   : 26397 ms
+2026-05-24 23:03:42.413 [INFO ] c.a.reporting.listener.LoggingListener   : ╚══════════════════════════════════════════════════════════════╝
+2026-05-24 23:03:42.413 [INFO ] c.a.reporting.listener.LoggingListener   : 
+2026-05-24 23:03:42.491 [INFO ] c.a.r.listener.ExtentReportListener      : HTML Report → file:///D:/04.PROJECT/03.AUTO-TEST/dls-project/reports/report.html
+2026-05-24 23:03:42.491 [ERROR] com.autotest.runner.TestSuiteRunner      : Execution FAILED (1/7 steps passed). Exiting with code 1.
+2026-05-25 09:28:23.682 [INFO ] com.autotest.AutoTestApplication         : Starting AutoTestApplication using Java 17.0.18 with PID 15232 (C:\01.PROJECT\01.AUTO-TEST\auto-test-dsl\target\classes started by taipt in C:\01.PROJECT\01.AUTO-TEST\auto-test-dsl)
+2026-05-25 09:28:23.686 [INFO ] com.autotest.AutoTestApplication         : No active profile set, falling back to 1 default profile: "default"
+2026-05-25 09:28:24.416 [INFO ] c.a.locator.LocatorRepositoryImpl        : LocatorRepository loaded 9 locators from locators.properties
+2026-05-25 09:28:24.694 [INFO ] c.a.r.listener.ExtentReportListener      : ExtentReports initialized → C:\01.PROJECT\01.AUTO-TEST\auto-test-dsl\reports\report.html
+2026-05-25 09:28:24.697 [INFO ] com.autotest.executor.GenericExecutor    : GenericExecutor ready — 6 actions: [SCREENSHOT, INPUT, VERIFY_TEXT, CLICK, WAIT, OPEN_URL], 2 listeners: [LoggingListener, ExtentReportListener]
+2026-05-25 09:28:24.842 [INFO ] com.autotest.AutoTestApplication         : Started AutoTestApplication in 2.137 seconds (process running for 2.915)
+2026-05-25 09:28:24.849 [INFO ] com.autotest.runner.TestSuiteRunner      : DLS Auto Test Framework starting...
+2026-05-25 09:28:24.849 [INFO ] com.autotest.runner.TestSuiteRunner      : Test case file: C:\01.PROJECT\01.AUTO-TEST\auto-test-dsl\src\main\resources\testdata\testcase.xlsx
+2026-05-25 09:28:24.850 [INFO ] com.autotest.parser.ExcelParserImpl      : Reading Excel file: 'src/main/resources/testdata/testcase.xlsx'
+2026-05-25 09:28:24.850 [INFO ] com.autotest.parser.ExcelParserImpl      : Parsing Excel test case: 'testcase'
+2026-05-25 09:28:25.616 [INFO ] com.autotest.parser.ExcelParserImpl      : Parsed 7 test steps from Excel
+2026-05-25 09:28:25.618 [INFO ] com.autotest.runner.TestSuiteRunner      : Loaded 'testcase' — 7 steps
+2026-05-25 09:28:25.619 [INFO ] c.a.reporting.listener.LoggingListener   : 
+2026-05-25 09:28:25.619 [INFO ] c.a.reporting.listener.LoggingListener   : ╔══════════════════════════════════════════════════════════════╗
+2026-05-25 09:28:25.619 [INFO ] c.a.reporting.listener.LoggingListener   : ║  TEST START : testcase
+2026-05-25 09:28:25.619 [INFO ] c.a.reporting.listener.LoggingListener   : ║  Steps      : 7
+2026-05-25 09:28:25.619 [INFO ] c.a.reporting.listener.LoggingListener   : ╚══════════════════════════════════════════════════════════════╝
+2026-05-25 09:28:25.628 [INFO ] c.a.reporting.listener.LoggingListener   :   ► Step {:2d} | {:<12s} | target='1' value='OPEN_URL' — 
+2026-05-25 09:28:25.628 [INFO ] com.autotest.actions.OpenUrlAction       : Step 1: Opening URL 'https://opensource-demo.orangehrmlive.com/web/index.php/auth/login'
+2026-05-25 09:28:25.629 [INFO ] com.autotest.driver.DriverManager        : Initializing WebDriver: browser=CHROME, headless=false
+2026-05-25 09:28:55.122 [WARN ] o.o.selenium.devtools.CdpVersionFinder   : Unable to find CDP implementation matching 148
+2026-05-25 09:28:55.122 [WARN ] o.o.selenium.chromium.ChromiumDriver     : Unable to find version of CDP to use for 148.0.7778.179. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.18.1` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+2026-05-25 09:28:55.195 [INFO ] com.autotest.driver.DriverManager        : WebDriver initialized successfully
+2026-05-25 09:29:25.344 [INFO ] c.a.reporting.service.ScreenshotService  : Screenshot saved → C:\01.PROJECT\01.AUTO-TEST\auto-test-dsl\reports\screenshots\testcase_step_1_20260525_092925_256.png
+2026-05-25 09:29:25.360 [ERROR] c.a.reporting.listener.LoggingListener   :     ✘  FAIL  (59628 ms) — timeout: Timed out receiving message from renderer: 27.399
+  (Session info: chrome=148.0.7778.179)
+Build info: version: '4.18.1', revision: 'b1d3319b48'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.18'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [2b7196ed8d77e3a1a1dedb43410c1783, get {url=https://opensource-demo.orangehrmlive.com/web/index.php/auth/login}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 148.0.7778.179, chrome: {chromedriverVersion: 148.0.7778.178 (d096af1c9e9..., userDataDir: C:\Users\taipt\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:63597}, goog:processID: 6976, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:63597/devtoo..., se:cdpVersion: 148.0.7778.179, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 2b7196ed8d77e3a1a1dedb43410c1783
+2026-05-25 09:29:25.360 [INFO ] c.a.reporting.listener.LoggingListener   :     Screenshot → C:\01.PROJECT\01.AUTO-TEST\auto-test-dsl\reports\screenshots\testcase_step_1_20260525_092925_256.png
+2026-05-25 09:29:25.653 [WARN ] c.a.reporting.listener.LoggingListener   :     ⊘  SKIP  — step 2 [INPUT] skipped due to prior failure
+2026-05-25 09:29:25.653 [WARN ] c.a.reporting.listener.LoggingListener   :     ⊘  SKIP  — step 3 [INPUT] skipped due to prior failure
+2026-05-25 09:29:25.653 [WARN ] c.a.reporting.listener.LoggingListener   :     ⊘  SKIP  — step 4 [CLICK] skipped due to prior failure
+2026-05-25 09:29:25.653 [WARN ] c.a.reporting.listener.LoggingListener   :     ⊘  SKIP  — step 5 [SCREENSHOT] skipped due to prior failure
+2026-05-25 09:29:25.653 [WARN ] c.a.reporting.listener.LoggingListener   :     ⊘  SKIP  — step 6 [VERIFY_TEXT] skipped due to prior failure
+2026-05-25 09:29:25.653 [WARN ] c.a.reporting.listener.LoggingListener   :     ⊘  SKIP  — step 7 [SCREENSHOT] skipped due to prior failure
+2026-05-25 09:29:25.923 [INFO ] com.autotest.driver.DriverManager        : WebDriver quit successfully
+2026-05-25 09:29:25.925 [INFO ] c.a.reporting.listener.LoggingListener   : 
+2026-05-25 09:29:25.925 [INFO ] c.a.reporting.listener.LoggingListener   : ╔══════════════════════════════════════════════════════════════╗
+2026-05-25 09:29:25.925 [INFO ] c.a.reporting.listener.LoggingListener   : ║  TEST FINISH: testcase
+2026-05-25 09:29:25.925 [INFO ] c.a.reporting.listener.LoggingListener   : ║  Status     : ✘  FAILED
+2026-05-25 09:29:25.925 [INFO ] c.a.reporting.listener.LoggingListener   : ║  Steps      : 0 pass / 1 fail / 6 skip / 7 total
+2026-05-25 09:29:25.931 [INFO ] c.a.reporting.listener.LoggingListener   : ║  Pass Rate  : 0.0%
+2026-05-25 09:29:25.931 [INFO ] c.a.reporting.listener.LoggingListener   : ║  Duration   : 60296 ms
+2026-05-25 09:29:25.931 [INFO ] c.a.reporting.listener.LoggingListener   : ╚══════════════════════════════════════════════════════════════╝
+2026-05-25 09:29:25.931 [INFO ] c.a.reporting.listener.LoggingListener   : 
+2026-05-25 09:29:26.286 [INFO ] c.a.r.listener.ExtentReportListener      : HTML Report → file:///C:/01.PROJECT/01.AUTO-TEST/auto-test-dsl/reports/report.html
+2026-05-25 09:29:26.287 [ERROR] com.autotest.runner.TestSuiteRunner      : Execution FAILED (0/7 steps passed). Exiting with code 1.
+2026-05-25 09:29:46.737 [INFO ] com.autotest.AutoTestApplication         : Starting AutoTestApplication using Java 17.0.18 with PID 13708 (C:\01.PROJECT\01.AUTO-TEST\auto-test-dsl\target\classes started by taipt in C:\01.PROJECT\01.AUTO-TEST\auto-test-dsl)
+2026-05-25 09:29:46.741 [INFO ] com.autotest.AutoTestApplication         : No active profile set, falling back to 1 default profile: "default"
+2026-05-25 09:29:47.465 [INFO ] c.a.locator.LocatorRepositoryImpl        : LocatorRepository loaded 9 locators from locators.properties
+2026-05-25 09:29:47.694 [INFO ] c.a.r.listener.ExtentReportListener      : ExtentReports initialized → C:\01.PROJECT\01.AUTO-TEST\auto-test-dsl\reports\report.html
+2026-05-25 09:29:47.698 [INFO ] com.autotest.executor.GenericExecutor    : GenericExecutor ready — 6 actions: [SCREENSHOT, INPUT, VERIFY_TEXT, CLICK, WAIT, OPEN_URL], 2 listeners: [LoggingListener, ExtentReportListener]
+2026-05-25 09:29:47.830 [INFO ] com.autotest.AutoTestApplication         : Started AutoTestApplication in 1.913 seconds (process running for 2.551)
+2026-05-25 09:29:47.834 [INFO ] com.autotest.runner.TestSuiteRunner      : DLS Auto Test Framework starting...
+2026-05-25 09:29:47.834 [INFO ] com.autotest.runner.TestSuiteRunner      : Test case file: C:\01.PROJECT\01.AUTO-TEST\auto-test-dsl\src\main\resources\testdata\testcase.xlsx
+2026-05-25 09:29:47.835 [INFO ] com.autotest.parser.ExcelParserImpl      : Reading Excel file: 'src/main/resources/testdata/testcase.xlsx'
+2026-05-25 09:29:47.835 [INFO ] com.autotest.parser.ExcelParserImpl      : Parsing Excel test case: 'testcase'
+2026-05-25 09:29:48.461 [INFO ] com.autotest.parser.ExcelParserImpl      : Parsed 7 test steps from Excel
+2026-05-25 09:29:48.461 [INFO ] com.autotest.runner.TestSuiteRunner      : Loaded 'testcase' — 7 steps
+2026-05-25 09:29:48.462 [INFO ] c.a.reporting.listener.LoggingListener   : 
+2026-05-25 09:29:48.462 [INFO ] c.a.reporting.listener.LoggingListener   : ╔══════════════════════════════════════════════════════════════╗
+2026-05-25 09:29:48.462 [INFO ] c.a.reporting.listener.LoggingListener   : ║  TEST START : testcase
+2026-05-25 09:29:48.462 [INFO ] c.a.reporting.listener.LoggingListener   : ║  Steps      : 7
+2026-05-25 09:29:48.462 [INFO ] c.a.reporting.listener.LoggingListener   : ╚══════════════════════════════════════════════════════════════╝
+2026-05-25 09:29:48.469 [INFO ] c.a.reporting.listener.LoggingListener   :   ► Step {:2d} | {:<12s} | target='1' value='OPEN_URL' — 
+2026-05-25 09:29:48.470 [INFO ] com.autotest.actions.OpenUrlAction       : Step 1: Opening URL 'https://opensource-demo.orangehrmlive.com/web/index.php/auth/login'
+2026-05-25 09:29:48.470 [INFO ] com.autotest.driver.DriverManager        : Initializing WebDriver: browser=CHROME, headless=false
+2026-05-25 09:29:51.194 [WARN ] o.o.selenium.devtools.CdpVersionFinder   : Unable to find CDP implementation matching 148
+2026-05-25 09:29:51.195 [WARN ] o.o.selenium.chromium.ChromiumDriver     : Unable to find version of CDP to use for 148.0.7778.179. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.18.1` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+2026-05-25 09:29:51.247 [INFO ] com.autotest.driver.DriverManager        : WebDriver initialized successfully
+2026-05-25 09:30:12.539 [INFO ] c.a.reporting.listener.LoggingListener   :     ✔  PASS  (24067 ms)
+2026-05-25 09:30:12.548 [INFO ] c.a.reporting.listener.LoggingListener   :   ► Step {:2d} | {:<12s} | target='2' value='INPUT' — username
+2026-05-25 09:30:12.548 [INFO ] com.autotest.actions.InputAction         : Step 2: Inputting 'Admin' into 'username'
+2026-05-25 09:30:33.393 [INFO ] c.a.reporting.service.ScreenshotService  : Screenshot saved → C:\01.PROJECT\01.AUTO-TEST\auto-test-dsl\reports\screenshots\testcase_step_2_20260525_093033_189.png
+2026-05-25 09:30:33.399 [ERROR] c.a.reporting.listener.LoggingListener   :     ✘  FAIL  (20641 ms) — Expected condition failed: waiting for visibility of element located by By.id: username (tried for 15 second(s) with 500 milliseconds interval)
+Build info: version: '4.18.1', revision: 'b1d3319b48'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.18'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 148.0.7778.179, chrome: {chromedriverVersion: 148.0.7778.178 (d096af1c9e9..., userDataDir: C:\Users\taipt\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:60965}, goog:processID: 11644, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:60965/devtoo..., se:cdpVersion: 148.0.7778.179, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: af02e61ba18979e6d807416a4e603a01
+2026-05-25 09:30:33.401 [INFO ] c.a.reporting.listener.LoggingListener   :     Screenshot → C:\01.PROJECT\01.AUTO-TEST\auto-test-dsl\reports\screenshots\testcase_step_2_20260525_093033_189.png
+2026-05-25 09:30:33.734 [WARN ] c.a.reporting.listener.LoggingListener   :     ⊘  SKIP  — step 3 [INPUT] skipped due to prior failure
+2026-05-25 09:30:33.734 [WARN ] c.a.reporting.listener.LoggingListener   :     ⊘  SKIP  — step 4 [CLICK] skipped due to prior failure
+2026-05-25 09:30:33.736 [WARN ] c.a.reporting.listener.LoggingListener   :     ⊘  SKIP  — step 5 [SCREENSHOT] skipped due to prior failure
+2026-05-25 09:30:33.736 [WARN ] c.a.reporting.listener.LoggingListener   :     ⊘  SKIP  — step 6 [VERIFY_TEXT] skipped due to prior failure
+2026-05-25 09:30:33.736 [WARN ] c.a.reporting.listener.LoggingListener   :     ⊘  SKIP  — step 7 [SCREENSHOT] skipped due to prior failure
+2026-05-25 09:30:33.990 [INFO ] com.autotest.driver.DriverManager        : WebDriver quit successfully
+2026-05-25 09:30:33.992 [INFO ] c.a.reporting.listener.LoggingListener   : 
+2026-05-25 09:30:33.992 [INFO ] c.a.reporting.listener.LoggingListener   : ╔══════════════════════════════════════════════════════════════╗
+2026-05-25 09:30:33.992 [INFO ] c.a.reporting.listener.LoggingListener   : ║  TEST FINISH: testcase
+2026-05-25 09:30:33.992 [INFO ] c.a.reporting.listener.LoggingListener   : ║  Status     : ✘  FAILED
+2026-05-25 09:30:33.993 [INFO ] c.a.reporting.listener.LoggingListener   : ║  Steps      : 1 pass / 1 fail / 5 skip / 7 total
+2026-05-25 09:30:33.993 [INFO ] c.a.reporting.listener.LoggingListener   : ║  Pass Rate  : 14.3%
+2026-05-25 09:30:33.993 [INFO ] c.a.reporting.listener.LoggingListener   : ║  Duration   : 45522 ms
+2026-05-25 09:30:33.993 [INFO ] c.a.reporting.listener.LoggingListener   : ╚══════════════════════════════════════════════════════════════╝
+2026-05-25 09:30:33.995 [INFO ] c.a.reporting.listener.LoggingListener   : 
+2026-05-25 09:30:34.233 [INFO ] c.a.r.listener.ExtentReportListener      : HTML Report → file:///C:/01.PROJECT/01.AUTO-TEST/auto-test-dsl/reports/report.html
+2026-05-25 09:30:34.233 [ERROR] com.autotest.runner.TestSuiteRunner      : Execution FAILED (1/7 steps passed). Exiting with code 1.
+2026-05-25 09:48:06.648 [INFO ] com.autotest.AutoTestApplication         : Starting AutoTestApplication using Java 17.0.18 with PID 15528 (C:\01.PROJECT\01.AUTO-TEST\auto-test-dsl\target\classes started by taipt in C:\01.PROJECT\01.AUTO-TEST\auto-test-dsl)
+2026-05-25 09:48:06.651 [INFO ] com.autotest.AutoTestApplication         : No active profile set, falling back to 1 default profile: "default"
+2026-05-25 09:48:07.367 [INFO ] c.a.locator.LocatorRepositoryImpl        : LocatorRepository loaded 9 locators from locators.properties
+2026-05-25 09:48:07.742 [INFO ] c.a.r.listener.ExtentReportListener      : ExtentReports initialized → C:\01.PROJECT\01.AUTO-TEST\auto-test-dsl\reports\report.html
+2026-05-25 09:48:07.748 [INFO ] com.autotest.executor.GenericExecutor    : GenericExecutor ready — 6 actions: [SCREENSHOT, INPUT, VERIFY_TEXT, CLICK, WAIT, OPEN_URL], 2 listeners: [LoggingListener, ExtentReportListener]
+2026-05-25 09:48:08.019 [INFO ] com.autotest.AutoTestApplication         : Started AutoTestApplication in 2.159 seconds (process running for 2.852)
+2026-05-25 09:48:08.028 [INFO ] com.autotest.runner.TestSuiteRunner      : DLS Auto Test Framework starting...
+2026-05-25 09:48:08.029 [INFO ] com.autotest.runner.TestSuiteRunner      : Test case file: C:\01.PROJECT\01.AUTO-TEST\auto-test-dsl\src\main\resources\testdata\testcase.xlsx
+2026-05-25 09:48:08.029 [INFO ] com.autotest.parser.ExcelParserImpl      : Reading Excel file: 'src/main/resources/testdata/testcase.xlsx'
+2026-05-25 09:48:08.029 [INFO ] com.autotest.parser.ExcelParserImpl      : Parsing Excel test case: 'testcase'
+2026-05-25 09:48:09.340 [INFO ] com.autotest.parser.ExcelParserImpl      : Parsed 7 test steps from Excel
+2026-05-25 09:48:09.341 [INFO ] com.autotest.runner.TestSuiteRunner      : Loaded 'testcase' — 7 steps
+2026-05-25 09:48:09.342 [INFO ] c.a.reporting.listener.LoggingListener   : 
+2026-05-25 09:48:09.343 [INFO ] c.a.reporting.listener.LoggingListener   : ╔══════════════════════════════════════════════════════════════╗
+2026-05-25 09:48:09.343 [INFO ] c.a.reporting.listener.LoggingListener   : ║  TEST START : testcase
+2026-05-25 09:48:09.343 [INFO ] c.a.reporting.listener.LoggingListener   : ║  Steps      : 7
+2026-05-25 09:48:09.343 [INFO ] c.a.reporting.listener.LoggingListener   : ╚══════════════════════════════════════════════════════════════╝
+2026-05-25 09:48:09.359 [INFO ] c.a.reporting.listener.LoggingListener   :   ► Step {:2d} | {:<12s} | target='1' value='OPEN_URL' — 
+2026-05-25 09:48:09.360 [INFO ] com.autotest.actions.OpenUrlAction       : Step 1: Opening URL 'https://opensource-demo.orangehrmlive.com/web/index.php/auth/login'
+2026-05-25 09:48:09.361 [INFO ] com.autotest.driver.DriverManager        : Initializing WebDriver: browser=CHROME, headless=false
+2026-05-25 09:48:12.489 [WARN ] o.o.selenium.devtools.CdpVersionFinder   : Unable to find CDP implementation matching 148
+2026-05-25 09:48:12.489 [WARN ] o.o.selenium.chromium.ChromiumDriver     : Unable to find version of CDP to use for 148.0.7778.179. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.18.1` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+2026-05-25 09:48:12.561 [INFO ] com.autotest.driver.DriverManager        : WebDriver initialized successfully
+2026-05-25 09:48:42.475 [INFO ] c.a.reporting.listener.LoggingListener   :     ✔  PASS  (33106 ms)
+2026-05-25 09:48:42.483 [INFO ] c.a.reporting.listener.LoggingListener   :   ► Step {:2d} | {:<12s} | target='2' value='INPUT' — username
+2026-05-25 09:48:42.483 [INFO ] com.autotest.actions.InputAction         : Step 2: Inputting 'Admin' into 'username'
+2026-05-25 09:48:44.706 [INFO ] c.a.reporting.listener.LoggingListener   :     ✔  PASS  (2223 ms)
+2026-05-25 09:48:44.709 [INFO ] c.a.reporting.listener.LoggingListener   :   ► Step {:2d} | {:<12s} | target='3' value='INPUT' — password
+2026-05-25 09:48:44.709 [INFO ] com.autotest.actions.InputAction         : Step 3: Inputting 'admin123' into 'password'
+2026-05-25 09:48:45.121 [INFO ] c.a.reporting.listener.LoggingListener   :     ✔  PASS  (411 ms)
+2026-05-25 09:48:45.121 [INFO ] c.a.reporting.listener.LoggingListener   :   ► Step {:2d} | {:<12s} | target='4' value='CLICK' — btnLogin
+2026-05-25 09:48:45.124 [INFO ] com.autotest.actions.ClickAction         : Step 4: Clicking on target 'btnLogin'
+2026-05-25 09:48:45.535 [INFO ] c.a.reporting.listener.LoggingListener   :     ✔  PASS  (410 ms)
+2026-05-25 09:48:45.536 [INFO ] c.a.reporting.listener.LoggingListener   :   ► Step {:2d} | {:<12s} | target='5' value='SCREENSHOT' — 
+2026-05-25 09:48:45.536 [INFO ] com.autotest.actions.ScreenshotAction    : Step 5: Taking screenshot 'after_login_click'
+2026-05-25 09:48:50.800 [INFO ] com.autotest.utils.ScreenshotUtils       : Screenshot saved: C:\01.PROJECT\01.AUTO-TEST\auto-test-dsl\reports\screenshots\after_login_click_20260525_094845_540.png
+2026-05-25 09:48:50.802 [INFO ] com.autotest.actions.ScreenshotAction    : Step 5: Screenshot saved to 'C:\01.PROJECT\01.AUTO-TEST\auto-test-dsl\reports\screenshots\after_login_click_20260525_094845_540.png'
+2026-05-25 09:48:50.802 [INFO ] c.a.reporting.listener.LoggingListener   :     ✔  PASS  (5265 ms)
+2026-05-25 09:48:50.802 [INFO ] c.a.reporting.listener.LoggingListener   :   ► Step {:2d} | {:<12s} | target='6' value='VERIFY_TEXT' — dashboardHeader
+2026-05-25 09:48:50.802 [INFO ] com.autotest.actions.VerifyTextAction    : Step 6: Verifying target 'dashboardHeader' contains text 'Dashboard'
+2026-05-25 09:48:52.071 [INFO ] com.autotest.actions.VerifyTextAction    : Step 6: VERIFY_TEXT passed — expected='Dashboard', actual='Dashboard'
+2026-05-25 09:48:52.071 [INFO ] c.a.reporting.listener.LoggingListener   :     ✔  PASS  (1269 ms)
+2026-05-25 09:48:52.071 [INFO ] c.a.reporting.listener.LoggingListener   :   ► Step {:2d} | {:<12s} | target='7' value='SCREENSHOT' — 
+2026-05-25 09:48:52.071 [INFO ] com.autotest.actions.ScreenshotAction    : Step 7: Taking screenshot 'login_success'
+2026-05-25 09:48:52.389 [INFO ] com.autotest.utils.ScreenshotUtils       : Screenshot saved: C:\01.PROJECT\01.AUTO-TEST\auto-test-dsl\reports\screenshots\login_success_20260525_094852_075.png
+2026-05-25 09:48:52.389 [INFO ] com.autotest.actions.ScreenshotAction    : Step 7: Screenshot saved to 'C:\01.PROJECT\01.AUTO-TEST\auto-test-dsl\reports\screenshots\login_success_20260525_094852_075.png'
+2026-05-25 09:48:52.389 [INFO ] c.a.reporting.listener.LoggingListener   :     ✔  PASS  (317 ms)
+2026-05-25 09:48:52.712 [INFO ] com.autotest.driver.DriverManager        : WebDriver quit successfully
+2026-05-25 09:48:52.715 [INFO ] c.a.reporting.listener.LoggingListener   : 
+2026-05-25 09:48:52.715 [INFO ] c.a.reporting.listener.LoggingListener   : ╔══════════════════════════════════════════════════════════════╗
+2026-05-25 09:48:52.715 [INFO ] c.a.reporting.listener.LoggingListener   : ║  TEST FINISH: testcase
+2026-05-25 09:48:52.715 [INFO ] c.a.reporting.listener.LoggingListener   : ║  Status     : ✔  PASSED
+2026-05-25 09:48:52.716 [INFO ] c.a.reporting.listener.LoggingListener   : ║  Steps      : 7 pass / 0 fail / 0 skip / 7 total
+2026-05-25 09:48:52.717 [INFO ] c.a.reporting.listener.LoggingListener   : ║  Pass Rate  : 100.0%
+2026-05-25 09:48:52.717 [INFO ] c.a.reporting.listener.LoggingListener   : ║  Duration   : 43354 ms
+2026-05-25 09:48:52.717 [INFO ] c.a.reporting.listener.LoggingListener   : ╚══════════════════════════════════════════════════════════════╝
+2026-05-25 09:48:52.717 [INFO ] c.a.reporting.listener.LoggingListener   : 
+2026-05-25 09:48:53.374 [INFO ] c.a.r.listener.ExtentReportListener      : HTML Report → file:///C:/01.PROJECT/01.AUTO-TEST/auto-test-dsl/reports/report.html
+2026-05-25 09:48:53.374 [INFO ] com.autotest.runner.TestSuiteRunner      : Execution PASSED — all 7 steps succeeded.
+2026-05-25 09:53:09.021 [INFO ] com.autotest.AutoTestApplication         : Starting AutoTestApplication using Java 17.0.18 with PID 7676 (C:\01.PROJECT\01.AUTO-TEST\auto-test-dsl\target\classes started by taipt in C:\01.PROJECT\01.AUTO-TEST\auto-test-dsl)
+2026-05-25 09:53:09.023 [INFO ] com.autotest.AutoTestApplication         : No active profile set, falling back to 1 default profile: "default"
+2026-05-25 09:53:09.599 [INFO ] c.a.locator.LocatorRepositoryImpl        : LocatorRepository loaded 9 locators from locators.properties
+2026-05-25 09:53:09.799 [INFO ] c.a.r.listener.ExtentReportListener      : ExtentReports initialized → C:\01.PROJECT\01.AUTO-TEST\auto-test-dsl\reports\report.html
+2026-05-25 09:53:09.802 [INFO ] com.autotest.executor.GenericExecutor    : GenericExecutor ready — 6 actions: [SCREENSHOT, INPUT, VERIFY_TEXT, CLICK, WAIT, OPEN_URL], 2 listeners: [LoggingListener, ExtentReportListener]
+2026-05-25 09:53:09.927 [INFO ] com.autotest.AutoTestApplication         : Started AutoTestApplication in 1.648 seconds (process running for 2.194)
+2026-05-25 09:53:09.930 [INFO ] com.autotest.runner.TestSuiteRunner      : DLS Auto Test Framework starting...
+2026-05-25 09:53:09.930 [INFO ] com.autotest.runner.TestSuiteRunner      : Test case file: C:\01.PROJECT\01.AUTO-TEST\auto-test-dsl\src\main\resources\testdata\testcase.xlsx
+2026-05-25 09:53:09.931 [INFO ] com.autotest.parser.ExcelParserImpl      : Reading Excel file: 'src/main/resources/testdata/testcase.xlsx'
+2026-05-25 09:53:09.931 [INFO ] com.autotest.parser.ExcelParserImpl      : Parsing Excel test case: 'testcase'
+2026-05-25 09:53:10.559 [INFO ] com.autotest.parser.ExcelParserImpl      : Parsed 7 test steps from Excel
+2026-05-25 09:53:10.560 [INFO ] com.autotest.runner.TestSuiteRunner      : Loaded 'testcase' — 7 steps
+2026-05-25 09:53:10.561 [INFO ] c.a.reporting.listener.LoggingListener   : 
+2026-05-25 09:53:10.561 [INFO ] c.a.reporting.listener.LoggingListener   : ╔══════════════════════════════════════════════════════════════╗
+2026-05-25 09:53:10.561 [INFO ] c.a.reporting.listener.LoggingListener   : ║  TEST START : testcase
+2026-05-25 09:53:10.561 [INFO ] c.a.reporting.listener.LoggingListener   : ║  Steps      : 7
+2026-05-25 09:53:10.561 [INFO ] c.a.reporting.listener.LoggingListener   : ╚══════════════════════════════════════════════════════════════╝
+2026-05-25 09:53:10.567 [INFO ] c.a.reporting.listener.LoggingListener   :   ► Step {:2d} | {:<12s} | target='1' value='OPEN_URL' — 
+2026-05-25 09:53:10.568 [INFO ] com.autotest.actions.OpenUrlAction       : Step 1: Opening URL 'https://opensource-demo.orangehrmlive.com/web/index.php/auth/login'
+2026-05-25 09:53:10.568 [INFO ] com.autotest.driver.DriverManager        : Initializing WebDriver: browser=CHROME, headless=false
+2026-05-25 09:53:12.053 [WARN ] o.o.selenium.devtools.CdpVersionFinder   : Unable to find CDP implementation matching 148
+2026-05-25 09:53:12.053 [WARN ] o.o.selenium.chromium.ChromiumDriver     : Unable to find version of CDP to use for 148.0.7778.179. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.18.1` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+2026-05-25 09:53:12.089 [INFO ] com.autotest.driver.DriverManager        : WebDriver initialized successfully
+2026-05-25 09:53:23.640 [INFO ] c.a.reporting.listener.LoggingListener   :     ✔  PASS  (13070 ms)
+2026-05-25 09:53:23.642 [INFO ] c.a.reporting.listener.LoggingListener   :   ► Step {:2d} | {:<12s} | target='2' value='INPUT' — username
+2026-05-25 09:53:23.644 [INFO ] com.autotest.actions.InputAction         : Step 2: Inputting 'Admin' into 'username'
+2026-05-25 09:53:24.957 [INFO ] c.a.reporting.listener.LoggingListener   :     ✔  PASS  (1313 ms)
+2026-05-25 09:53:24.958 [INFO ] c.a.reporting.listener.LoggingListener   :   ► Step {:2d} | {:<12s} | target='3' value='INPUT' — password
+2026-05-25 09:53:24.958 [INFO ] com.autotest.actions.InputAction         : Step 3: Inputting 'admin123' into 'password'
+2026-05-25 09:53:45.737 [INFO ] c.a.reporting.service.ScreenshotService  : Screenshot saved → C:\01.PROJECT\01.AUTO-TEST\auto-test-dsl\reports\screenshots\testcase_step_3_20260525_095345_608.png
+2026-05-25 09:53:45.740 [ERROR] c.a.reporting.listener.LoggingListener   :     ✘  FAIL  (20649 ms) — Expected condition failed: waiting for visibility of element located by By.id: password (tried for 15 second(s) with 500 milliseconds interval)
+Build info: version: '4.18.1', revision: 'b1d3319b48'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.18'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 148.0.7778.179, chrome: {chromedriverVersion: 148.0.7778.178 (d096af1c9e9..., userDataDir: C:\Users\taipt\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:64948}, goog:processID: 4568, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:64948/devtoo..., se:cdpVersion: 148.0.7778.179, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: d952a0b780885a687e75b25c156de3df
+2026-05-25 09:53:45.741 [INFO ] c.a.reporting.listener.LoggingListener   :     Screenshot → C:\01.PROJECT\01.AUTO-TEST\auto-test-dsl\reports\screenshots\testcase_step_3_20260525_095345_608.png
+2026-05-25 09:53:45.995 [WARN ] c.a.reporting.listener.LoggingListener   :     ⊘  SKIP  — step 4 [CLICK] skipped due to prior failure
+2026-05-25 09:53:45.997 [WARN ] c.a.reporting.listener.LoggingListener   :     ⊘  SKIP  — step 5 [SCREENSHOT] skipped due to prior failure
+2026-05-25 09:53:45.997 [WARN ] c.a.reporting.listener.LoggingListener   :     ⊘  SKIP  — step 6 [VERIFY_TEXT] skipped due to prior failure
+2026-05-25 09:53:45.997 [WARN ] c.a.reporting.listener.LoggingListener   :     ⊘  SKIP  — step 7 [SCREENSHOT] skipped due to prior failure
+2026-05-25 09:53:46.207 [INFO ] com.autotest.driver.DriverManager        : WebDriver quit successfully
+2026-05-25 09:53:46.210 [INFO ] c.a.reporting.listener.LoggingListener   : 
+2026-05-25 09:53:46.210 [INFO ] c.a.reporting.listener.LoggingListener   : ╔══════════════════════════════════════════════════════════════╗
+2026-05-25 09:53:46.210 [INFO ] c.a.reporting.listener.LoggingListener   : ║  TEST FINISH: testcase
+2026-05-25 09:53:46.210 [INFO ] c.a.reporting.listener.LoggingListener   : ║  Status     : ✘  FAILED
+2026-05-25 09:53:46.212 [INFO ] c.a.reporting.listener.LoggingListener   : ║  Steps      : 2 pass / 1 fail / 4 skip / 7 total
+2026-05-25 09:53:46.212 [INFO ] c.a.reporting.listener.LoggingListener   : ║  Pass Rate  : 28.6%
+2026-05-25 09:53:46.213 [INFO ] c.a.reporting.listener.LoggingListener   : ║  Duration   : 35640 ms
+2026-05-25 09:53:46.213 [INFO ] c.a.reporting.listener.LoggingListener   : ╚══════════════════════════════════════════════════════════════╝
+2026-05-25 09:53:46.213 [INFO ] c.a.reporting.listener.LoggingListener   : 
+2026-05-25 09:53:46.412 [INFO ] c.a.r.listener.ExtentReportListener      : HTML Report → file:///C:/01.PROJECT/01.AUTO-TEST/auto-test-dsl/reports/report.html
+2026-05-25 09:53:46.412 [ERROR] com.autotest.runner.TestSuiteRunner      : Execution FAILED (2/7 steps passed). Exiting with code 1.
+2026-05-25 10:23:46.857 [INFO ] com.autotest.AutoTestApplication         : Starting AutoTestApplication using Java 17.0.18 with PID 6824 (C:\01.PROJECT\01.AUTO-TEST\auto-test-dsl\target\classes started by taipt in C:\01.PROJECT\01.AUTO-TEST\auto-test-dsl)
+2026-05-25 10:23:46.860 [INFO ] com.autotest.AutoTestApplication         : No active profile set, falling back to 1 default profile: "default"
+2026-05-25 10:23:47.512 [INFO ] c.a.locator.LocatorRepositoryImpl        : LocatorRepository loaded 9 locators from locators.properties
+2026-05-25 10:23:47.701 [INFO ] c.a.r.listener.ExtentReportListener      : ExtentReports initialized → C:\01.PROJECT\01.AUTO-TEST\auto-test-dsl\reports\report.html
+2026-05-25 10:23:47.704 [INFO ] com.autotest.executor.GenericExecutor    : GenericExecutor ready — 6 actions: [SCREENSHOT, INPUT, VERIFY_TEXT, CLICK, WAIT, OPEN_URL], 2 listeners: [LoggingListener, ExtentReportListener]
+2026-05-25 10:23:47.838 [INFO ] com.autotest.AutoTestApplication         : Started AutoTestApplication in 1.724 seconds (process running for 2.334)
+2026-05-25 10:23:47.841 [INFO ] com.autotest.runner.TestSuiteRunner      : DLS Auto Test Framework starting...
+2026-05-25 10:23:47.841 [INFO ] com.autotest.runner.TestSuiteRunner      : Test case file: C:\01.PROJECT\01.AUTO-TEST\auto-test-dsl\src\main\resources\testdata\testcase.xlsx
+2026-05-25 10:23:47.841 [INFO ] com.autotest.runner.TestSuiteRunner      : Test case file not found — generating sample at 'src/main/resources/testdata/testcase.xlsx'
+2026-05-25 10:23:49.209 [INFO ] com.autotest.parser.ExcelParserImpl      : Reading Excel file: 'src/main/resources/testdata/testcase.xlsx'
+2026-05-25 10:23:49.209 [INFO ] com.autotest.parser.ExcelParserImpl      : Parsing Excel test case: 'testcase'
+2026-05-25 10:23:49.278 [INFO ] com.autotest.parser.ExcelParserImpl      : Parsed 7 test steps from Excel
+2026-05-25 10:23:49.280 [INFO ] com.autotest.runner.TestSuiteRunner      : Loaded 'testcase' — 7 steps
+2026-05-25 10:23:49.280 [INFO ] c.a.reporting.listener.LoggingListener   : 
+2026-05-25 10:23:49.280 [INFO ] c.a.reporting.listener.LoggingListener   : ╔══════════════════════════════════════════════════════════════╗
+2026-05-25 10:23:49.280 [INFO ] c.a.reporting.listener.LoggingListener   : ║  TEST START : testcase
+2026-05-25 10:23:49.280 [INFO ] c.a.reporting.listener.LoggingListener   : ║  Steps      : 7
+2026-05-25 10:23:49.280 [INFO ] c.a.reporting.listener.LoggingListener   : ╚══════════════════════════════════════════════════════════════╝
+2026-05-25 10:23:49.287 [INFO ] c.a.reporting.listener.LoggingListener   :   ► Step {:2d} | {:<12s} | target='1' value='OPEN_URL' — 
+2026-05-25 10:23:49.287 [INFO ] com.autotest.actions.OpenUrlAction       : Step 1: Opening URL 'https://opensource-demo.orangehrmlive.com/web/index.php/auth/login'
+2026-05-25 10:23:49.288 [INFO ] com.autotest.driver.DriverManager        : Initializing WebDriver: browser=CHROME, headless=false
+2026-05-25 10:23:50.978 [WARN ] o.o.selenium.devtools.CdpVersionFinder   : Unable to find CDP implementation matching 148
+2026-05-25 10:23:50.978 [WARN ] o.o.selenium.chromium.ChromiumDriver     : Unable to find version of CDP to use for 148.0.7778.179. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.18.1` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+2026-05-25 10:23:51.012 [INFO ] com.autotest.driver.DriverManager        : WebDriver initialized successfully
+2026-05-25 10:24:10.795 [INFO ] c.a.reporting.listener.LoggingListener   :     ✔  PASS  (21506 ms)
+2026-05-25 10:24:10.800 [INFO ] c.a.reporting.listener.LoggingListener   :   ► Step {:2d} | {:<12s} | target='2' value='INPUT' — username
+2026-05-25 10:24:10.801 [INFO ] com.autotest.actions.InputAction         : Step 2: Inputting 'Admin' into 'username'
+2026-05-25 10:24:31.580 [INFO ] c.a.reporting.service.ScreenshotService  : Screenshot saved → C:\01.PROJECT\01.AUTO-TEST\auto-test-dsl\reports\screenshots\testcase_step_2_20260525_102431_452.png
+2026-05-25 10:24:31.583 [ERROR] c.a.reporting.listener.LoggingListener   :     ✘  FAIL  (20650 ms) — Expected condition failed: waiting for visibility of element located by By.id: user-name (tried for 15 second(s) with 500 milliseconds interval)
+Build info: version: '4.18.1', revision: 'b1d3319b48'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.18'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 148.0.7778.179, chrome: {chromedriverVersion: 148.0.7778.178 (d096af1c9e9..., userDataDir: C:\Users\taipt\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:55329}, goog:processID: 13868, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:55329/devtoo..., se:cdpVersion: 148.0.7778.179, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 38f4c3730bcbdb9d2263103a3c8ed23c
+2026-05-25 10:24:31.583 [INFO ] c.a.reporting.listener.LoggingListener   :     Screenshot → C:\01.PROJECT\01.AUTO-TEST\auto-test-dsl\reports\screenshots\testcase_step_2_20260525_102431_452.png
+2026-05-25 10:24:31.759 [WARN ] c.a.reporting.listener.LoggingListener   :     ⊘  SKIP  — step 3 [INPUT] skipped due to prior failure
+2026-05-25 10:24:31.759 [WARN ] c.a.reporting.listener.LoggingListener   :     ⊘  SKIP  — step 4 [CLICK] skipped due to prior failure
+2026-05-25 10:24:31.759 [WARN ] c.a.reporting.listener.LoggingListener   :     ⊘  SKIP  — step 5 [SCREENSHOT] skipped due to prior failure
+2026-05-25 10:24:31.759 [WARN ] c.a.reporting.listener.LoggingListener   :     ⊘  SKIP  — step 6 [VERIFY_TEXT] skipped due to prior failure
+2026-05-25 10:24:31.759 [WARN ] c.a.reporting.listener.LoggingListener   :     ⊘  SKIP  — step 7 [SCREENSHOT] skipped due to prior failure
+2026-05-25 10:24:31.999 [INFO ] com.autotest.driver.DriverManager        : WebDriver quit successfully
+2026-05-25 10:24:32.001 [INFO ] c.a.reporting.listener.LoggingListener   : 
+2026-05-25 10:24:32.002 [INFO ] c.a.reporting.listener.LoggingListener   : ╔══════════════════════════════════════════════════════════════╗
+2026-05-25 10:24:32.002 [INFO ] c.a.reporting.listener.LoggingListener   : ║  TEST FINISH: testcase
+2026-05-25 10:24:32.002 [INFO ] c.a.reporting.listener.LoggingListener   : ║  Status     : ✘  FAILED
+2026-05-25 10:24:32.002 [INFO ] c.a.reporting.listener.LoggingListener   : ║  Steps      : 1 pass / 1 fail / 5 skip / 7 total
+2026-05-25 10:24:32.002 [INFO ] c.a.reporting.listener.LoggingListener   : ║  Pass Rate  : 14.3%
+2026-05-25 10:24:32.002 [INFO ] c.a.reporting.listener.LoggingListener   : ║  Duration   : 42712 ms
+2026-05-25 10:24:32.002 [INFO ] c.a.reporting.listener.LoggingListener   : ╚══════════════════════════════════════════════════════════════╝
+2026-05-25 10:24:32.002 [INFO ] c.a.reporting.listener.LoggingListener   : 
+2026-05-25 10:24:32.180 [INFO ] c.a.r.listener.ExtentReportListener      : HTML Report → file:///C:/01.PROJECT/01.AUTO-TEST/auto-test-dsl/reports/report.html
+2026-05-25 10:24:32.181 [ERROR] com.autotest.runner.TestSuiteRunner      : Execution FAILED (1/7 steps passed). Exiting with code 1.
+2026-05-25 10:26:34.510 [INFO ] com.autotest.AutoTestApplication         : Starting AutoTestApplication using Java 17.0.18 with PID 17032 (C:\01.PROJECT\01.AUTO-TEST\auto-test-dsl\target\classes started by taipt in C:\01.PROJECT\01.AUTO-TEST\auto-test-dsl)
+2026-05-25 10:26:34.512 [INFO ] com.autotest.AutoTestApplication         : No active profile set, falling back to 1 default profile: "default"
+2026-05-25 10:26:35.032 [INFO ] c.a.locator.LocatorRepositoryImpl        : LocatorRepository loaded 9 locators from locators.properties
+2026-05-25 10:26:35.175 [INFO ] c.a.r.listener.ExtentReportListener      : ExtentReports initialized → C:\01.PROJECT\01.AUTO-TEST\auto-test-dsl\reports\report.html
+2026-05-25 10:26:35.179 [INFO ] com.autotest.executor.GenericExecutor    : GenericExecutor ready — 6 actions: [SCREENSHOT, INPUT, VERIFY_TEXT, CLICK, WAIT, OPEN_URL], 2 listeners: [LoggingListener, ExtentReportListener]
+2026-05-25 10:26:35.294 [INFO ] com.autotest.AutoTestApplication         : Started AutoTestApplication in 1.489 seconds (process running for 1.989)
+2026-05-25 10:26:35.297 [INFO ] com.autotest.runner.TestSuiteRunner      : DLS Auto Test Framework starting...
+2026-05-25 10:26:35.297 [INFO ] com.autotest.runner.TestSuiteRunner      : Test case file: C:\01.PROJECT\01.AUTO-TEST\auto-test-dsl\src\main\resources\testdata\testcase.xlsx
+2026-05-25 10:26:35.297 [INFO ] com.autotest.runner.TestSuiteRunner      : Test case file not found — generating sample at 'src/main/resources/testdata/testcase.xlsx'
+2026-05-25 10:26:35.936 [INFO ] com.autotest.parser.ExcelParserImpl      : Reading Excel file: 'src/main/resources/testdata/testcase.xlsx'
+2026-05-25 10:26:35.936 [INFO ] com.autotest.parser.ExcelParserImpl      : Parsing Excel test case: 'testcase'
+2026-05-25 10:26:36.003 [INFO ] com.autotest.parser.ExcelParserImpl      : Parsed 7 test steps from Excel
+2026-05-25 10:26:36.005 [INFO ] com.autotest.runner.TestSuiteRunner      : Loaded 'testcase' — 7 steps
+2026-05-25 10:26:36.005 [INFO ] c.a.reporting.listener.LoggingListener   : 
+2026-05-25 10:26:36.005 [INFO ] c.a.reporting.listener.LoggingListener   : ╔══════════════════════════════════════════════════════════════╗
+2026-05-25 10:26:36.005 [INFO ] c.a.reporting.listener.LoggingListener   : ║  TEST START : testcase
+2026-05-25 10:26:36.005 [INFO ] c.a.reporting.listener.LoggingListener   : ║  Steps      : 7
+2026-05-25 10:26:36.005 [INFO ] c.a.reporting.listener.LoggingListener   : ╚══════════════════════════════════════════════════════════════╝
+2026-05-25 10:26:36.011 [INFO ] c.a.reporting.listener.LoggingListener   :   ► Step {:2d} | {:<12s} | target='1' value='OPEN_URL' — 
+2026-05-25 10:26:36.011 [INFO ] com.autotest.actions.OpenUrlAction       : Step 1: Opening URL 'https://opensource-demo.orangehrmlive.com/web/index.php/auth/login'
+2026-05-25 10:26:36.011 [INFO ] com.autotest.driver.DriverManager        : Initializing WebDriver: browser=CHROME, headless=false
+2026-05-25 10:26:37.356 [WARN ] o.o.selenium.devtools.CdpVersionFinder   : Unable to find CDP implementation matching 148
+2026-05-25 10:26:37.356 [WARN ] o.o.selenium.chromium.ChromiumDriver     : Unable to find version of CDP to use for 148.0.7778.179. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.18.1` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+2026-05-25 10:26:37.389 [INFO ] com.autotest.driver.DriverManager        : WebDriver initialized successfully
+2026-05-25 10:27:07.497 [INFO ] c.a.reporting.service.ScreenshotService  : Screenshot saved → C:\01.PROJECT\01.AUTO-TEST\auto-test-dsl\reports\screenshots\testcase_step_1_20260525_102707_422.png
+2026-05-25 10:27:07.500 [ERROR] c.a.reporting.listener.LoggingListener   :     ✘  FAIL  (31409 ms) — timeout: Timed out receiving message from renderer: 27.798
+  (Session info: chrome=148.0.7778.179)
+Build info: version: '4.18.1', revision: 'b1d3319b48'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.18'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [31227c28de28bdac16e7215a8768bdf5, get {url=https://opensource-demo.orangehrmlive.com/web/index.php/auth/login}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 148.0.7778.179, chrome: {chromedriverVersion: 148.0.7778.178 (d096af1c9e9..., userDataDir: C:\Users\taipt\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:53545}, goog:processID: 17132, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:53545/devtoo..., se:cdpVersion: 148.0.7778.179, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 31227c28de28bdac16e7215a8768bdf5
+2026-05-25 10:27:07.500 [INFO ] c.a.reporting.listener.LoggingListener   :     Screenshot → C:\01.PROJECT\01.AUTO-TEST\auto-test-dsl\reports\screenshots\testcase_step_1_20260525_102707_422.png
+2026-05-25 10:27:07.671 [WARN ] c.a.reporting.listener.LoggingListener   :     ⊘  SKIP  — step 2 [INPUT] skipped due to prior failure
+2026-05-25 10:27:07.671 [WARN ] c.a.reporting.listener.LoggingListener   :     ⊘  SKIP  — step 3 [INPUT] skipped due to prior failure
+2026-05-25 10:27:07.671 [WARN ] c.a.reporting.listener.LoggingListener   :     ⊘  SKIP  — step 4 [CLICK] skipped due to prior failure
+2026-05-25 10:27:07.671 [WARN ] c.a.reporting.listener.LoggingListener   :     ⊘  SKIP  — step 5 [SCREENSHOT] skipped due to prior failure
+2026-05-25 10:27:07.671 [WARN ] c.a.reporting.listener.LoggingListener   :     ⊘  SKIP  — step 6 [VERIFY_TEXT] skipped due to prior failure
+2026-05-25 10:27:07.671 [WARN ] c.a.reporting.listener.LoggingListener   :     ⊘  SKIP  — step 7 [SCREENSHOT] skipped due to prior failure
+2026-05-25 10:27:07.831 [INFO ] com.autotest.driver.DriverManager        : WebDriver quit successfully
+2026-05-25 10:27:07.832 [INFO ] c.a.reporting.listener.LoggingListener   : 
+2026-05-25 10:27:07.832 [INFO ] c.a.reporting.listener.LoggingListener   : ╔══════════════════════════════════════════════════════════════╗
+2026-05-25 10:27:07.833 [INFO ] c.a.reporting.listener.LoggingListener   : ║  TEST FINISH: testcase
+2026-05-25 10:27:07.833 [INFO ] c.a.reporting.listener.LoggingListener   : ║  Status     : ✘  FAILED
+2026-05-25 10:27:07.833 [INFO ] c.a.reporting.listener.LoggingListener   : ║  Steps      : 0 pass / 1 fail / 6 skip / 7 total
+2026-05-25 10:27:07.834 [INFO ] c.a.reporting.listener.LoggingListener   : ║  Pass Rate  : 0.0%
+2026-05-25 10:27:07.834 [INFO ] c.a.reporting.listener.LoggingListener   : ║  Duration   : 31820 ms
+2026-05-25 10:27:07.834 [INFO ] c.a.reporting.listener.LoggingListener   : ╚══════════════════════════════════════════════════════════════╝
+2026-05-25 10:27:07.834 [INFO ] c.a.reporting.listener.LoggingListener   : 
+2026-05-25 10:27:07.967 [INFO ] c.a.r.listener.ExtentReportListener      : HTML Report → file:///C:/01.PROJECT/01.AUTO-TEST/auto-test-dsl/reports/report.html
+2026-05-25 10:27:07.967 [ERROR] com.autotest.runner.TestSuiteRunner      : Execution FAILED (0/7 steps passed). Exiting with code 1.
+2026-05-25 10:30:17.560 [INFO ] com.autotest.AutoTestApplication         : Starting AutoTestApplication using Java 17.0.18 with PID 7060 (C:\01.PROJECT\01.AUTO-TEST\auto-test-dsl\target\classes started by taipt in C:\01.PROJECT\01.AUTO-TEST\auto-test-dsl)
+2026-05-25 10:30:17.562 [INFO ] com.autotest.AutoTestApplication         : No active profile set, falling back to 1 default profile: "default"
+2026-05-25 10:30:18.087 [INFO ] c.a.locator.LocatorRepositoryImpl        : LocatorRepository loaded 9 locators from locators.properties
+2026-05-25 10:30:18.246 [INFO ] c.a.r.listener.ExtentReportListener      : ExtentReports initialized → C:\01.PROJECT\01.AUTO-TEST\auto-test-dsl\reports\report.html
+2026-05-25 10:30:18.250 [INFO ] com.autotest.executor.GenericExecutor    : GenericExecutor ready — 6 actions: [SCREENSHOT, INPUT, VERIFY_TEXT, CLICK, WAIT, OPEN_URL], 2 listeners: [LoggingListener, ExtentReportListener]
+2026-05-25 10:30:18.366 [INFO ] com.autotest.AutoTestApplication         : Started AutoTestApplication in 1.456 seconds (process running for 1.93)
+2026-05-25 10:30:18.369 [INFO ] com.autotest.runner.TestSuiteRunner      : DLS Auto Test Framework starting...
+2026-05-25 10:30:18.369 [INFO ] com.autotest.runner.TestSuiteRunner      : Test case file: C:\01.PROJECT\01.AUTO-TEST\auto-test-dsl\src\main\resources\testdata\testcase.xlsx
+2026-05-25 10:30:18.369 [INFO ] com.autotest.parser.ExcelParserImpl      : Reading Excel file: 'src/main/resources/testdata/testcase.xlsx'
+2026-05-25 10:30:18.369 [INFO ] com.autotest.parser.ExcelParserImpl      : Parsing Excel test case: 'testcase'
+2026-05-25 10:30:18.899 [INFO ] com.autotest.parser.ExcelParserImpl      : Parsed 6 test steps from Excel
+2026-05-25 10:30:18.900 [INFO ] com.autotest.runner.TestSuiteRunner      : Loaded 'testcase' — 6 steps
+2026-05-25 10:30:18.901 [INFO ] c.a.reporting.listener.LoggingListener   : 
+2026-05-25 10:30:18.901 [INFO ] c.a.reporting.listener.LoggingListener   : ╔══════════════════════════════════════════════════════════════╗
+2026-05-25 10:30:18.901 [INFO ] c.a.reporting.listener.LoggingListener   : ║  TEST START : testcase
+2026-05-25 10:30:18.901 [INFO ] c.a.reporting.listener.LoggingListener   : ║  Steps      : 6
+2026-05-25 10:30:18.901 [INFO ] c.a.reporting.listener.LoggingListener   : ╚══════════════════════════════════════════════════════════════╝
+2026-05-25 10:30:18.907 [INFO ] c.a.reporting.listener.LoggingListener   :   ► Step {:2d} | {:<12s} | target='1' value='OPEN_URL' — 
+2026-05-25 10:30:18.907 [INFO ] com.autotest.actions.OpenUrlAction       : Step 1: Opening URL 'https://www.saucedemo.com/?utm_source=chatgpt.com'
+2026-05-25 10:30:18.908 [INFO ] com.autotest.driver.DriverManager        : Initializing WebDriver: browser=CHROME, headless=false
+2026-05-25 10:30:21.501 [WARN ] o.o.selenium.devtools.CdpVersionFinder   : Unable to find CDP implementation matching 148
+2026-05-25 10:30:21.502 [WARN ] o.o.selenium.chromium.ChromiumDriver     : Unable to find version of CDP to use for 148.0.7778.179. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.18.1` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+2026-05-25 10:30:21.544 [INFO ] com.autotest.driver.DriverManager        : WebDriver initialized successfully
+2026-05-25 10:30:24.604 [INFO ] c.a.reporting.listener.LoggingListener   :     ✔  PASS  (5694 ms)
+2026-05-25 10:30:24.606 [INFO ] c.a.reporting.listener.LoggingListener   :   ► Step {:2d} | {:<12s} | target='2' value='INPUT' — username
+2026-05-25 10:30:24.606 [INFO ] com.autotest.actions.InputAction         : Step 2: Inputting 'abc' into 'username'
+2026-05-25 10:30:24.782 [INFO ] c.a.reporting.listener.LoggingListener   :     ✔  PASS  (176 ms)
+2026-05-25 10:30:24.782 [INFO ] c.a.reporting.listener.LoggingListener   :   ► Step {:2d} | {:<12s} | target='3' value='INPUT' — password
+2026-05-25 10:30:24.782 [INFO ] com.autotest.actions.InputAction         : Step 3: Inputting 'abc' into 'password'
+2026-05-25 10:30:24.880 [INFO ] c.a.reporting.listener.LoggingListener   :     ✔  PASS  (97 ms)
+2026-05-25 10:30:24.881 [INFO ] c.a.reporting.listener.LoggingListener   :   ► Step {:2d} | {:<12s} | target='4' value='CLICK' — btnLogin
+2026-05-25 10:30:24.881 [INFO ] com.autotest.actions.ClickAction         : Step 4: Clicking on target 'btnLogin'
+2026-05-25 10:30:45.575 [INFO ] c.a.reporting.service.ScreenshotService  : Screenshot saved → C:\01.PROJECT\01.AUTO-TEST\auto-test-dsl\reports\screenshots\testcase_step_4_20260525_103045_469.png
+2026-05-25 10:30:45.578 [ERROR] c.a.reporting.listener.LoggingListener   :     ✘  FAIL  (20587 ms) — Expected condition failed: waiting for element to be clickable: By.xpath: //button[@type='submit'] (tried for 15 second(s) with 500 milliseconds interval)
+Build info: version: '4.18.1', revision: 'b1d3319b48'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.18'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 148.0.7778.179, chrome: {chromedriverVersion: 148.0.7778.178 (d096af1c9e9..., userDataDir: C:\Users\taipt\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:57881}, goog:processID: 10904, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:57881/devtoo..., se:cdpVersion: 148.0.7778.179, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 471d1ebdae6a6d9e763badfde625d755
+2026-05-25 10:30:45.578 [INFO ] c.a.reporting.listener.LoggingListener   :     Screenshot → C:\01.PROJECT\01.AUTO-TEST\auto-test-dsl\reports\screenshots\testcase_step_4_20260525_103045_469.png
+2026-05-25 10:30:45.783 [WARN ] c.a.reporting.listener.LoggingListener   :     ⊘  SKIP  — step 5 [SCREENSHOT] skipped due to prior failure
+2026-05-25 10:30:45.783 [WARN ] c.a.reporting.listener.LoggingListener   :     ⊘  SKIP  — step 6 [SCREENSHOT] skipped due to prior failure
+2026-05-25 10:30:46.018 [INFO ] com.autotest.driver.DriverManager        : WebDriver quit successfully
+2026-05-25 10:30:46.021 [INFO ] c.a.reporting.listener.LoggingListener   : 
+2026-05-25 10:30:46.021 [INFO ] c.a.reporting.listener.LoggingListener   : ╔══════════════════════════════════════════════════════════════╗
+2026-05-25 10:30:46.021 [INFO ] c.a.reporting.listener.LoggingListener   : ║  TEST FINISH: testcase
+2026-05-25 10:30:46.021 [INFO ] c.a.reporting.listener.LoggingListener   : ║  Status     : ✘  FAILED
+2026-05-25 10:30:46.021 [INFO ] c.a.reporting.listener.LoggingListener   : ║  Steps      : 3 pass / 1 fail / 2 skip / 6 total
+2026-05-25 10:30:46.022 [INFO ] c.a.reporting.listener.LoggingListener   : ║  Pass Rate  : 50.0%
+2026-05-25 10:30:46.022 [INFO ] c.a.reporting.listener.LoggingListener   : ║  Duration   : 27113 ms
+2026-05-25 10:30:46.022 [INFO ] c.a.reporting.listener.LoggingListener   : ╚══════════════════════════════════════════════════════════════╝
+2026-05-25 10:30:46.022 [INFO ] c.a.reporting.listener.LoggingListener   : 
+2026-05-25 10:30:46.208 [INFO ] c.a.r.listener.ExtentReportListener      : HTML Report → file:///C:/01.PROJECT/01.AUTO-TEST/auto-test-dsl/reports/report.html
+2026-05-25 10:30:46.208 [ERROR] com.autotest.runner.TestSuiteRunner      : Execution FAILED (3/6 steps passed). Exiting with code 1.
+2026-05-25 10:32:39.162 [INFO ] com.autotest.AutoTestApplication         : Starting AutoTestApplication using Java 17.0.18 with PID 14660 (C:\01.PROJECT\01.AUTO-TEST\auto-test-dsl\target\classes started by taipt in C:\01.PROJECT\01.AUTO-TEST\auto-test-dsl)
+2026-05-25 10:32:39.165 [INFO ] com.autotest.AutoTestApplication         : No active profile set, falling back to 1 default profile: "default"
+2026-05-25 10:32:39.743 [INFO ] c.a.locator.LocatorRepositoryImpl        : LocatorRepository loaded 9 locators from locators.properties
+2026-05-25 10:32:39.888 [INFO ] c.a.r.listener.ExtentReportListener      : ExtentReports initialized → C:\01.PROJECT\01.AUTO-TEST\auto-test-dsl\reports\report.html
+2026-05-25 10:32:39.891 [INFO ] com.autotest.executor.GenericExecutor    : GenericExecutor ready — 6 actions: [SCREENSHOT, INPUT, VERIFY_TEXT, CLICK, WAIT, OPEN_URL], 2 listeners: [LoggingListener, ExtentReportListener]
+2026-05-25 10:32:40.011 [INFO ] com.autotest.AutoTestApplication         : Started AutoTestApplication in 1.632 seconds (process running for 2.136)
+2026-05-25 10:32:40.013 [INFO ] com.autotest.runner.TestSuiteRunner      : DLS Auto Test Framework starting...
+2026-05-25 10:32:40.013 [INFO ] com.autotest.runner.TestSuiteRunner      : Test case file: C:\01.PROJECT\01.AUTO-TEST\auto-test-dsl\src\main\resources\testdata\testcase.xlsx
+2026-05-25 10:32:40.013 [INFO ] com.autotest.parser.ExcelParserImpl      : Reading Excel file: 'src/main/resources/testdata/testcase.xlsx'
+2026-05-25 10:32:40.014 [INFO ] com.autotest.parser.ExcelParserImpl      : Parsing Excel test case: 'testcase'
+2026-05-25 10:32:40.619 [INFO ] com.autotest.parser.ExcelParserImpl      : Parsed 6 test steps from Excel
+2026-05-25 10:32:40.620 [INFO ] com.autotest.runner.TestSuiteRunner      : Loaded 'testcase' — 6 steps
+2026-05-25 10:32:40.621 [INFO ] c.a.reporting.listener.LoggingListener   : 
+2026-05-25 10:32:40.621 [INFO ] c.a.reporting.listener.LoggingListener   : ╔══════════════════════════════════════════════════════════════╗
+2026-05-25 10:32:40.621 [INFO ] c.a.reporting.listener.LoggingListener   : ║  TEST START : testcase
+2026-05-25 10:32:40.621 [INFO ] c.a.reporting.listener.LoggingListener   : ║  Steps      : 6
+2026-05-25 10:32:40.621 [INFO ] c.a.reporting.listener.LoggingListener   : ╚══════════════════════════════════════════════════════════════╝
+2026-05-25 10:32:40.628 [INFO ] c.a.reporting.listener.LoggingListener   :   ► Step {:2d} | {:<12s} | target='1' value='OPEN_URL' — 
+2026-05-25 10:32:40.629 [INFO ] com.autotest.actions.OpenUrlAction       : Step 1: Opening URL 'https://www.saucedemo.com/?utm_source=chatgpt.com'
+2026-05-25 10:32:40.629 [INFO ] com.autotest.driver.DriverManager        : Initializing WebDriver: browser=CHROME, headless=false
+2026-05-25 10:32:42.107 [WARN ] o.o.selenium.devtools.CdpVersionFinder   : Unable to find CDP implementation matching 148
+2026-05-25 10:32:42.107 [WARN ] o.o.selenium.chromium.ChromiumDriver     : Unable to find version of CDP to use for 148.0.7778.179. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.18.1` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+2026-05-25 10:32:42.149 [INFO ] com.autotest.driver.DriverManager        : WebDriver initialized successfully
+2026-05-25 10:32:44.236 [INFO ] c.a.reporting.listener.LoggingListener   :     ✔  PASS  (3605 ms)
+2026-05-25 10:32:44.240 [INFO ] c.a.reporting.listener.LoggingListener   :   ► Step {:2d} | {:<12s} | target='2' value='INPUT' — username
+2026-05-25 10:32:44.240 [INFO ] com.autotest.actions.InputAction         : Step 2: Inputting 'abc' into 'username'
+2026-05-25 10:32:44.426 [INFO ] c.a.reporting.listener.LoggingListener   :     ✔  PASS  (184 ms)
+2026-05-25 10:32:44.426 [INFO ] c.a.reporting.listener.LoggingListener   :   ► Step {:2d} | {:<12s} | target='3' value='INPUT' — password
+2026-05-25 10:32:44.427 [INFO ] com.autotest.actions.InputAction         : Step 3: Inputting 'abc' into 'password'
+2026-05-25 10:32:44.557 [INFO ] c.a.reporting.listener.LoggingListener   :     ✔  PASS  (128 ms)
+2026-05-25 10:32:44.557 [INFO ] c.a.reporting.listener.LoggingListener   :   ► Step {:2d} | {:<12s} | target='4' value='CLICK' — btnLogin
+2026-05-25 10:32:44.558 [INFO ] com.autotest.actions.ClickAction         : Step 4: Clicking on target 'btnLogin'
+2026-05-25 10:32:44.684 [INFO ] c.a.reporting.listener.LoggingListener   :     ✔  PASS  (126 ms)
+2026-05-25 10:32:44.684 [INFO ] c.a.reporting.listener.LoggingListener   :   ► Step {:2d} | {:<12s} | target='5' value='SCREENSHOT' — 
+2026-05-25 10:32:44.684 [INFO ] com.autotest.actions.ScreenshotAction    : Step 5: Taking screenshot 'after_login_click'
+2026-05-25 10:32:44.791 [INFO ] com.autotest.utils.ScreenshotUtils       : Screenshot saved: C:\01.PROJECT\01.AUTO-TEST\auto-test-dsl\reports\screenshots\after_login_click_20260525_103244_685.png
+2026-05-25 10:32:44.791 [INFO ] com.autotest.actions.ScreenshotAction    : Step 5: Screenshot saved to 'C:\01.PROJECT\01.AUTO-TEST\auto-test-dsl\reports\screenshots\after_login_click_20260525_103244_685.png'
+2026-05-25 10:32:44.791 [INFO ] c.a.reporting.listener.LoggingListener   :     ✔  PASS  (107 ms)
+2026-05-25 10:32:44.793 [INFO ] c.a.reporting.listener.LoggingListener   :   ► Step {:2d} | {:<12s} | target='6' value='SCREENSHOT' — dashboardHeader
+2026-05-25 10:32:44.793 [INFO ] com.autotest.actions.ScreenshotAction    : Step 6: Taking screenshot 'login_success'
+2026-05-25 10:32:44.864 [INFO ] com.autotest.utils.ScreenshotUtils       : Screenshot saved: C:\01.PROJECT\01.AUTO-TEST\auto-test-dsl\reports\screenshots\login_success_20260525_103244_794.png
+2026-05-25 10:32:44.865 [INFO ] com.autotest.actions.ScreenshotAction    : Step 6: Screenshot saved to 'C:\01.PROJECT\01.AUTO-TEST\auto-test-dsl\reports\screenshots\login_success_20260525_103244_794.png'
+2026-05-25 10:32:44.865 [INFO ] c.a.reporting.listener.LoggingListener   :     ✔  PASS  (72 ms)
+2026-05-25 10:32:45.122 [INFO ] com.autotest.driver.DriverManager        : WebDriver quit successfully
+2026-05-25 10:32:45.124 [INFO ] c.a.reporting.listener.LoggingListener   : 
+2026-05-25 10:32:45.124 [INFO ] c.a.reporting.listener.LoggingListener   : ╔══════════════════════════════════════════════════════════════╗
+2026-05-25 10:32:45.124 [INFO ] c.a.reporting.listener.LoggingListener   : ║  TEST FINISH: testcase
+2026-05-25 10:32:45.124 [INFO ] c.a.reporting.listener.LoggingListener   : ║  Status     : ✔  PASSED
+2026-05-25 10:32:45.125 [INFO ] c.a.reporting.listener.LoggingListener   : ║  Steps      : 6 pass / 0 fail / 0 skip / 6 total
+2026-05-25 10:32:45.125 [INFO ] c.a.reporting.listener.LoggingListener   : ║  Pass Rate  : 100.0%
+2026-05-25 10:32:45.125 [INFO ] c.a.reporting.listener.LoggingListener   : ║  Duration   : 4495 ms
+2026-05-25 10:32:45.125 [INFO ] c.a.reporting.listener.LoggingListener   : ╚══════════════════════════════════════════════════════════════╝
+2026-05-25 10:32:45.125 [INFO ] c.a.reporting.listener.LoggingListener   : 
+2026-05-25 10:32:45.577 [INFO ] c.a.r.listener.ExtentReportListener      : HTML Report → file:///C:/01.PROJECT/01.AUTO-TEST/auto-test-dsl/reports/report.html
+2026-05-25 10:32:45.577 [INFO ] com.autotest.runner.TestSuiteRunner      : Execution PASSED — all 6 steps succeeded.
+2026-05-25 15:37:54.930 [INFO ] com.autotest.AutoTestApplication         : Starting AutoTestApplication using Java 17.0.18 with PID 8440 (C:\01.PROJECT\01.AUTO-TEST\auto-test-dsl\target\classes started by taipt in C:\01.PROJECT\01.AUTO-TEST\auto-test-dsl)
+2026-05-25 15:37:54.934 [INFO ] com.autotest.AutoTestApplication         : No active profile set, falling back to 1 default profile: "default"
+2026-05-25 15:37:55.607 [INFO ] c.a.locator.LocatorRepositoryImpl        : LocatorRepository loaded 9 locators from locators.yaml
+2026-05-25 15:37:55.903 [INFO ] c.a.r.listener.ExtentReportListener      : ExtentReportListener initialised → C:\01.PROJECT\01.AUTO-TEST\auto-test-dsl\reports\report.html
+2026-05-25 15:37:55.907 [INFO ] com.autotest.executor.GenericExecutor    : GenericExecutor ready — 9 actions: [VERIFY_VISIBLE, SCREENSHOT, VERIFY_URL, INPUT, VERIFY_TITLE, VERIFY_TEXT, CLICK, WAIT, OPEN_URL], 2 listeners: [LoggingListener, ExtentReportListener]
+2026-05-25 15:37:56.073 [INFO ] com.autotest.AutoTestApplication         : Started AutoTestApplication in 1.934 seconds (process running for 2.571)
+2026-05-25 15:37:56.078 [INFO ] com.autotest.runner.TestSuiteRunner      : ═══════════════════════════════════════════════════════════════
+2026-05-25 15:37:56.078 [INFO ] com.autotest.runner.TestSuiteRunner      :   Enterprise Automation Framework — Starting
+2026-05-25 15:37:56.078 [INFO ] com.autotest.runner.TestSuiteRunner      :   Workbook : C:\01.PROJECT\01.AUTO-TEST\auto-test-dsl\src\main\resources\testdata\automation-testcase.xlsx
+2026-05-25 15:37:56.078 [INFO ] com.autotest.runner.TestSuiteRunner      : ═══════════════════════════════════════════════════════════════
+2026-05-25 15:37:56.078 [INFO ] com.autotest.runner.TestSuiteRunner      : Workbook not found — generating sample at 'src/main/resources/testdata/automation-testcase.xlsx'
+2026-05-25 15:37:57.282 [INFO ] com.autotest.runner.TestSuiteRunner      : Sample workbook generated successfully.
+2026-05-25 15:37:57.372 [INFO ] com.autotest.parser.ExcelParserImpl      : TestData: 3 entries
+2026-05-25 15:37:57.373 [INFO ] com.autotest.parser.ExcelParserImpl      : Config:   3 entries
+2026-05-25 15:37:57.373 [INFO ] com.autotest.parser.ExcelParserImpl      : Parsing workbook: src/main/resources/testdata/automation-testcase.xlsx
+2026-05-25 15:37:57.399 [INFO ] com.autotest.parser.ExcelParserImpl      : Module [Login] → 2 test case(s)
+2026-05-25 15:37:57.399 [INFO ] com.autotest.parser.ExcelParserImpl      : Loaded 1 module(s) from workbook
+2026-05-25 15:37:57.400 [INFO ] com.autotest.runner.TestSuiteRunner      : Loaded 1 module(s), 2 test case(s) total.
+2026-05-25 15:37:57.401 [INFO ] com.autotest.driver.DriverManager        : DriverManager configured: browser=CHROME, headless=false
+2026-05-25 15:37:57.401 [INFO ] com.autotest.executor.GenericExecutor    : Driver config from Excel — browser=chrome, headless=false
+2026-05-25 15:37:57.401 [INFO ] c.a.reporting.listener.LoggingListener   : 
+2026-05-25 15:37:57.401 [INFO ] c.a.reporting.listener.LoggingListener   : ┌─ MODULE START ─────────────────────────────────────────────────
+2026-05-25 15:37:57.401 [INFO ] c.a.reporting.listener.LoggingListener   : │  Module : Login
+2026-05-25 15:37:57.401 [INFO ] c.a.reporting.listener.LoggingListener   : └────────────────────────────────────────────────────────────────
+2026-05-25 15:37:57.407 [INFO ] c.a.reporting.listener.LoggingListener   : ╔══════════════════════════════════════════════════════════════╗
+2026-05-25 15:37:57.407 [INFO ] c.a.reporting.listener.LoggingListener   : ║  TC START  : [Login] LOGIN_001
+2026-05-25 15:37:57.408 [INFO ] c.a.reporting.listener.LoggingListener   : ║  Steps     : 8
+2026-05-25 15:37:57.408 [INFO ] c.a.reporting.listener.LoggingListener   : ╠══════════════════════════════════════════════════════════════╣
+2026-05-25 15:37:57.408 [INFO ] c.a.reporting.listener.LoggingListener   :   ► Step {:>2} | {:12s} | target=[1] input=[OPEN_URL] expected=[] assertion=[${BASE_URL}]  
+2026-05-25 15:37:57.411 [INFO ] com.autotest.driver.DriverManager        : Initialising WebDriver: browser=CHROME, headless=false
+2026-05-25 15:40:49.588 [WARN ] o.o.selenium.devtools.CdpVersionFinder   : Unable to find CDP implementation matching 148
+2026-05-25 15:40:49.589 [WARN ] o.o.selenium.chromium.ChromiumDriver     : Unable to find version of CDP to use for 148.0.7778.179. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.18.1` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+2026-05-25 15:40:49.667 [INFO ] com.autotest.driver.DriverManager        : WebDriver ready.
+2026-05-25 15:41:19.876 [INFO ] c.a.reporting.service.ScreenshotService  : Screenshot saved → C:\01.PROJECT\01.AUTO-TEST\auto-test-dsl\reports\screenshots\LOGIN_001_step_1_20260525_154119_741.png
+2026-05-25 15:41:19.884 [ERROR] c.a.reporting.listener.LoggingListener   :     ✘ FAIL (202476 ms) — timeout: Timed out receiving message from renderer: 25.467
+  (Session info: chrome=148.0.7778.179)
+Build info: version: '4.18.1', revision: 'b1d3319b48'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.18'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [e147397e2d2459647eab64d93df3f071, get {url=https://opensource-demo.orangehrmlive.com/web/index.php/auth/login}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 148.0.7778.179, chrome: {chromedriverVersion: 148.0.7778.178 (d096af1c9e9..., userDataDir: C:\Users\taipt\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:59109}, goog:processID: 6996, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:59109/devtoo..., se:cdpVersion: 148.0.7778.179, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: e147397e2d2459647eab64d93df3f071
+2026-05-25 15:41:19.884 [INFO ] c.a.reporting.listener.LoggingListener   :       screenshot → C:\01.PROJECT\01.AUTO-TEST\auto-test-dsl\reports\screenshots\LOGIN_001_step_1_20260525_154119_741.png
+2026-05-25 15:41:19.891 [WARN ] c.a.reporting.listener.LoggingListener   :     ⊘ SKIP  — step 2 [INPUT]
+2026-05-25 15:41:19.891 [WARN ] c.a.reporting.listener.LoggingListener   :     ⊘ SKIP  — step 3 [INPUT]
+2026-05-25 15:41:19.891 [WARN ] c.a.reporting.listener.LoggingListener   :     ⊘ SKIP  — step 4 [CLICK]
+2026-05-25 15:41:19.891 [WARN ] c.a.reporting.listener.LoggingListener   :     ⊘ SKIP  — step 5 [SCREENSHOT]
+2026-05-25 15:41:19.900 [WARN ] c.a.reporting.listener.LoggingListener   :     ⊘ SKIP  — step 6 [VERIFY_URL]
+2026-05-25 15:41:19.900 [WARN ] c.a.reporting.listener.LoggingListener   :     ⊘ SKIP  — step 7 [VERIFY_TEXT]
+2026-05-25 15:41:19.900 [WARN ] c.a.reporting.listener.LoggingListener   :     ⊘ SKIP  — step 8 [SCREENSHOT]
+2026-05-25 15:41:19.900 [INFO ] c.a.reporting.listener.LoggingListener   : ╠══════════════════════════════════════════════════════════════╣
+2026-05-25 15:41:19.900 [INFO ] c.a.reporting.listener.LoggingListener   : ║  TC FINISH : [Login] LOGIN_001
+2026-05-25 15:41:19.900 [INFO ] c.a.reporting.listener.LoggingListener   : ║  Status    : ✘ FAILED
+2026-05-25 15:41:19.900 [INFO ] c.a.reporting.listener.LoggingListener   : ║  Steps     : 0 pass / 1 fail / 7 skip / 8 total
+2026-05-25 15:41:19.900 [INFO ] c.a.reporting.listener.LoggingListener   : ║  Pass Rate : 0.0%   Duration: 202493 ms
+2026-05-25 15:41:19.900 [INFO ] c.a.reporting.listener.LoggingListener   : ╚══════════════════════════════════════════════════════════════╝
+2026-05-25 15:41:19.900 [INFO ] c.a.reporting.listener.LoggingListener   : 
+2026-05-25 15:41:20.566 [INFO ] c.a.reporting.listener.LoggingListener   : ╔══════════════════════════════════════════════════════════════╗
+2026-05-25 15:41:20.566 [INFO ] c.a.reporting.listener.LoggingListener   : ║  TC START  : [Login] LOGIN_002
+2026-05-25 15:41:20.566 [INFO ] c.a.reporting.listener.LoggingListener   : ║  Steps     : 4
+2026-05-25 15:41:20.566 [INFO ] c.a.reporting.listener.LoggingListener   : ╠══════════════════════════════════════════════════════════════╣
+2026-05-25 15:41:20.566 [INFO ] c.a.reporting.listener.LoggingListener   :   ► Step {:>2} | {:12s} | target=[1] input=[CLICK] expected=[userMenu] assertion=[]  
+2026-05-25 15:41:41.304 [INFO ] c.a.reporting.service.ScreenshotService  : Screenshot saved → C:\01.PROJECT\01.AUTO-TEST\auto-test-dsl\reports\screenshots\LOGIN_002_step_1_20260525_154141_163.png
+2026-05-25 15:41:41.304 [ERROR] c.a.reporting.listener.LoggingListener   :     ✘ FAIL (20738 ms) — Expected condition failed: waiting for element to be clickable: By.cssSelector: .oxd-userdropdown-tab (tried for 15 second(s) with 500 milliseconds interval)
+Build info: version: '4.18.1', revision: 'b1d3319b48'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.18'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 148.0.7778.179, chrome: {chromedriverVersion: 148.0.7778.178 (d096af1c9e9..., userDataDir: C:\Users\taipt\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:59109}, goog:processID: 6996, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:59109/devtoo..., se:cdpVersion: 148.0.7778.179, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: e147397e2d2459647eab64d93df3f071
+2026-05-25 15:41:41.304 [INFO ] c.a.reporting.listener.LoggingListener   :       screenshot → C:\01.PROJECT\01.AUTO-TEST\auto-test-dsl\reports\screenshots\LOGIN_002_step_1_20260525_154141_163.png
+2026-05-25 15:41:41.305 [WARN ] c.a.reporting.listener.LoggingListener   :     ⊘ SKIP  — step 2 [CLICK]
+2026-05-25 15:41:41.305 [WARN ] c.a.reporting.listener.LoggingListener   :     ⊘ SKIP  — step 3 [VERIFY_URL]
+2026-05-25 15:41:41.305 [WARN ] c.a.reporting.listener.LoggingListener   :     ⊘ SKIP  — step 4 [VERIFY_TITLE]
+2026-05-25 15:41:41.305 [INFO ] c.a.reporting.listener.LoggingListener   : ╠══════════════════════════════════════════════════════════════╣
+2026-05-25 15:41:41.305 [INFO ] c.a.reporting.listener.LoggingListener   : ║  TC FINISH : [Login] LOGIN_002
+2026-05-25 15:41:41.305 [INFO ] c.a.reporting.listener.LoggingListener   : ║  Status    : ✘ FAILED
+2026-05-25 15:41:41.305 [INFO ] c.a.reporting.listener.LoggingListener   : ║  Steps     : 0 pass / 1 fail / 3 skip / 4 total
+2026-05-25 15:41:41.305 [INFO ] c.a.reporting.listener.LoggingListener   : ║  Pass Rate : 0.0%   Duration: 20739 ms
+2026-05-25 15:41:41.305 [INFO ] c.a.reporting.listener.LoggingListener   : ╚══════════════════════════════════════════════════════════════╝
+2026-05-25 15:41:41.305 [INFO ] c.a.reporting.listener.LoggingListener   : 
+2026-05-25 15:41:41.354 [INFO ] c.a.reporting.listener.LoggingListener   : └─ MODULE FINISH ── Login ─── 0/2 TC passed
+2026-05-25 15:41:41.354 [INFO ] c.a.reporting.listener.LoggingListener   : 
+2026-05-25 15:41:41.607 [INFO ] com.autotest.driver.DriverManager        : WebDriver quit successfully.
+2026-05-25 15:41:41.607 [INFO ] c.a.reporting.listener.LoggingListener   : 
+2026-05-25 15:41:41.607 [INFO ] c.a.reporting.listener.LoggingListener   : ╔══════════════════════════════════════════════════════════════╗
+2026-05-25 15:41:41.607 [INFO ] c.a.reporting.listener.LoggingListener   : ║              EXECUTION COMPLETE — SUMMARY                    ║
+2026-05-25 15:41:41.607 [INFO ] c.a.reporting.listener.LoggingListener   : ╠══════════════════════════════════════════════════════════════╣
+2026-05-25 15:41:41.607 [INFO ] c.a.reporting.listener.LoggingListener   : ║  Modules     : 1
+2026-05-25 15:41:41.607 [INFO ] c.a.reporting.listener.LoggingListener   : ║  Test Cases  : 2 total / 0 passed / 2 failed
+2026-05-25 15:41:41.607 [INFO ] c.a.reporting.listener.LoggingListener   : ║  Steps       : 12 total / 0 passed / 2 failed / 10 skipped
+2026-05-25 15:41:41.607 [INFO ] c.a.reporting.listener.LoggingListener   : ║  TC Pass Rate: 0.0%
+2026-05-25 15:41:41.607 [INFO ] c.a.reporting.listener.LoggingListener   : ║  Duration    : 224206 ms
+2026-05-25 15:41:41.607 [INFO ] c.a.reporting.listener.LoggingListener   : ╚══════════════════════════════════════════════════════════════╝
+2026-05-25 15:41:41.607 [INFO ] c.a.reporting.listener.LoggingListener   : 
+2026-05-25 15:41:41.633 [INFO ] c.a.r.listener.ExtentReportListener      : HTML Report → file:///C:/01.PROJECT/01.AUTO-TEST/auto-test-dsl/reports/report.html
+2026-05-25 15:41:41.633 [ERROR] com.autotest.runner.TestSuiteRunner      : Execution FAILED — 0/2 test cases passed.
+2026-05-25 15:57:10.255 [INFO ] com.autotest.AutoTestApplication         : Starting AutoTestApplication using Java 17.0.18 with PID 2892 (C:\01.PROJECT\01.AUTO-TEST\auto-test-dsl\target\classes started by taipt in C:\01.PROJECT\01.AUTO-TEST\auto-test-dsl)
+2026-05-25 15:57:10.259 [INFO ] com.autotest.AutoTestApplication         : No active profile set, falling back to 1 default profile: "default"
+2026-05-25 15:57:11.293 [INFO ] c.a.locator.LocatorRepositoryImpl        : LocatorRepository loaded 9 locators from locators.yaml
+2026-05-25 15:57:11.627 [INFO ] c.a.r.listener.ExtentReportListener      : ExtentReportListener initialised → C:\01.PROJECT\01.AUTO-TEST\auto-test-dsl\reports\report.html
+2026-05-25 15:57:11.632 [INFO ] com.autotest.executor.GenericExecutor    : GenericExecutor ready — 9 actions: [VERIFY_VISIBLE, SCREENSHOT, VERIFY_URL, INPUT, VERIFY_TITLE, VERIFY_TEXT, CLICK, WAIT, OPEN_URL], 2 listeners: [LoggingListener, ExtentReportListener]
+2026-05-25 15:57:11.804 [INFO ] com.autotest.AutoTestApplication         : Started AutoTestApplication in 2.652 seconds (process running for 4.277)
+2026-05-25 15:57:11.809 [INFO ] com.autotest.runner.TestSuiteRunner      : ═══════════════════════════════════════════════════════════════
+2026-05-25 15:57:11.809 [INFO ] com.autotest.runner.TestSuiteRunner      :   Enterprise Automation Framework — Starting
+2026-05-25 15:57:11.809 [INFO ] com.autotest.runner.TestSuiteRunner      :   Workbook : C:\01.PROJECT\01.AUTO-TEST\auto-test-dsl\src\main\resources\testdata\automation-testcase.xlsx
+2026-05-25 15:57:11.809 [INFO ] com.autotest.runner.TestSuiteRunner      : ═══════════════════════════════════════════════════════════════
+2026-05-25 15:57:12.538 [INFO ] com.autotest.parser.ExcelParserImpl      : TestData: 3 entries
+2026-05-25 15:57:12.539 [INFO ] com.autotest.parser.ExcelParserImpl      : Config:   3 entries
+2026-05-25 15:57:12.539 [INFO ] com.autotest.parser.ExcelParserImpl      : Parsing workbook: src/main/resources/testdata/automation-testcase.xlsx
+2026-05-25 15:57:12.570 [INFO ] com.autotest.parser.ExcelParserImpl      : Module [Login] → 2 test case(s)
+2026-05-25 15:57:12.570 [INFO ] com.autotest.parser.ExcelParserImpl      : Loaded 1 module(s) from workbook
+2026-05-25 15:57:12.572 [INFO ] com.autotest.runner.TestSuiteRunner      : Loaded 1 module(s), 2 test case(s) total.
+2026-05-25 15:57:12.572 [INFO ] com.autotest.driver.DriverManager        : DriverManager configured: browser=CHROME, headless=false
+2026-05-25 15:57:12.572 [INFO ] com.autotest.executor.GenericExecutor    : Driver config from Excel — browser=chrome, headless=false
+2026-05-25 15:57:12.573 [INFO ] c.a.reporting.listener.LoggingListener   : 
+2026-05-25 15:57:12.573 [INFO ] c.a.reporting.listener.LoggingListener   : ┌─ MODULE START ─────────────────────────────────────────────────
+2026-05-25 15:57:12.573 [INFO ] c.a.reporting.listener.LoggingListener   : │  Module : Login
+2026-05-25 15:57:12.573 [INFO ] c.a.reporting.listener.LoggingListener   : └────────────────────────────────────────────────────────────────
+2026-05-25 15:57:12.579 [INFO ] c.a.reporting.listener.LoggingListener   : ╔══════════════════════════════════════════════════════════════╗
+2026-05-25 15:57:12.579 [INFO ] c.a.reporting.listener.LoggingListener   : ║  TC START  : [Login] LOGIN_001
+2026-05-25 15:57:12.579 [INFO ] c.a.reporting.listener.LoggingListener   : ║  Steps     : 8
+2026-05-25 15:57:12.579 [INFO ] c.a.reporting.listener.LoggingListener   : ╠══════════════════════════════════════════════════════════════╣
+2026-05-25 15:57:12.580 [INFO ] c.a.reporting.listener.LoggingListener   :   ► Step {:>2} | {:12s} | target=[1] input=[OPEN_URL] expected=[] assertion=[${BASE_URL}]  
+2026-05-25 15:58:32.865 [INFO ] com.autotest.driver.DriverManager        : Initialising WebDriver: browser=CHROME, headless=false
+2026-05-25 15:58:36.642 [WARN ] o.o.selenium.devtools.CdpVersionFinder   : Unable to find CDP implementation matching 148
+2026-05-25 15:58:36.646 [WARN ] o.o.selenium.chromium.ChromiumDriver     : Unable to find version of CDP to use for 148.0.7778.179. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.18.1` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+2026-05-25 15:58:36.804 [INFO ] com.autotest.driver.DriverManager        : WebDriver ready.
+2026-05-25 15:59:07.042 [INFO ] c.a.reporting.service.ScreenshotService  : Screenshot saved → C:\01.PROJECT\01.AUTO-TEST\auto-test-dsl\reports\screenshots\LOGIN_001_step_1_20260525_155906_957.png
+2026-05-25 15:59:07.050 [ERROR] c.a.reporting.listener.LoggingListener   :     ✘ FAIL (114462 ms) — timeout: Timed out receiving message from renderer: 27.373
+  (Session info: chrome=148.0.7778.179)
+Build info: version: '4.18.1', revision: 'b1d3319b48'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.18'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [2e4998f4caccbeff82cb6d21f82ca688, get {url=https://opensource-demo.orangehrmlive.com/web/index.php/auth/login}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 148.0.7778.179, chrome: {chromedriverVersion: 148.0.7778.178 (d096af1c9e9..., userDataDir: C:\Users\taipt\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:63609}, goog:processID: 11972, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:63609/devtoo..., se:cdpVersion: 148.0.7778.179, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 2e4998f4caccbeff82cb6d21f82ca688
+2026-05-25 15:59:07.050 [INFO ] c.a.reporting.listener.LoggingListener   :       screenshot → C:\01.PROJECT\01.AUTO-TEST\auto-test-dsl\reports\screenshots\LOGIN_001_step_1_20260525_155906_957.png
+2026-05-25 15:59:07.059 [WARN ] c.a.reporting.listener.LoggingListener   :     ⊘ SKIP  — step 2 [INPUT]
+2026-05-25 15:59:07.059 [WARN ] c.a.reporting.listener.LoggingListener   :     ⊘ SKIP  — step 3 [INPUT]
+2026-05-25 15:59:07.059 [WARN ] c.a.reporting.listener.LoggingListener   :     ⊘ SKIP  — step 4 [CLICK]
+2026-05-25 15:59:07.059 [WARN ] c.a.reporting.listener.LoggingListener   :     ⊘ SKIP  — step 5 [SCREENSHOT]
+2026-05-25 15:59:07.059 [WARN ] c.a.reporting.listener.LoggingListener   :     ⊘ SKIP  — step 6 [VERIFY_URL]
+2026-05-25 15:59:07.059 [WARN ] c.a.reporting.listener.LoggingListener   :     ⊘ SKIP  — step 7 [VERIFY_TEXT]
+2026-05-25 15:59:07.059 [WARN ] c.a.reporting.listener.LoggingListener   :     ⊘ SKIP  — step 8 [SCREENSHOT]
+2026-05-25 15:59:07.059 [INFO ] c.a.reporting.listener.LoggingListener   : ╠══════════════════════════════════════════════════════════════╣
+2026-05-25 15:59:07.075 [INFO ] c.a.reporting.listener.LoggingListener   : ║  TC FINISH : [Login] LOGIN_001
+2026-05-25 15:59:07.075 [INFO ] c.a.reporting.listener.LoggingListener   : ║  Status    : ✘ FAILED
+2026-05-25 15:59:07.075 [INFO ] c.a.reporting.listener.LoggingListener   : ║  Steps     : 0 pass / 1 fail / 7 skip / 8 total
+2026-05-25 15:59:07.075 [INFO ] c.a.reporting.listener.LoggingListener   : ║  Pass Rate : 0.0%   Duration: 114481 ms
+2026-05-25 15:59:07.075 [INFO ] c.a.reporting.listener.LoggingListener   : ╚══════════════════════════════════════════════════════════════╝
+2026-05-25 15:59:07.079 [INFO ] c.a.reporting.listener.LoggingListener   : 
+2026-05-25 15:59:07.807 [INFO ] c.a.reporting.listener.LoggingListener   : ╔══════════════════════════════════════════════════════════════╗
+2026-05-25 15:59:07.807 [INFO ] c.a.reporting.listener.LoggingListener   : ║  TC START  : [Login] LOGIN_002
+2026-05-25 15:59:07.807 [INFO ] c.a.reporting.listener.LoggingListener   : ║  Steps     : 4
+2026-05-25 15:59:07.822 [INFO ] c.a.reporting.listener.LoggingListener   : ╠══════════════════════════════════════════════════════════════╣
+2026-05-25 15:59:07.822 [INFO ] c.a.reporting.listener.LoggingListener   :   ► Step {:>2} | {:12s} | target=[1] input=[CLICK] expected=[userMenu] assertion=[]  
+2026-05-25 15:59:28.521 [INFO ] c.a.reporting.service.ScreenshotService  : Screenshot saved → C:\01.PROJECT\01.AUTO-TEST\auto-test-dsl\reports\screenshots\LOGIN_002_step_1_20260525_155928_424.png
+2026-05-25 15:59:28.521 [ERROR] c.a.reporting.listener.LoggingListener   :     ✘ FAIL (20699 ms) — Expected condition failed: waiting for element to be clickable: By.cssSelector: .oxd-userdropdown-tab (tried for 15 second(s) with 500 milliseconds interval)
+Build info: version: '4.18.1', revision: 'b1d3319b48'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.18'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 148.0.7778.179, chrome: {chromedriverVersion: 148.0.7778.178 (d096af1c9e9..., userDataDir: C:\Users\taipt\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:63609}, goog:processID: 11972, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:63609/devtoo..., se:cdpVersion: 148.0.7778.179, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 2e4998f4caccbeff82cb6d21f82ca688
+2026-05-25 15:59:28.521 [INFO ] c.a.reporting.listener.LoggingListener   :       screenshot → C:\01.PROJECT\01.AUTO-TEST\auto-test-dsl\reports\screenshots\LOGIN_002_step_1_20260525_155928_424.png
+2026-05-25 15:59:28.521 [WARN ] c.a.reporting.listener.LoggingListener   :     ⊘ SKIP  — step 2 [CLICK]
+2026-05-25 15:59:28.521 [WARN ] c.a.reporting.listener.LoggingListener   :     ⊘ SKIP  — step 3 [VERIFY_URL]
+2026-05-25 15:59:28.521 [WARN ] c.a.reporting.listener.LoggingListener   :     ⊘ SKIP  — step 4 [VERIFY_TITLE]
+2026-05-25 15:59:28.526 [INFO ] c.a.reporting.listener.LoggingListener   : ╠══════════════════════════════════════════════════════════════╣
+2026-05-25 15:59:28.527 [INFO ] c.a.reporting.listener.LoggingListener   : ║  TC FINISH : [Login] LOGIN_002
+2026-05-25 15:59:28.527 [INFO ] c.a.reporting.listener.LoggingListener   : ║  Status    : ✘ FAILED
+2026-05-25 15:59:28.527 [INFO ] c.a.reporting.listener.LoggingListener   : ║  Steps     : 0 pass / 1 fail / 3 skip / 4 total
+2026-05-25 15:59:28.527 [INFO ] c.a.reporting.listener.LoggingListener   : ║  Pass Rate : 0.0%   Duration: 20719 ms
+2026-05-25 15:59:28.527 [INFO ] c.a.reporting.listener.LoggingListener   : ╚══════════════════════════════════════════════════════════════╝
+2026-05-25 15:59:28.527 [INFO ] c.a.reporting.listener.LoggingListener   : 
+2026-05-25 15:59:28.575 [INFO ] c.a.reporting.listener.LoggingListener   : └─ MODULE FINISH ── Login ─── 0/2 TC passed
+2026-05-25 15:59:28.575 [INFO ] c.a.reporting.listener.LoggingListener   : 
+2026-05-25 15:59:28.763 [INFO ] com.autotest.driver.DriverManager        : WebDriver quit successfully.
+2026-05-25 15:59:28.765 [INFO ] c.a.reporting.listener.LoggingListener   : 
+2026-05-25 15:59:28.765 [INFO ] c.a.reporting.listener.LoggingListener   : ╔══════════════════════════════════════════════════════════════╗
+2026-05-25 15:59:28.765 [INFO ] c.a.reporting.listener.LoggingListener   : ║              EXECUTION COMPLETE — SUMMARY                    ║
+2026-05-25 15:59:28.765 [INFO ] c.a.reporting.listener.LoggingListener   : ╠══════════════════════════════════════════════════════════════╣
+2026-05-25 15:59:28.765 [INFO ] c.a.reporting.listener.LoggingListener   : ║  Modules     : 1
+2026-05-25 15:59:28.765 [INFO ] c.a.reporting.listener.LoggingListener   : ║  Test Cases  : 2 total / 0 passed / 2 failed
+2026-05-25 15:59:28.766 [INFO ] c.a.reporting.listener.LoggingListener   : ║  Steps       : 12 total / 0 passed / 2 failed / 10 skipped
+2026-05-25 15:59:28.766 [INFO ] c.a.reporting.listener.LoggingListener   : ║  TC Pass Rate: 0.0%
+2026-05-25 15:59:28.766 [INFO ] c.a.reporting.listener.LoggingListener   : ║  Duration    : 136193 ms
+2026-05-25 15:59:28.766 [INFO ] c.a.reporting.listener.LoggingListener   : ╚══════════════════════════════════════════════════════════════╝
+2026-05-25 15:59:28.766 [INFO ] c.a.reporting.listener.LoggingListener   : 
+2026-05-25 15:59:28.778 [INFO ] c.a.r.listener.ExtentReportListener      : HTML Report → file:///C:/01.PROJECT/01.AUTO-TEST/auto-test-dsl/reports/report.html
+2026-05-25 15:59:28.778 [ERROR] com.autotest.runner.TestSuiteRunner      : Execution FAILED — 0/2 test cases passed.
+2026-05-25 16:05:54.702 [INFO ] com.autotest.AutoTestApplication         : Starting AutoTestApplication using Java 17.0.18 with PID 5316 (C:\01.PROJECT\01.AUTO-TEST\auto-test-dsl\target\classes started by taipt in C:\01.PROJECT\01.AUTO-TEST\auto-test-dsl)
+2026-05-25 16:05:54.705 [INFO ] com.autotest.AutoTestApplication         : No active profile set, falling back to 1 default profile: "default"
+2026-05-25 16:05:55.361 [INFO ] c.a.locator.LocatorRepositoryImpl        : LocatorRepository loaded 9 locators from locators.yaml
+2026-05-25 16:05:55.591 [INFO ] c.a.r.listener.ExtentReportListener      : ExtentReportListener initialised → C:\01.PROJECT\01.AUTO-TEST\auto-test-dsl\reports\report.html
+2026-05-25 16:05:55.595 [INFO ] com.autotest.executor.GenericExecutor    : GenericExecutor ready — 9 actions: [VERIFY_VISIBLE, SCREENSHOT, VERIFY_URL, INPUT, VERIFY_TITLE, VERIFY_TEXT, CLICK, WAIT, OPEN_URL], 2 listeners: [LoggingListener, ExtentReportListener]
+2026-05-25 16:05:55.738 [INFO ] com.autotest.AutoTestApplication         : Started AutoTestApplication in 1.985 seconds (process running for 2.591)
+2026-05-25 16:05:55.742 [INFO ] com.autotest.runner.TestSuiteRunner      : ═══════════════════════════════════════════════════════════════
+2026-05-25 16:05:55.742 [INFO ] com.autotest.runner.TestSuiteRunner      :   Enterprise Automation Framework — Starting
+2026-05-25 16:05:55.742 [INFO ] com.autotest.runner.TestSuiteRunner      :   Workbook : C:\01.PROJECT\01.AUTO-TEST\auto-test-dsl\src\main\resources\testdata\automation-testcase.xlsx
+2026-05-25 16:05:55.742 [INFO ] com.autotest.runner.TestSuiteRunner      : ═══════════════════════════════════════════════════════════════
+2026-05-25 16:05:56.477 [INFO ] com.autotest.parser.ExcelParserImpl      : TestData: 3 entries
+2026-05-25 16:05:56.478 [INFO ] com.autotest.parser.ExcelParserImpl      : Config:   3 entries
+2026-05-25 16:05:56.478 [INFO ] com.autotest.parser.ExcelParserImpl      : Parsing workbook: src/main/resources/testdata/automation-testcase.xlsx
+2026-05-25 16:05:56.513 [INFO ] com.autotest.parser.ExcelParserImpl      : Module [Login] → 2 test case(s)
+2026-05-25 16:05:56.514 [INFO ] com.autotest.parser.ExcelParserImpl      : Loaded 1 module(s) from workbook
+2026-05-25 16:05:56.514 [INFO ] com.autotest.runner.TestSuiteRunner      : Loaded 1 module(s), 2 test case(s) total.
+2026-05-25 16:05:56.515 [INFO ] com.autotest.driver.DriverManager        : DriverManager configured: browser=CHROME, headless=false
+2026-05-25 16:05:56.515 [INFO ] com.autotest.executor.GenericExecutor    : Driver config from Excel — browser=chrome, headless=false
+2026-05-25 16:05:56.515 [INFO ] c.a.reporting.listener.LoggingListener   : 
+2026-05-25 16:05:56.515 [INFO ] c.a.reporting.listener.LoggingListener   : ┌─ MODULE START ─────────────────────────────────────────────────
+2026-05-25 16:05:56.515 [INFO ] c.a.reporting.listener.LoggingListener   : │  Module : Login
+2026-05-25 16:05:56.515 [INFO ] c.a.reporting.listener.LoggingListener   : └────────────────────────────────────────────────────────────────
+2026-05-25 16:05:56.520 [INFO ] c.a.reporting.listener.LoggingListener   : ╔══════════════════════════════════════════════════════════════╗
+2026-05-25 16:05:56.520 [INFO ] c.a.reporting.listener.LoggingListener   : ║  TC START  : [Login] LOGIN_001
+2026-05-25 16:05:56.520 [INFO ] c.a.reporting.listener.LoggingListener   : ║  Steps     : 8
+2026-05-25 16:05:56.520 [INFO ] c.a.reporting.listener.LoggingListener   : ╠══════════════════════════════════════════════════════════════╣
+2026-05-25 16:05:56.521 [INFO ] c.a.reporting.listener.LoggingListener   :   ► Step {:>2} | {:12s} | target=[1] input=[OPEN_URL] expected=[] assertion=[https://opensource-demo.orangehrmlive.com/web/index.php/auth/login]  
+2026-05-25 16:05:56.524 [INFO ] com.autotest.driver.DriverManager        : Initialising WebDriver: browser=CHROME, headless=false
+2026-05-25 16:05:58.346 [WARN ] o.o.selenium.devtools.CdpVersionFinder   : Unable to find CDP implementation matching 148
+2026-05-25 16:05:58.348 [WARN ] o.o.selenium.chromium.ChromiumDriver     : Unable to find version of CDP to use for 148.0.7778.179. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.18.1` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+2026-05-25 16:05:58.406 [INFO ] com.autotest.driver.DriverManager        : WebDriver ready.
+2026-05-25 16:06:28.584 [INFO ] c.a.reporting.service.ScreenshotService  : Screenshot saved → C:\01.PROJECT\01.AUTO-TEST\auto-test-dsl\reports\screenshots\LOGIN_001_step_1_20260525_160628_490.png
+2026-05-25 16:06:28.584 [ERROR] c.a.reporting.listener.LoggingListener   :     ✘ FAIL (32064 ms) — timeout: Timed out receiving message from renderer: -0.005
+  (Session info: chrome=148.0.7778.179)
+Build info: version: '4.18.1', revision: 'b1d3319b48'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.18'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [c57cb1b1fc3ccc7e50ee2d494af38147, get {url=https://opensource-demo.orangehrmlive.com/web/index.php/auth/login}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 148.0.7778.179, chrome: {chromedriverVersion: 148.0.7778.178 (d096af1c9e9..., userDataDir: C:\Users\taipt\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:53849}, goog:processID: 5488, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:53849/devtoo..., se:cdpVersion: 148.0.7778.179, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: c57cb1b1fc3ccc7e50ee2d494af38147
+2026-05-25 16:06:28.584 [INFO ] c.a.reporting.listener.LoggingListener   :       screenshot → C:\01.PROJECT\01.AUTO-TEST\auto-test-dsl\reports\screenshots\LOGIN_001_step_1_20260525_160628_490.png
+2026-05-25 16:06:28.593 [WARN ] c.a.reporting.listener.LoggingListener   :     ⊘ SKIP  — step 2 [INPUT]
+2026-05-25 16:06:28.593 [WARN ] c.a.reporting.listener.LoggingListener   :     ⊘ SKIP  — step 3 [INPUT]
+2026-05-25 16:06:28.593 [WARN ] c.a.reporting.listener.LoggingListener   :     ⊘ SKIP  — step 4 [CLICK]
+2026-05-25 16:06:28.593 [WARN ] c.a.reporting.listener.LoggingListener   :     ⊘ SKIP  — step 5 [SCREENSHOT]
+2026-05-25 16:06:28.593 [WARN ] c.a.reporting.listener.LoggingListener   :     ⊘ SKIP  — step 6 [VERIFY_URL]
+2026-05-25 16:06:28.593 [WARN ] c.a.reporting.listener.LoggingListener   :     ⊘ SKIP  — step 7 [VERIFY_TEXT]
+2026-05-25 16:06:28.602 [WARN ] c.a.reporting.listener.LoggingListener   :     ⊘ SKIP  — step 8 [SCREENSHOT]
+2026-05-25 16:06:28.603 [INFO ] c.a.reporting.listener.LoggingListener   : ╠══════════════════════════════════════════════════════════════╣
+2026-05-25 16:06:28.603 [INFO ] c.a.reporting.listener.LoggingListener   : ║  TC FINISH : [Login] LOGIN_001
+2026-05-25 16:06:28.603 [INFO ] c.a.reporting.listener.LoggingListener   : ║  Status    : ✘ FAILED
+2026-05-25 16:06:28.603 [INFO ] c.a.reporting.listener.LoggingListener   : ║  Steps     : 0 pass / 1 fail / 7 skip / 8 total
+2026-05-25 16:06:28.603 [INFO ] c.a.reporting.listener.LoggingListener   : ║  Pass Rate : 0.0%   Duration: 32084 ms
+2026-05-25 16:06:28.603 [INFO ] c.a.reporting.listener.LoggingListener   : ╚══════════════════════════════════════════════════════════════╝
+2026-05-25 16:06:28.603 [INFO ] c.a.reporting.listener.LoggingListener   : 
+2026-05-25 16:06:29.187 [INFO ] c.a.reporting.listener.LoggingListener   : ╔══════════════════════════════════════════════════════════════╗
+2026-05-25 16:06:29.187 [INFO ] c.a.reporting.listener.LoggingListener   : ║  TC START  : [Login] LOGIN_002
+2026-05-25 16:06:29.187 [INFO ] c.a.reporting.listener.LoggingListener   : ║  Steps     : 4
+2026-05-25 16:06:29.187 [INFO ] c.a.reporting.listener.LoggingListener   : ╠══════════════════════════════════════════════════════════════╣
+2026-05-25 16:06:29.187 [INFO ] c.a.reporting.listener.LoggingListener   :   ► Step {:>2} | {:12s} | target=[1] input=[CLICK] expected=[userMenu] assertion=[]  
+2026-05-25 16:06:49.897 [INFO ] c.a.reporting.service.ScreenshotService  : Screenshot saved → C:\01.PROJECT\01.AUTO-TEST\auto-test-dsl\reports\screenshots\LOGIN_002_step_1_20260525_160649_789.png
+2026-05-25 16:06:49.897 [ERROR] c.a.reporting.listener.LoggingListener   :     ✘ FAIL (20710 ms) — Expected condition failed: waiting for element to be clickable: By.cssSelector: .oxd-userdropdown-tab (tried for 15 second(s) with 500 milliseconds interval)
+Build info: version: '4.18.1', revision: 'b1d3319b48'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.18'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 148.0.7778.179, chrome: {chromedriverVersion: 148.0.7778.178 (d096af1c9e9..., userDataDir: C:\Users\taipt\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:53849}, goog:processID: 5488, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:53849/devtoo..., se:cdpVersion: 148.0.7778.179, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: c57cb1b1fc3ccc7e50ee2d494af38147
+2026-05-25 16:06:49.897 [INFO ] c.a.reporting.listener.LoggingListener   :       screenshot → C:\01.PROJECT\01.AUTO-TEST\auto-test-dsl\reports\screenshots\LOGIN_002_step_1_20260525_160649_789.png
+2026-05-25 16:06:49.897 [WARN ] c.a.reporting.listener.LoggingListener   :     ⊘ SKIP  — step 2 [CLICK]
+2026-05-25 16:06:49.897 [WARN ] c.a.reporting.listener.LoggingListener   :     ⊘ SKIP  — step 3 [VERIFY_URL]
+2026-05-25 16:06:49.897 [WARN ] c.a.reporting.listener.LoggingListener   :     ⊘ SKIP  — step 4 [VERIFY_TITLE]
+2026-05-25 16:06:49.897 [INFO ] c.a.reporting.listener.LoggingListener   : ╠══════════════════════════════════════════════════════════════╣
+2026-05-25 16:06:49.897 [INFO ] c.a.reporting.listener.LoggingListener   : ║  TC FINISH : [Login] LOGIN_002
+2026-05-25 16:06:49.897 [INFO ] c.a.reporting.listener.LoggingListener   : ║  Status    : ✘ FAILED
+2026-05-25 16:06:49.897 [INFO ] c.a.reporting.listener.LoggingListener   : ║  Steps     : 0 pass / 1 fail / 3 skip / 4 total
+2026-05-25 16:06:49.897 [INFO ] c.a.reporting.listener.LoggingListener   : ║  Pass Rate : 0.0%   Duration: 20710 ms
+2026-05-25 16:06:49.897 [INFO ] c.a.reporting.listener.LoggingListener   : ╚══════════════════════════════════════════════════════════════╝
+2026-05-25 16:06:49.897 [INFO ] c.a.reporting.listener.LoggingListener   : 
+2026-05-25 16:06:49.938 [INFO ] c.a.reporting.listener.LoggingListener   : └─ MODULE FINISH ── Login ─── 0/2 TC passed
+2026-05-25 16:06:49.938 [INFO ] c.a.reporting.listener.LoggingListener   : 
+2026-05-25 16:06:50.235 [INFO ] com.autotest.driver.DriverManager        : WebDriver quit successfully.
+2026-05-25 16:06:50.237 [INFO ] c.a.reporting.listener.LoggingListener   : 
+2026-05-25 16:06:50.237 [INFO ] c.a.reporting.listener.LoggingListener   : ╔══════════════════════════════════════════════════════════════╗
+2026-05-25 16:06:50.237 [INFO ] c.a.reporting.listener.LoggingListener   : ║              EXECUTION COMPLETE — SUMMARY                    ║
+2026-05-25 16:06:50.237 [INFO ] c.a.reporting.listener.LoggingListener   : ╠══════════════════════════════════════════════════════════════╣
+2026-05-25 16:06:50.237 [INFO ] c.a.reporting.listener.LoggingListener   : ║  Modules     : 1
+2026-05-25 16:06:50.237 [INFO ] c.a.reporting.listener.LoggingListener   : ║  Test Cases  : 2 total / 0 passed / 2 failed
+2026-05-25 16:06:50.237 [INFO ] c.a.reporting.listener.LoggingListener   : ║  Steps       : 12 total / 0 passed / 2 failed / 10 skipped
+2026-05-25 16:06:50.237 [INFO ] c.a.reporting.listener.LoggingListener   : ║  TC Pass Rate: 0.0%
+2026-05-25 16:06:50.237 [INFO ] c.a.reporting.listener.LoggingListener   : ║  Duration    : 53720 ms
+2026-05-25 16:06:50.237 [INFO ] c.a.reporting.listener.LoggingListener   : ╚══════════════════════════════════════════════════════════════╝
+2026-05-25 16:06:50.237 [INFO ] c.a.reporting.listener.LoggingListener   : 
+2026-05-25 16:06:50.248 [INFO ] c.a.r.listener.ExtentReportListener      : HTML Report → file:///C:/01.PROJECT/01.AUTO-TEST/auto-test-dsl/reports/report.html
+2026-05-25 16:06:50.248 [ERROR] com.autotest.runner.TestSuiteRunner      : Execution FAILED — 0/2 test cases passed.
+2026-05-25 16:11:05.357 [INFO ] com.autotest.AutoTestApplication         : Starting AutoTestApplication using Java 17.0.18 with PID 7064 (C:\01.PROJECT\01.AUTO-TEST\auto-test-dsl\target\classes started by taipt in C:\01.PROJECT\01.AUTO-TEST\auto-test-dsl)
+2026-05-25 16:11:05.361 [INFO ] com.autotest.AutoTestApplication         : No active profile set, falling back to 1 default profile: "default"
+2026-05-25 16:11:06.119 [INFO ] c.a.locator.LocatorRepositoryImpl        : LocatorRepository loaded 9 locators from locators.yaml
+2026-05-25 16:11:06.331 [INFO ] c.a.r.listener.ExtentReportListener      : ExtentReportListener initialised → C:\01.PROJECT\01.AUTO-TEST\auto-test-dsl\reports\report.html
+2026-05-25 16:11:06.336 [INFO ] com.autotest.executor.GenericExecutor    : GenericExecutor ready — 9 actions: [VERIFY_VISIBLE, SCREENSHOT, VERIFY_URL, INPUT, VERIFY_TITLE, VERIFY_TEXT, CLICK, WAIT, OPEN_URL], 2 listeners: [LoggingListener, ExtentReportListener]
+2026-05-25 16:11:06.498 [INFO ] com.autotest.AutoTestApplication         : Started AutoTestApplication in 1.97 seconds (process running for 2.53)
+2026-05-25 16:11:06.501 [INFO ] com.autotest.runner.TestSuiteRunner      : ═══════════════════════════════════════════════════════════════
+2026-05-25 16:11:06.501 [INFO ] com.autotest.runner.TestSuiteRunner      :   Enterprise Automation Framework — Starting
+2026-05-25 16:11:06.501 [INFO ] com.autotest.runner.TestSuiteRunner      :   Workbook : C:\01.PROJECT\01.AUTO-TEST\auto-test-dsl\src\main\resources\testdata\automation-testcase.xlsx
+2026-05-25 16:11:06.501 [INFO ] com.autotest.runner.TestSuiteRunner      : ═══════════════════════════════════════════════════════════════
+2026-05-25 16:11:07.418 [INFO ] com.autotest.parser.ExcelParserImpl      : TestData: 3 entries
+2026-05-25 16:11:07.420 [INFO ] com.autotest.parser.ExcelParserImpl      : Config:   3 entries
+2026-05-25 16:11:07.420 [INFO ] com.autotest.parser.ExcelParserImpl      : Parsing workbook: src/main/resources/testdata/automation-testcase.xlsx
+2026-05-25 16:11:07.466 [INFO ] com.autotest.parser.ExcelParserImpl      : Module [Login] → 2 test case(s)
+2026-05-25 16:11:07.466 [INFO ] com.autotest.parser.ExcelParserImpl      : Loaded 1 module(s) from workbook
+2026-05-25 16:11:07.467 [INFO ] com.autotest.runner.TestSuiteRunner      : Loaded 1 module(s), 2 test case(s) total.
+2026-05-25 16:11:07.467 [INFO ] com.autotest.driver.DriverManager        : DriverManager configured: browser=CHROME, headless=false
+2026-05-25 16:11:07.467 [INFO ] com.autotest.executor.GenericExecutor    : Driver config from Excel — browser=chrome, headless=false
+2026-05-25 16:11:07.468 [INFO ] c.a.reporting.listener.LoggingListener   : 
+2026-05-25 16:11:07.468 [INFO ] c.a.reporting.listener.LoggingListener   : ┌─ MODULE START ─────────────────────────────────────────────────
+2026-05-25 16:11:07.468 [INFO ] c.a.reporting.listener.LoggingListener   : │  Module : Login
+2026-05-25 16:11:07.468 [INFO ] c.a.reporting.listener.LoggingListener   : └────────────────────────────────────────────────────────────────
+2026-05-25 16:11:07.473 [INFO ] c.a.reporting.listener.LoggingListener   : ╔══════════════════════════════════════════════════════════════╗
+2026-05-25 16:11:07.473 [INFO ] c.a.reporting.listener.LoggingListener   : ║  TC START  : [Login] LOGIN_001
+2026-05-25 16:11:07.473 [INFO ] c.a.reporting.listener.LoggingListener   : ║  Steps     : 8
+2026-05-25 16:11:07.473 [INFO ] c.a.reporting.listener.LoggingListener   : ╠══════════════════════════════════════════════════════════════╣
+2026-05-25 16:11:07.474 [INFO ] c.a.reporting.listener.LoggingListener   :   ► Step {:>2} | {:12s} | target=[1] input=[OPEN_URL] expected=[] assertion=[https://www.saucedemo.com/]  
+2026-05-25 16:11:07.478 [INFO ] com.autotest.driver.DriverManager        : Initialising WebDriver: browser=CHROME, headless=false
+2026-05-25 16:11:09.223 [WARN ] o.o.selenium.devtools.CdpVersionFinder   : Unable to find CDP implementation matching 148
+2026-05-25 16:11:09.224 [WARN ] o.o.selenium.chromium.ChromiumDriver     : Unable to find version of CDP to use for 148.0.7778.179. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.18.1` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+2026-05-25 16:11:09.299 [INFO ] com.autotest.driver.DriverManager        : WebDriver ready.
+2026-05-25 16:11:16.544 [INFO ] c.a.reporting.listener.LoggingListener   :     ✔ PASS (9067 ms)
+2026-05-25 16:11:16.549 [INFO ] c.a.reporting.listener.LoggingListener   :   ► Step {:>2} | {:12s} | target=[2] input=[INPUT] expected=[username] assertion=[standard_user]  
+2026-05-25 16:11:16.896 [INFO ] c.a.reporting.listener.LoggingListener   :     ✔ PASS (349 ms)
+2026-05-25 16:11:16.897 [INFO ] c.a.reporting.listener.LoggingListener   :   ► Step {:>2} | {:12s} | target=[3] input=[INPUT] expected=[password] assertion=[secret_sauce]  
+2026-05-25 16:11:17.075 [INFO ] c.a.reporting.listener.LoggingListener   :     ✔ PASS (178 ms)
+2026-05-25 16:11:17.075 [INFO ] c.a.reporting.listener.LoggingListener   :   ► Step {:>2} | {:12s} | target=[4] input=[CLICK] expected=[btnLogin] assertion=[]  
+2026-05-25 16:11:17.361 [INFO ] c.a.reporting.listener.LoggingListener   :     ✔ PASS (286 ms)
+2026-05-25 16:11:17.361 [INFO ] c.a.reporting.listener.LoggingListener   :   ► Step {:>2} | {:12s} | target=[5] input=[SCREENSHOT] expected=[] assertion=[after_login_click]  
+2026-05-25 16:11:17.559 [INFO ] com.autotest.utils.ScreenshotUtils       : Screenshot saved: C:\01.PROJECT\01.AUTO-TEST\auto-test-dsl\reports\screenshots\after_login_click_20260525_161117_363.png
+2026-05-25 16:11:17.559 [INFO ] c.a.reporting.listener.LoggingListener   :     ✔ PASS (198 ms)
+2026-05-25 16:11:17.559 [INFO ] c.a.reporting.listener.LoggingListener   :   ► Step {:>2} | {:12s} | target=[6] input=[VERIFY_URL] expected=[] assertion=[]  https://www.saucedemo.com/inventory.html
+2026-05-25 16:11:17.573 [INFO ] c.a.reporting.listener.LoggingListener   :     ✔ PASS (14 ms)  actual=[https://www.saucedemo.com/inventory.html]
+2026-05-25 16:11:17.573 [INFO ] c.a.reporting.listener.LoggingListener   :   ► Step {:>2} | {:12s} | target=[7] input=[VERIFY_TEXT] expected=[dashboardHeader] assertion=[]  Dashboard
+2026-05-25 16:11:38.407 [INFO ] c.a.reporting.service.ScreenshotService  : Screenshot saved → C:\01.PROJECT\01.AUTO-TEST\auto-test-dsl\reports\screenshots\LOGIN_001_step_7_20260525_161138_177.png
+2026-05-25 16:11:38.415 [ERROR] c.a.reporting.listener.LoggingListener   :     ✘ FAIL (20842 ms) — Expected condition failed: waiting for visibility of element located by By.xpath: //h6[contains(@class,'oxd-topbar-header-breadcrumb')] (tried for 15 second(s) with 500 milliseconds interval)
+Build info: version: '4.18.1', revision: 'b1d3319b48'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.18'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 148.0.7778.179, chrome: {chromedriverVersion: 148.0.7778.178 (d096af1c9e9..., userDataDir: C:\Users\taipt\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:60513}, goog:processID: 6812, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:60513/devtoo..., se:cdpVersion: 148.0.7778.179, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 78139518aa37556586aa0d3d8a4c91d4
+2026-05-25 16:11:38.415 [ERROR] c.a.reporting.listener.LoggingListener   :       expected : [Dashboard]
+2026-05-25 16:11:38.415 [INFO ] c.a.reporting.listener.LoggingListener   :       screenshot → C:\01.PROJECT\01.AUTO-TEST\auto-test-dsl\reports\screenshots\LOGIN_001_step_7_20260525_161138_177.png
+2026-05-25 16:11:38.429 [WARN ] c.a.reporting.listener.LoggingListener   :     ⊘ SKIP  — step 8 [SCREENSHOT]
+2026-05-25 16:11:38.429 [INFO ] c.a.reporting.listener.LoggingListener   : ╠══════════════════════════════════════════════════════════════╣
+2026-05-25 16:11:38.429 [INFO ] c.a.reporting.listener.LoggingListener   : ║  TC FINISH : [Login] LOGIN_001
+2026-05-25 16:11:38.429 [INFO ] c.a.reporting.listener.LoggingListener   : ║  Status    : ✘ FAILED
+2026-05-25 16:11:38.429 [INFO ] c.a.reporting.listener.LoggingListener   : ║  Steps     : 6 pass / 1 fail / 1 skip / 8 total
+2026-05-25 16:11:38.441 [INFO ] c.a.reporting.listener.LoggingListener   : ║  Pass Rate : 75.0%   Duration: 30956 ms
+2026-05-25 16:11:38.441 [INFO ] c.a.reporting.listener.LoggingListener   : ╚══════════════════════════════════════════════════════════════╝
+2026-05-25 16:11:38.441 [INFO ] c.a.reporting.listener.LoggingListener   : 
+2026-05-25 16:11:39.052 [INFO ] c.a.reporting.listener.LoggingListener   : ╔══════════════════════════════════════════════════════════════╗
+2026-05-25 16:11:39.052 [INFO ] c.a.reporting.listener.LoggingListener   : ║  TC START  : [Login] LOGIN_002
+2026-05-25 16:11:39.052 [INFO ] c.a.reporting.listener.LoggingListener   : ║  Steps     : 4
+2026-05-25 16:11:39.052 [INFO ] c.a.reporting.listener.LoggingListener   : ╠══════════════════════════════════════════════════════════════╣
+2026-05-25 16:11:39.052 [INFO ] c.a.reporting.listener.LoggingListener   :   ► Step {:>2} | {:12s} | target=[1] input=[CLICK] expected=[userMenu] assertion=[]  
+2026-05-25 16:11:59.987 [INFO ] c.a.reporting.service.ScreenshotService  : Screenshot saved → C:\01.PROJECT\01.AUTO-TEST\auto-test-dsl\reports\screenshots\LOGIN_002_step_1_20260525_161159_723.png
+2026-05-25 16:11:59.987 [ERROR] c.a.reporting.listener.LoggingListener   :     ✘ FAIL (20935 ms) — Expected condition failed: waiting for element to be clickable: By.cssSelector: .oxd-userdropdown-tab (tried for 15 second(s) with 500 milliseconds interval)
+Build info: version: '4.18.1', revision: 'b1d3319b48'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.18'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 148.0.7778.179, chrome: {chromedriverVersion: 148.0.7778.178 (d096af1c9e9..., userDataDir: C:\Users\taipt\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:60513}, goog:processID: 6812, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:60513/devtoo..., se:cdpVersion: 148.0.7778.179, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 78139518aa37556586aa0d3d8a4c91d4
+2026-05-25 16:11:59.987 [INFO ] c.a.reporting.listener.LoggingListener   :       screenshot → C:\01.PROJECT\01.AUTO-TEST\auto-test-dsl\reports\screenshots\LOGIN_002_step_1_20260525_161159_723.png
+2026-05-25 16:11:59.987 [WARN ] c.a.reporting.listener.LoggingListener   :     ⊘ SKIP  — step 2 [CLICK]
+2026-05-25 16:11:59.988 [WARN ] c.a.reporting.listener.LoggingListener   :     ⊘ SKIP  — step 3 [VERIFY_URL]
+2026-05-25 16:11:59.988 [WARN ] c.a.reporting.listener.LoggingListener   :     ⊘ SKIP  — step 4 [VERIFY_TITLE]
+2026-05-25 16:11:59.988 [INFO ] c.a.reporting.listener.LoggingListener   : ╠══════════════════════════════════════════════════════════════╣
+2026-05-25 16:11:59.988 [INFO ] c.a.reporting.listener.LoggingListener   : ║  TC FINISH : [Login] LOGIN_002
+2026-05-25 16:11:59.988 [INFO ] c.a.reporting.listener.LoggingListener   : ║  Status    : ✘ FAILED
+2026-05-25 16:11:59.988 [INFO ] c.a.reporting.listener.LoggingListener   : ║  Steps     : 0 pass / 1 fail / 3 skip / 4 total
+2026-05-25 16:11:59.988 [INFO ] c.a.reporting.listener.LoggingListener   : ║  Pass Rate : 0.0%   Duration: 20936 ms
+2026-05-25 16:11:59.988 [INFO ] c.a.reporting.listener.LoggingListener   : ╚══════════════════════════════════════════════════════════════╝
+2026-05-25 16:11:59.988 [INFO ] c.a.reporting.listener.LoggingListener   : 
+2026-05-25 16:12:00.016 [INFO ] c.a.reporting.listener.LoggingListener   : └─ MODULE FINISH ── Login ─── 0/2 TC passed
+2026-05-25 16:12:00.016 [INFO ] c.a.reporting.listener.LoggingListener   : 
+2026-05-25 16:12:00.263 [INFO ] com.autotest.driver.DriverManager        : WebDriver quit successfully.
+2026-05-25 16:12:00.265 [INFO ] c.a.reporting.listener.LoggingListener   : 
+2026-05-25 16:12:00.266 [INFO ] c.a.reporting.listener.LoggingListener   : ╔══════════════════════════════════════════════════════════════╗
+2026-05-25 16:12:00.266 [INFO ] c.a.reporting.listener.LoggingListener   : ║              EXECUTION COMPLETE — SUMMARY                    ║
+2026-05-25 16:12:00.266 [INFO ] c.a.reporting.listener.LoggingListener   : ╠══════════════════════════════════════════════════════════════╣
+2026-05-25 16:12:00.266 [INFO ] c.a.reporting.listener.LoggingListener   : ║  Modules     : 1
+2026-05-25 16:12:00.266 [INFO ] c.a.reporting.listener.LoggingListener   : ║  Test Cases  : 2 total / 0 passed / 2 failed
+2026-05-25 16:12:00.266 [INFO ] c.a.reporting.listener.LoggingListener   : ║  Steps       : 12 total / 6 passed / 2 failed / 4 skipped
+2026-05-25 16:12:00.266 [INFO ] c.a.reporting.listener.LoggingListener   : ║  TC Pass Rate: 0.0%
+2026-05-25 16:12:00.266 [INFO ] c.a.reporting.listener.LoggingListener   : ║  Duration    : 52798 ms
+2026-05-25 16:12:00.266 [INFO ] c.a.reporting.listener.LoggingListener   : ╚══════════════════════════════════════════════════════════════╝
+2026-05-25 16:12:00.267 [INFO ] c.a.reporting.listener.LoggingListener   : 
+2026-05-25 16:12:00.284 [INFO ] c.a.r.listener.ExtentReportListener      : HTML Report → file:///C:/01.PROJECT/01.AUTO-TEST/auto-test-dsl/reports/report.html
+2026-05-25 16:12:00.284 [ERROR] com.autotest.runner.TestSuiteRunner      : Execution FAILED — 0/2 test cases passed.
+2026-05-25 16:38:22.709 [INFO ] com.autotest.AutoTestApplication         : Starting AutoTestApplication using Java 17.0.18 with PID 7076 (C:\01.PROJECT\01.AUTO-TEST\auto-test-dsl\target\classes started by taipt in C:\01.PROJECT\01.AUTO-TEST\auto-test-dsl)
+2026-05-25 16:38:22.711 [INFO ] com.autotest.AutoTestApplication         : No active profile set, falling back to 1 default profile: "default"
+2026-05-25 16:38:23.457 [INFO ] c.a.locator.LocatorRepositoryImpl        : LocatorRepository loaded 10 locators from locators.yaml
+2026-05-25 16:38:23.725 [INFO ] c.a.r.listener.ExtentReportListener      : ExtentReportListener initialised → C:\01.PROJECT\01.AUTO-TEST\auto-test-dsl\reports\report.html
+2026-05-25 16:38:23.729 [INFO ] com.autotest.executor.GenericExecutor    : GenericExecutor ready — 9 actions: [VERIFY_VISIBLE, SCREENSHOT, VERIFY_URL, INPUT, VERIFY_TITLE, VERIFY_TEXT, CLICK, WAIT, OPEN_URL], 2 listeners: [LoggingListener, ExtentReportListener]
+2026-05-25 16:38:23.877 [INFO ] com.autotest.AutoTestApplication         : Started AutoTestApplication in 1.94 seconds (process running for 2.588)
+2026-05-25 16:38:23.880 [INFO ] com.autotest.runner.TestSuiteRunner      : ═══════════════════════════════════════════════════════════════
+2026-05-25 16:38:23.881 [INFO ] com.autotest.runner.TestSuiteRunner      :   Enterprise Automation Framework — Starting
+2026-05-25 16:38:23.881 [INFO ] com.autotest.runner.TestSuiteRunner      :   Workbook : C:\01.PROJECT\01.AUTO-TEST\auto-test-dsl\src\main\resources\testdata\automation-testcase.xlsx
+2026-05-25 16:38:23.881 [INFO ] com.autotest.runner.TestSuiteRunner      : ═══════════════════════════════════════════════════════════════
+2026-05-25 16:38:24.716 [INFO ] com.autotest.parser.ExcelParserImpl      : TestData: 3 entries
+2026-05-25 16:38:24.717 [INFO ] com.autotest.parser.ExcelParserImpl      : Config:   3 entries
+2026-05-25 16:38:24.717 [INFO ] com.autotest.parser.ExcelParserImpl      : Parsing workbook: src/main/resources/testdata/automation-testcase.xlsx
+2026-05-25 16:38:24.751 [INFO ] com.autotest.parser.ExcelParserImpl      : Module [Login] → 2 test case(s)
+2026-05-25 16:38:24.751 [INFO ] com.autotest.parser.ExcelParserImpl      : Loaded 1 module(s) from workbook
+2026-05-25 16:38:24.753 [INFO ] com.autotest.runner.TestSuiteRunner      : Loaded 1 module(s), 2 test case(s) total.
+2026-05-25 16:38:24.753 [INFO ] com.autotest.driver.DriverManager        : DriverManager configured: browser=CHROME, headless=false
+2026-05-25 16:38:24.754 [INFO ] com.autotest.executor.GenericExecutor    : Driver config from Excel — browser=chrome, headless=false
+2026-05-25 16:38:24.754 [INFO ] c.a.reporting.listener.LoggingListener   : 
+2026-05-25 16:38:24.754 [INFO ] c.a.reporting.listener.LoggingListener   : ┌─ MODULE START ─────────────────────────────────────────────────
+2026-05-25 16:38:24.754 [INFO ] c.a.reporting.listener.LoggingListener   : │  Module : Login
+2026-05-25 16:38:24.754 [INFO ] c.a.reporting.listener.LoggingListener   : └────────────────────────────────────────────────────────────────
+2026-05-25 16:38:24.759 [INFO ] c.a.reporting.listener.LoggingListener   : ╔══════════════════════════════════════════════════════════════╗
+2026-05-25 16:38:24.759 [INFO ] c.a.reporting.listener.LoggingListener   : ║  TC START  : [Login] LOGIN_001
+2026-05-25 16:38:24.759 [INFO ] c.a.reporting.listener.LoggingListener   : ║  Steps     : 8
+2026-05-25 16:38:24.759 [INFO ] c.a.reporting.listener.LoggingListener   : ╠══════════════════════════════════════════════════════════════╣
+2026-05-25 16:38:24.760 [INFO ] c.a.reporting.listener.LoggingListener   :   ► Step {:>2} | {:12s} | target=[1] input=[OPEN_URL] expected=[] assertion=[https://www.saucedemo.com/]  
+2026-05-25 16:38:24.763 [INFO ] com.autotest.driver.DriverManager        : Initialising WebDriver: browser=CHROME, headless=false
+2026-05-25 16:38:26.628 [WARN ] o.o.selenium.devtools.CdpVersionFinder   : Unable to find CDP implementation matching 148
+2026-05-25 16:38:26.628 [WARN ] o.o.selenium.chromium.ChromiumDriver     : Unable to find version of CDP to use for 148.0.7778.179. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.18.1` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+2026-05-25 16:38:26.693 [INFO ] com.autotest.driver.DriverManager        : WebDriver ready.
+2026-05-25 16:38:28.755 [INFO ] c.a.reporting.listener.LoggingListener   :     ✔ PASS (3994 ms)
+2026-05-25 16:38:28.760 [INFO ] c.a.reporting.listener.LoggingListener   :   ► Step {:>2} | {:12s} | target=[2] input=[INPUT] expected=[username] assertion=[standard_user]  
+2026-05-25 16:38:29.017 [INFO ] c.a.reporting.listener.LoggingListener   :     ✔ PASS (257 ms)
+2026-05-25 16:38:29.019 [INFO ] c.a.reporting.listener.LoggingListener   :   ► Step {:>2} | {:12s} | target=[3] input=[INPUT] expected=[password] assertion=[secret_sauce]  
+2026-05-25 16:38:29.148 [INFO ] c.a.reporting.listener.LoggingListener   :     ✔ PASS (129 ms)
+2026-05-25 16:38:29.148 [INFO ] c.a.reporting.listener.LoggingListener   :   ► Step {:>2} | {:12s} | target=[4] input=[CLICK] expected=[btnLogin] assertion=[]  
+2026-05-25 16:38:29.316 [INFO ] c.a.reporting.listener.LoggingListener   :     ✔ PASS (168 ms)
+2026-05-25 16:38:29.316 [INFO ] c.a.reporting.listener.LoggingListener   :   ► Step {:>2} | {:12s} | target=[5] input=[SCREENSHOT] expected=[] assertion=[after_login_click]  
+2026-05-25 16:38:29.516 [INFO ] com.autotest.utils.ScreenshotUtils       : Screenshot saved: C:\01.PROJECT\01.AUTO-TEST\auto-test-dsl\reports\screenshots\after_login_click_20260525_163829_318.png
+2026-05-25 16:38:29.516 [INFO ] c.a.reporting.listener.LoggingListener   :     ✔ PASS (200 ms)
+2026-05-25 16:38:29.520 [INFO ] c.a.reporting.listener.LoggingListener   :   ► Step {:>2} | {:12s} | target=[6] input=[VERIFY_URL] expected=[] assertion=[]  https://www.saucedemo.com/inventory.html
+2026-05-25 16:38:29.535 [INFO ] c.a.reporting.listener.LoggingListener   :     ✔ PASS (15 ms)  actual=[https://www.saucedemo.com/inventory.html]
+2026-05-25 16:38:29.536 [INFO ] c.a.reporting.listener.LoggingListener   :   ► Step {:>2} | {:12s} | target=[7] input=[VERIFY_TEXT] expected=[dashboardHeader] assertion=[]  Dashboard
+2026-05-25 16:38:50.438 [INFO ] c.a.reporting.service.ScreenshotService  : Screenshot saved → C:\01.PROJECT\01.AUTO-TEST\auto-test-dsl\reports\screenshots\LOGIN_001_step_7_20260525_163850_222.png
+2026-05-25 16:38:50.444 [ERROR] c.a.reporting.listener.LoggingListener   :     ✘ FAIL (20908 ms) — Expected condition failed: waiting for visibility of element located by By.xpath: //h6[contains(@class,'oxd-topbar-header-breadcrumb')] (tried for 15 second(s) with 500 milliseconds interval)
+Build info: version: '4.18.1', revision: 'b1d3319b48'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.18'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 148.0.7778.179, chrome: {chromedriverVersion: 148.0.7778.178 (d096af1c9e9..., userDataDir: C:\Users\taipt\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:51521}, goog:processID: 11384, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:51521/devtoo..., se:cdpVersion: 148.0.7778.179, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: bc1e1f5795179646ddc45250af314394
+2026-05-25 16:38:50.444 [ERROR] c.a.reporting.listener.LoggingListener   :       expected : [Dashboard]
+2026-05-25 16:38:50.444 [INFO ] c.a.reporting.listener.LoggingListener   :       screenshot → C:\01.PROJECT\01.AUTO-TEST\auto-test-dsl\reports\screenshots\LOGIN_001_step_7_20260525_163850_222.png
+2026-05-25 16:38:50.444 [WARN ] c.a.reporting.listener.LoggingListener   :     ⊘ SKIP  — step 8 [SCREENSHOT]
+2026-05-25 16:38:50.460 [INFO ] c.a.reporting.listener.LoggingListener   : ╠══════════════════════════════════════════════════════════════╣
+2026-05-25 16:38:50.460 [INFO ] c.a.reporting.listener.LoggingListener   : ║  TC FINISH : [Login] LOGIN_001
+2026-05-25 16:38:50.460 [INFO ] c.a.reporting.listener.LoggingListener   : ║  Status    : ✘ FAILED
+2026-05-25 16:38:50.460 [INFO ] c.a.reporting.listener.LoggingListener   : ║  Steps     : 6 pass / 1 fail / 1 skip / 8 total
+2026-05-25 16:38:50.460 [INFO ] c.a.reporting.listener.LoggingListener   : ║  Pass Rate : 75.0%   Duration: 25701 ms
+2026-05-25 16:38:50.460 [INFO ] c.a.reporting.listener.LoggingListener   : ╚══════════════════════════════════════════════════════════════╝
+2026-05-25 16:38:50.460 [INFO ] c.a.reporting.listener.LoggingListener   : 
+2026-05-25 16:38:51.065 [INFO ] c.a.reporting.listener.LoggingListener   : ╔══════════════════════════════════════════════════════════════╗
+2026-05-25 16:38:51.065 [INFO ] c.a.reporting.listener.LoggingListener   : ║  TC START  : [Login] LOGIN_002
+2026-05-25 16:38:51.065 [INFO ] c.a.reporting.listener.LoggingListener   : ║  Steps     : 4
+2026-05-25 16:38:51.065 [INFO ] c.a.reporting.listener.LoggingListener   : ╠══════════════════════════════════════════════════════════════╣
+2026-05-25 16:38:51.065 [INFO ] c.a.reporting.listener.LoggingListener   :   ► Step {:>2} | {:12s} | target=[1] input=[CLICK] expected=[openMenu] assertion=[]  
+2026-05-25 16:38:51.252 [INFO ] c.a.reporting.listener.LoggingListener   :     ✔ PASS (187 ms)
+2026-05-25 16:38:51.253 [INFO ] c.a.reporting.listener.LoggingListener   :   ► Step {:>2} | {:12s} | target=[2] input=[CLICK] expected=[logoutLink] assertion=[]  
+2026-05-25 16:38:52.043 [INFO ] c.a.reporting.listener.LoggingListener   :     ✔ PASS (790 ms)
+2026-05-25 16:38:52.043 [INFO ] c.a.reporting.listener.LoggingListener   :   ► Step {:>2} | {:12s} | target=[3] input=[VERIFY_URL] expected=[] assertion=[]  https://www.saucedemo.com/
+2026-05-25 16:38:52.051 [INFO ] c.a.reporting.listener.LoggingListener   :     ✔ PASS (8 ms)  actual=[https://www.saucedemo.com/]
+2026-05-25 16:38:52.051 [INFO ] c.a.reporting.listener.LoggingListener   :   ► Step {:>2} | {:12s} | target=[4] input=[VERIFY_TITLE] expected=[] assertion=[]  OrangeHRM
+2026-05-25 16:38:52.175 [INFO ] c.a.reporting.service.ScreenshotService  : Screenshot saved → C:\01.PROJECT\01.AUTO-TEST\auto-test-dsl\reports\screenshots\LOGIN_002_step_4_20260525_163852_063.png
+2026-05-25 16:38:52.175 [ERROR] c.a.reporting.listener.LoggingListener   :     ✘ FAIL (124 ms) — Expected [Swag Labs] to CONTAIN [OrangeHRM]
+2026-05-25 16:38:52.177 [ERROR] c.a.reporting.listener.LoggingListener   :       actual   : [Swag Labs]
+2026-05-25 16:38:52.177 [ERROR] c.a.reporting.listener.LoggingListener   :       expected : [OrangeHRM]
+2026-05-25 16:38:52.177 [INFO ] c.a.reporting.listener.LoggingListener   :       screenshot → C:\01.PROJECT\01.AUTO-TEST\auto-test-dsl\reports\screenshots\LOGIN_002_step_4_20260525_163852_063.png
+2026-05-25 16:38:52.177 [INFO ] c.a.reporting.listener.LoggingListener   : ╠══════════════════════════════════════════════════════════════╣
+2026-05-25 16:38:52.177 [INFO ] c.a.reporting.listener.LoggingListener   : ║  TC FINISH : [Login] LOGIN_002
+2026-05-25 16:38:52.177 [INFO ] c.a.reporting.listener.LoggingListener   : ║  Status    : ✘ FAILED
+2026-05-25 16:38:52.177 [INFO ] c.a.reporting.listener.LoggingListener   : ║  Steps     : 3 pass / 1 fail / 0 skip / 4 total
+2026-05-25 16:38:52.177 [INFO ] c.a.reporting.listener.LoggingListener   : ║  Pass Rate : 75.0%   Duration: 1112 ms
+2026-05-25 16:38:52.177 [INFO ] c.a.reporting.listener.LoggingListener   : ╚══════════════════════════════════════════════════════════════╝
+2026-05-25 16:38:52.177 [INFO ] c.a.reporting.listener.LoggingListener   : 
+2026-05-25 16:38:52.202 [INFO ] c.a.reporting.listener.LoggingListener   : └─ MODULE FINISH ── Login ─── 0/2 TC passed
+2026-05-25 16:38:52.202 [INFO ] c.a.reporting.listener.LoggingListener   : 
+2026-05-25 16:38:52.469 [INFO ] com.autotest.driver.DriverManager        : WebDriver quit successfully.
+2026-05-25 16:38:52.470 [INFO ] c.a.reporting.listener.LoggingListener   : 
+2026-05-25 16:38:52.470 [INFO ] c.a.reporting.listener.LoggingListener   : ╔══════════════════════════════════════════════════════════════╗
+2026-05-25 16:38:52.470 [INFO ] c.a.reporting.listener.LoggingListener   : ║              EXECUTION COMPLETE — SUMMARY                    ║
+2026-05-25 16:38:52.470 [INFO ] c.a.reporting.listener.LoggingListener   : ╠══════════════════════════════════════════════════════════════╣
+2026-05-25 16:38:52.470 [INFO ] c.a.reporting.listener.LoggingListener   : ║  Modules     : 1
+2026-05-25 16:38:52.470 [INFO ] c.a.reporting.listener.LoggingListener   : ║  Test Cases  : 2 total / 0 passed / 2 failed
+2026-05-25 16:38:52.470 [INFO ] c.a.reporting.listener.LoggingListener   : ║  Steps       : 12 total / 9 passed / 2 failed / 1 skipped
+2026-05-25 16:38:52.470 [INFO ] c.a.reporting.listener.LoggingListener   : ║  TC Pass Rate: 0.0%
+2026-05-25 16:38:52.470 [INFO ] c.a.reporting.listener.LoggingListener   : ║  Duration    : 27716 ms
+2026-05-25 16:38:52.470 [INFO ] c.a.reporting.listener.LoggingListener   : ╚══════════════════════════════════════════════════════════════╝
+2026-05-25 16:38:52.470 [INFO ] c.a.reporting.listener.LoggingListener   : 
+2026-05-25 16:38:52.480 [INFO ] c.a.r.listener.ExtentReportListener      : HTML Report → file:///C:/01.PROJECT/01.AUTO-TEST/auto-test-dsl/reports/report.html
+2026-05-25 16:38:52.480 [ERROR] com.autotest.runner.TestSuiteRunner      : Execution FAILED — 0/2 test cases passed.
+2026-05-25 16:39:22.015 [INFO ] com.autotest.AutoTestApplication         : Starting AutoTestApplication using Java 17.0.18 with PID 9176 (C:\01.PROJECT\01.AUTO-TEST\auto-test-dsl\target\classes started by taipt in C:\01.PROJECT\01.AUTO-TEST\auto-test-dsl)
+2026-05-25 16:39:22.018 [INFO ] com.autotest.AutoTestApplication         : No active profile set, falling back to 1 default profile: "default"
+2026-05-25 16:39:22.615 [INFO ] c.a.locator.LocatorRepositoryImpl        : LocatorRepository loaded 10 locators from locators.yaml
+2026-05-25 16:39:22.791 [INFO ] c.a.r.listener.ExtentReportListener      : ExtentReportListener initialised → C:\01.PROJECT\01.AUTO-TEST\auto-test-dsl\reports\report.html
+2026-05-25 16:39:22.793 [INFO ] com.autotest.executor.GenericExecutor    : GenericExecutor ready — 9 actions: [VERIFY_VISIBLE, SCREENSHOT, VERIFY_URL, INPUT, VERIFY_TITLE, VERIFY_TEXT, CLICK, WAIT, OPEN_URL], 2 listeners: [LoggingListener, ExtentReportListener]
+2026-05-25 16:39:22.931 [INFO ] com.autotest.AutoTestApplication         : Started AutoTestApplication in 1.597 seconds (process running for 2.087)
+2026-05-25 16:39:22.934 [INFO ] com.autotest.runner.TestSuiteRunner      : ═══════════════════════════════════════════════════════════════
+2026-05-25 16:39:22.934 [INFO ] com.autotest.runner.TestSuiteRunner      :   Enterprise Automation Framework — Starting
+2026-05-25 16:39:22.934 [INFO ] com.autotest.runner.TestSuiteRunner      :   Workbook : C:\01.PROJECT\01.AUTO-TEST\auto-test-dsl\src\main\resources\testdata\automation-testcase.xlsx
+2026-05-25 16:39:22.935 [INFO ] com.autotest.runner.TestSuiteRunner      : ═══════════════════════════════════════════════════════════════
+2026-05-25 16:39:23.540 [INFO ] com.autotest.parser.ExcelParserImpl      : TestData: 3 entries
+2026-05-25 16:39:23.541 [INFO ] com.autotest.parser.ExcelParserImpl      : Config:   3 entries
+2026-05-25 16:39:23.541 [INFO ] com.autotest.parser.ExcelParserImpl      : Parsing workbook: src/main/resources/testdata/automation-testcase.xlsx
+2026-05-25 16:39:23.574 [INFO ] com.autotest.parser.ExcelParserImpl      : Module [Login] → 2 test case(s)
+2026-05-25 16:39:23.574 [INFO ] com.autotest.parser.ExcelParserImpl      : Loaded 1 module(s) from workbook
+2026-05-25 16:39:23.575 [INFO ] com.autotest.runner.TestSuiteRunner      : Loaded 1 module(s), 2 test case(s) total.
+2026-05-25 16:39:23.575 [INFO ] com.autotest.driver.DriverManager        : DriverManager configured: browser=CHROME, headless=false
+2026-05-25 16:39:23.575 [INFO ] com.autotest.executor.GenericExecutor    : Driver config from Excel — browser=chrome, headless=false
+2026-05-25 16:39:23.575 [INFO ] c.a.reporting.listener.LoggingListener   : 
+2026-05-25 16:39:23.575 [INFO ] c.a.reporting.listener.LoggingListener   : ┌─ MODULE START ─────────────────────────────────────────────────
+2026-05-25 16:39:23.575 [INFO ] c.a.reporting.listener.LoggingListener   : │  Module : Login
+2026-05-25 16:39:23.575 [INFO ] c.a.reporting.listener.LoggingListener   : └────────────────────────────────────────────────────────────────
+2026-05-25 16:39:23.580 [INFO ] c.a.reporting.listener.LoggingListener   : ╔══════════════════════════════════════════════════════════════╗
+2026-05-25 16:39:23.580 [INFO ] c.a.reporting.listener.LoggingListener   : ║  TC START  : [Login] LOGIN_001
+2026-05-25 16:39:23.580 [INFO ] c.a.reporting.listener.LoggingListener   : ║  Steps     : 8
+2026-05-25 16:39:23.580 [INFO ] c.a.reporting.listener.LoggingListener   : ╠══════════════════════════════════════════════════════════════╣
+2026-05-25 16:39:23.581 [INFO ] c.a.reporting.listener.LoggingListener   :   ► Step {:>2} | {:12s} | target=[1] input=[OPEN_URL] expected=[] assertion=[https://www.saucedemo.com/]  
+2026-05-25 16:39:23.584 [INFO ] com.autotest.driver.DriverManager        : Initialising WebDriver: browser=CHROME, headless=false
+2026-05-25 16:39:25.434 [WARN ] o.o.selenium.devtools.CdpVersionFinder   : Unable to find CDP implementation matching 148
+2026-05-25 16:39:25.435 [WARN ] o.o.selenium.chromium.ChromiumDriver     : Unable to find version of CDP to use for 148.0.7778.179. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.18.1` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+2026-05-25 16:39:25.497 [INFO ] com.autotest.driver.DriverManager        : WebDriver ready.
+2026-05-25 16:39:35.584 [INFO ] c.a.reporting.listener.LoggingListener   :     ✔ PASS (12001 ms)
+2026-05-25 16:39:35.589 [INFO ] c.a.reporting.listener.LoggingListener   :   ► Step {:>2} | {:12s} | target=[2] input=[INPUT] expected=[username] assertion=[standard_user]  
+2026-05-25 16:39:35.888 [INFO ] c.a.reporting.listener.LoggingListener   :     ✔ PASS (299 ms)
+2026-05-25 16:39:35.889 [INFO ] c.a.reporting.listener.LoggingListener   :   ► Step {:>2} | {:12s} | target=[3] input=[INPUT] expected=[password] assertion=[secret_sauce]  
+2026-05-25 16:39:36.071 [INFO ] c.a.reporting.listener.LoggingListener   :     ✔ PASS (182 ms)
+2026-05-25 16:39:36.072 [INFO ] c.a.reporting.listener.LoggingListener   :   ► Step {:>2} | {:12s} | target=[4] input=[CLICK] expected=[btnLogin] assertion=[]  
+2026-05-25 16:39:36.379 [INFO ] c.a.reporting.listener.LoggingListener   :     ✔ PASS (308 ms)
+2026-05-25 16:39:36.380 [INFO ] c.a.reporting.listener.LoggingListener   :   ► Step {:>2} | {:12s} | target=[5] input=[SCREENSHOT] expected=[] assertion=[after_login_click]  
+2026-05-25 16:39:36.583 [INFO ] com.autotest.utils.ScreenshotUtils       : Screenshot saved: C:\01.PROJECT\01.AUTO-TEST\auto-test-dsl\reports\screenshots\after_login_click_20260525_163936_383.png
+2026-05-25 16:39:36.583 [INFO ] c.a.reporting.listener.LoggingListener   :     ✔ PASS (203 ms)
+2026-05-25 16:39:36.584 [INFO ] c.a.reporting.listener.LoggingListener   :   ► Step {:>2} | {:12s} | target=[6] input=[VERIFY_URL] expected=[] assertion=[]  https://www.saucedemo.com/inventory.html
+2026-05-25 16:39:36.594 [INFO ] c.a.reporting.listener.LoggingListener   :     ✔ PASS (10 ms)  actual=[https://www.saucedemo.com/inventory.html]
+2026-05-25 16:39:36.595 [INFO ] c.a.reporting.listener.LoggingListener   :   ► Step {:>2} | {:12s} | target=[7] input=[VERIFY_TEXT] expected=[dashboardHeader] assertion=[]  Dashboard
+2026-05-25 16:39:57.441 [INFO ] c.a.reporting.service.ScreenshotService  : Screenshot saved → C:\01.PROJECT\01.AUTO-TEST\auto-test-dsl\reports\screenshots\LOGIN_001_step_7_20260525_163957_260.png
+2026-05-25 16:39:57.444 [ERROR] c.a.reporting.listener.LoggingListener   :     ✘ FAIL (20849 ms) — Expected condition failed: waiting for visibility of element located by By.xpath: //h6[contains(@class,'oxd-topbar-header-breadcrumb')] (tried for 15 second(s) with 500 milliseconds interval)
+Build info: version: '4.18.1', revision: 'b1d3319b48'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.18'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 148.0.7778.179, chrome: {chromedriverVersion: 148.0.7778.178 (d096af1c9e9..., userDataDir: C:\Users\taipt\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:55521}, goog:processID: 4992, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:55521/devtoo..., se:cdpVersion: 148.0.7778.179, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 34cd6b9fc73c9ef82607e1edf5a060ad
+2026-05-25 16:39:57.446 [ERROR] c.a.reporting.listener.LoggingListener   :       expected : [Dashboard]
+2026-05-25 16:39:57.446 [INFO ] c.a.reporting.listener.LoggingListener   :       screenshot → C:\01.PROJECT\01.AUTO-TEST\auto-test-dsl\reports\screenshots\LOGIN_001_step_7_20260525_163957_260.png
+2026-05-25 16:39:57.454 [WARN ] c.a.reporting.listener.LoggingListener   :     ⊘ SKIP  — step 8 [SCREENSHOT]
+2026-05-25 16:39:57.457 [INFO ] c.a.reporting.listener.LoggingListener   : ╠══════════════════════════════════════════════════════════════╣
+2026-05-25 16:39:57.458 [INFO ] c.a.reporting.listener.LoggingListener   : ║  TC FINISH : [Login] LOGIN_001
+2026-05-25 16:39:57.458 [INFO ] c.a.reporting.listener.LoggingListener   : ║  Status    : ✘ FAILED
+2026-05-25 16:39:57.459 [INFO ] c.a.reporting.listener.LoggingListener   : ║  Steps     : 6 pass / 1 fail / 1 skip / 8 total
+2026-05-25 16:39:57.460 [INFO ] c.a.reporting.listener.LoggingListener   : ║  Pass Rate : 75.0%   Duration: 33877 ms
+2026-05-25 16:39:57.460 [INFO ] c.a.reporting.listener.LoggingListener   : ╚══════════════════════════════════════════════════════════════╝
+2026-05-25 16:39:57.460 [INFO ] c.a.reporting.listener.LoggingListener   : 
+2026-05-25 16:39:58.023 [INFO ] c.a.reporting.listener.LoggingListener   : ╔══════════════════════════════════════════════════════════════╗
+2026-05-25 16:39:58.023 [INFO ] c.a.reporting.listener.LoggingListener   : ║  TC START  : [Login] LOGIN_002
+2026-05-25 16:39:58.023 [INFO ] c.a.reporting.listener.LoggingListener   : ║  Steps     : 4
+2026-05-25 16:39:58.023 [INFO ] c.a.reporting.listener.LoggingListener   : ╠══════════════════════════════════════════════════════════════╣
+2026-05-25 16:39:58.024 [INFO ] c.a.reporting.listener.LoggingListener   :   ► Step {:>2} | {:12s} | target=[1] input=[CLICK] expected=[openMenu] assertion=[]  
+2026-05-25 16:39:58.182 [INFO ] c.a.reporting.listener.LoggingListener   :     ✔ PASS (158 ms)
+2026-05-25 16:39:58.183 [INFO ] c.a.reporting.listener.LoggingListener   :   ► Step {:>2} | {:12s} | target=[2] input=[CLICK] expected=[logoutLink] assertion=[]  
+2026-05-25 16:40:13.746 [INFO ] c.a.reporting.service.ScreenshotService  : Screenshot saved → C:\01.PROJECT\01.AUTO-TEST\auto-test-dsl\reports\screenshots\LOGIN_002_step_2_20260525_164013_550.png
+2026-05-25 16:40:13.746 [ERROR] c.a.reporting.listener.LoggingListener   :     ✘ FAIL (15563 ms) — Expected condition failed: waiting for element to be clickable: By.id: logout_sidebar_link (tried for 15 second(s) with 500 milliseconds interval)
+Build info: version: '4.18.1', revision: 'b1d3319b48'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.18'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 148.0.7778.179, chrome: {chromedriverVersion: 148.0.7778.178 (d096af1c9e9..., userDataDir: C:\Users\taipt\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:55521}, goog:processID: 4992, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:55521/devtoo..., se:cdpVersion: 148.0.7778.179, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 34cd6b9fc73c9ef82607e1edf5a060ad
+2026-05-25 16:40:13.746 [INFO ] c.a.reporting.listener.LoggingListener   :       screenshot → C:\01.PROJECT\01.AUTO-TEST\auto-test-dsl\reports\screenshots\LOGIN_002_step_2_20260525_164013_550.png
+2026-05-25 16:40:13.746 [WARN ] c.a.reporting.listener.LoggingListener   :     ⊘ SKIP  — step 3 [VERIFY_URL]
+2026-05-25 16:40:13.746 [WARN ] c.a.reporting.listener.LoggingListener   :     ⊘ SKIP  — step 4 [VERIFY_TITLE]
+2026-05-25 16:40:13.746 [INFO ] c.a.reporting.listener.LoggingListener   : ╠══════════════════════════════════════════════════════════════╣
+2026-05-25 16:40:13.746 [INFO ] c.a.reporting.listener.LoggingListener   : ║  TC FINISH : [Login] LOGIN_002
+2026-05-25 16:40:13.746 [INFO ] c.a.reporting.listener.LoggingListener   : ║  Status    : ✘ FAILED
+2026-05-25 16:40:13.746 [INFO ] c.a.reporting.listener.LoggingListener   : ║  Steps     : 1 pass / 1 fail / 2 skip / 4 total
+2026-05-25 16:40:13.746 [INFO ] c.a.reporting.listener.LoggingListener   : ║  Pass Rate : 25.0%   Duration: 15723 ms
+2026-05-25 16:40:13.746 [INFO ] c.a.reporting.listener.LoggingListener   : ╚══════════════════════════════════════════════════════════════╝
+2026-05-25 16:40:13.746 [INFO ] c.a.reporting.listener.LoggingListener   : 
+2026-05-25 16:40:13.794 [INFO ] c.a.reporting.listener.LoggingListener   : └─ MODULE FINISH ── Login ─── 0/2 TC passed
+2026-05-25 16:40:13.794 [INFO ] c.a.reporting.listener.LoggingListener   : 
+2026-05-25 16:40:13.998 [INFO ] com.autotest.driver.DriverManager        : WebDriver quit successfully.
+2026-05-25 16:40:14.000 [INFO ] c.a.reporting.listener.LoggingListener   : 
+2026-05-25 16:40:14.000 [INFO ] c.a.reporting.listener.LoggingListener   : ╔══════════════════════════════════════════════════════════════╗
+2026-05-25 16:40:14.000 [INFO ] c.a.reporting.listener.LoggingListener   : ║              EXECUTION COMPLETE — SUMMARY                    ║
+2026-05-25 16:40:14.000 [INFO ] c.a.reporting.listener.LoggingListener   : ╠══════════════════════════════════════════════════════════════╣
+2026-05-25 16:40:14.000 [INFO ] c.a.reporting.listener.LoggingListener   : ║  Modules     : 1
+2026-05-25 16:40:14.000 [INFO ] c.a.reporting.listener.LoggingListener   : ║  Test Cases  : 2 total / 0 passed / 2 failed
+2026-05-25 16:40:14.001 [INFO ] c.a.reporting.listener.LoggingListener   : ║  Steps       : 12 total / 7 passed / 2 failed / 3 skipped
+2026-05-25 16:40:14.001 [INFO ] c.a.reporting.listener.LoggingListener   : ║  TC Pass Rate: 0.0%
+2026-05-25 16:40:14.001 [INFO ] c.a.reporting.listener.LoggingListener   : ║  Duration    : 50425 ms
+2026-05-25 16:40:14.001 [INFO ] c.a.reporting.listener.LoggingListener   : ╚══════════════════════════════════════════════════════════════╝
+2026-05-25 16:40:14.001 [INFO ] c.a.reporting.listener.LoggingListener   : 
+2026-05-25 16:40:14.013 [INFO ] c.a.r.listener.ExtentReportListener      : HTML Report → file:///C:/01.PROJECT/01.AUTO-TEST/auto-test-dsl/reports/report.html
+2026-05-25 16:40:14.013 [ERROR] com.autotest.runner.TestSuiteRunner      : Execution FAILED — 0/2 test cases passed.
